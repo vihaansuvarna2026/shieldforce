@@ -228,7 +228,7 @@
   const SESSION_KEY = "sf_splash_done";
   // Floor keeps the splash from flashing past; ceiling stops a slow network from
   // holding someone hostage. Between the two, it leaves as soon as the screen is ready.
-  const LOAD_MIN_MS = 550;
+  const LOAD_MIN_MS = 300;
   const LOAD_MAX_MS = 1600;
   const LOCKED = ["#appbar", "#tabbar", "main"];
 
@@ -286,6 +286,7 @@
         storageSet(TERMS_KEY, "1");
         sessionSet(SESSION_KEY, "1");
         unlock();
+        tour();
       });
       check.focus();
     }
@@ -297,6 +298,79 @@
     setTimeout(proceed, LOAD_MAX_MS);
   }
 
+  /* ---------------- first-run walkthrough ---------------- */
+  // Four short cards shown once, right after the terms are accepted: what the app
+  // does and where to find it. Swipe or tap Next; Skip closes it at any point.
+  const TOUR_KEY = "sf_tour_done_v1";
+  const TOUR = [
+    ["scan", "gold", "Scan any message",
+      "Paste an SMS or WhatsApp. Shield AI checks it on your phone and explains every red flag."],
+    ["shield", "blue", "Know the scams",
+      "Eight scams that target defence families, explained step by step, with quick quizzes to practise."],
+    ["phone", "red", "Scammed? Act fast",
+      "Tap SOS to call 1930. The first hour decides how much money comes back."],
+    ["globe", "teal", "Your language, offline",
+      "Tap the globe to choose from 14 languages. Everything works without internet."]
+  ];
+  function tour() {
+    if (storageGet(TOUR_KEY) === "1") return;
+    const el = document.createElement("div");
+    el.id = "tour";
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "true");
+    el.innerHTML = `
+      <div class="tour-card">
+        <button class="tour-skip" type="button">Skip</button>
+        <div class="tour-track">${TOUR.map(([ic, tone, h, p], i) => `
+          <section class="tour-slide${i ? "" : " on"}" aria-hidden="${i ? "true" : "false"}">
+            <div class="tour-ico ${tone}"><span data-icon="${ic}"></span></div>
+            <h2>${h}</h2>
+            <p>${p}</p>
+          </section>`).join("")}
+        </div>
+        <div class="tour-dots" aria-hidden="true">${TOUR.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>
+        <button class="btn btn-gold tour-next" type="button">Next</button>
+      </div>`;
+    el.querySelectorAll("[data-icon]").forEach((n) => { n.innerHTML = icon(n.dataset.icon); });
+    document.body.appendChild(el);
+    LOCKED.forEach((s) => document.querySelector(s)?.setAttribute("inert", ""));
+    const slides = [...el.querySelectorAll(".tour-slide")];
+    const dots = [...el.querySelectorAll(".tour-dots i")];
+    const next = el.querySelector(".tour-next");
+    let at = 0;
+    function show(i) {
+      at = Math.max(0, Math.min(TOUR.length - 1, i));
+      slides.forEach((s, k) => { s.classList.toggle("on", k === at); s.classList.toggle("left", k < at); s.setAttribute("aria-hidden", k === at ? "false" : "true"); });
+      dots.forEach((d, k) => d.classList.toggle("on", k === at));
+      next.textContent = at === TOUR.length - 1 ? "Get started" : "Next";
+    }
+    function close() {
+      storageSet(TOUR_KEY, "1");
+      LOCKED.forEach((s) => document.querySelector(s)?.removeAttribute("inert"));
+      el.classList.add("out");
+      setTimeout(() => el.remove(), 350);
+    }
+    next.addEventListener("click", () => (at === TOUR.length - 1 ? close() : show(at + 1)));
+    el.querySelector(".tour-skip").addEventListener("click", close);
+    // swipe left/right between cards (right-to-left languages swipe the other way)
+    let x0 = null;
+    const rtl = () => document.documentElement.dir === "rtl";
+    el.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    el.addEventListener("touchend", (e) => {
+      if (x0 == null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) < 40) return;
+      show(at + ((dx < 0) !== rtl() ? 1 : -1));
+    }, { passive: true });
+    addEventListener("keydown", function key(e) {
+      if (!document.getElementById("tour")) { removeEventListener("keydown", key); return; }
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowRight") show(at + (rtl() ? -1 : 1));
+      else if (e.key === "ArrowLeft") show(at + (rtl() ? 1 : -1));
+    });
+    next.focus();
+  }
+
   /* ---------------- animated defence grid (Home only) ---------------- */
   function particles() {
     const cv = document.getElementById("bg-canvas");
@@ -304,11 +378,13 @@
     const cx = cv.getContext("2d");
     if (!cx || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let W, H, pts = [];
+    const LOW_END = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
     const mouse = { x: -9999, y: -9999 };
 
     function resize() {
       W = cv.width = innerWidth; H = cv.height = innerHeight;
-      const n = Math.min(110, Math.floor((W * H) / 13000));
+      // fewer points on phones with few cores or little memory: same look, far less work
+      const n = Math.min(LOW_END ? 45 : 110, Math.floor((W * H) / (LOW_END ? 22000 : 13000)));
       pts = Array.from({ length: n }, () => ({
         x: Math.random() * W, y: Math.random() * H,
         vx: (Math.random() - 0.5) * 0.3, vy: (Math.random() - 0.5) * 0.3,
@@ -326,7 +402,7 @@
     function tick(now = 0) {
       rafId = requestAnimationFrame(tick);
       // the drift is slow, so 30 frames a second looks the same and halves the work
-      if (now - last < 32) return;
+      if (now - last < (LOW_END ? 48 : 32)) return;
       last = now;
       cx.clearRect(0, 0, W, H);
       for (const p of pts) {
@@ -344,7 +420,9 @@
       for (let i = 0; i < pts.length; i++) {
         for (let j = i + 1; j < pts.length; j++) {
           const a = pts[i], b = pts[j];
-          const d = Math.hypot(a.x - b.x, a.y - b.y);
+          const dx = a.x - b.x, dy = a.y - b.y;
+          if (dx > LINK || dx < -LINK || dy > LINK || dy < -LINK) continue;
+          const d = Math.sqrt(dx * dx + dy * dy);
           if (d < LINK) {
             cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y);
             cx.strokeStyle = `rgba(125,165,255,${0.12 * (1 - d / LINK)})`;
@@ -473,7 +551,8 @@
   inject();
   navSetup();
   splashSetup();
-  particles();
+  // the background animation is decoration: start it after the screen is usable
+  (window.requestIdleCallback || ((f) => setTimeout(f, 200)))(particles, { timeout: 800 });
   tilt();
   const ready = () => { reveal(); addGlares(); watchCounters(); titleSetup(); };
   if (document.readyState === "loading") addEventListener("DOMContentLoaded", ready, { once: true });
