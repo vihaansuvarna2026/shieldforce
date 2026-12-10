@@ -1,0 +1,9 @@
+Shield Force Android build 38
+Source commit: 3eaca70aa717511997d172ff5682d2f8ae488175
+package:     in.shieldforce.app
+versionCode: 38
+versionName: 1.0.0
+minSdk:      24
+targetSdk:   36
+permissions: android.permission.INTERNET in.shieldforce.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION 
+native libraries (.so): 0
