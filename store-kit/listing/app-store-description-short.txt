@@ -1,20 +1,13 @@
 Created by Vihaan Suvarna
 
-Shield Force is a free app that helps Indian Armed Forces personnel, veterans, veer naris and their families spot scams and act fast if one gets through.
+Shield Force helps Indian Armed Forces personnel, veterans and their families spot scams and act fast if one gets through.
 
-WHAT'S INSIDE
-- Scam Scanner: paste a suspicious SMS or WhatsApp message and get an instant risk score with every red flag explained. Your message never leaves your phone.
-- Scam Intelligence: the eight scams that target defence families, explained step by step.
-- Quizzes: six short modules to practise spotting fraud.
-- Defence Schemes: AGIF, DSOP, SPARSH, ECHS and more, each linked to its official website.
-- Emergency Help: call the 1930 cyber fraud helpline in one tap.
+- Scam Scanner: paste a suspicious message and see every red flag explained
+- The eight scams that target defence families, step by step
+- Quizzes to practise spotting fraud
+- Defence schemes with official links
+- One-tap call to the 1930 cyber fraud helpline
 
-WHY SHIELD FORCE
-- Works fully offline
-- 14 languages: English and 13 Indian languages
-- No account, no ads, no data collection
-- Runs smoothly on older phones
+Free, offline, in 14 languages. No account, no ads, no data collection.
 
-Shield Force is an independent community initiative and is not affiliated with the Government of India or the Indian Armed Forces. Content is for education only.
-
-If you have been scammed, call 1930 or report at cybercrime.gov.in
+An independent initiative, not affiliated with the Government of India or the Indian Armed Forces. For education only.
