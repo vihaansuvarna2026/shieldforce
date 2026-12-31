@@ -140,9 +140,18 @@ jobs:
           retention-days: 30
 
   android-emulator:
-    name: Android emulator test
+    name: Android ${{ matrix.android }} ${{ matrix.kind }}
     needs: android
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { android: "10", api: 29, kind: small phone, profile: "Nexus 5" }
+          - { android: "12", api: 31, kind: phone, profile: pixel_5 }
+          - { android: "13", api: 33, kind: large phone, profile: pixel_6_pro }
+          - { android: "14", api: 34, kind: tablet, profile: "Nexus 10" }
+          - { android: "15", api: 35, kind: phone, profile: pixel_7 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -163,10 +172,10 @@ jobs:
         run: npm install --no-save --no-package-lock playwright@1.55.0
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
-          profile: pixel_7
+          profile: ${{ matrix.profile }}
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
           script: |
@@ -175,7 +184,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: shieldforce-android-screens
+          name: shieldforce-android-screens-${{ matrix.api }}
           path: smoke
           retention-days: 14
 
