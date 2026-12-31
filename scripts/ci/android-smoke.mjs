@@ -15,7 +15,20 @@ console.log(`device: ${device.model()} (serial ${device.serial()})`);
 let failed = 0;
 const check = (ok, what) => { console.log(`${ok ? "PASS" : "FAIL"}  ${what}`); if (!ok) failed++; };
 const shot = (name) => device.screenshot({ path: `${OUT}/${name}.png` });
-const back = () => device.shell("input keyevent 4");
+// Emulators on CI sometimes raise "System UI isn't responding" / ANR popups that swallow
+// key and touch input meant for the app. Close them and bring the app to the front first.
+const focused = async () => (await device.shell("dumpsys window | grep -E 'mCurrentFocus|mFocusedApp'")).toString().trim();
+async function front() {
+  await device.shell("am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS").catch(() => {});
+  const f = await focused().catch(() => "");
+  if (!/mCurrentFocus=[^\n]*in\.shieldforce\.app/.test(f)) {
+    console.log("focus was elsewhere:", f.replace(/\s+/g, " "));
+    await device.shell("input keyevent 111").catch(() => {});      // Escape closes most popups
+    await device.shell("am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS").catch(() => {});
+    await wait(800);
+  }
+}
+const back = async () => { await front(); return device.shell("input keyevent 4"); };
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 await device.shell(`pm clear ${PKG}`);                       // a genuine first launch
@@ -68,9 +81,15 @@ const scrollState = () => page.evaluate(() => {
 console.log("before swipe:", JSON.stringify(await scrollState()));
 const size = (await device.shell("wm size")).toString().match(/(\d+)x(\d+)/);
 const [w, h] = size ? [+size[1], +size[2]] : [1080, 2400];
-await device.shell(`input swipe ${w >> 1} ${Math.round(h * 0.75)} ${w >> 1} ${Math.round(h * 0.3)} 400`);
-await wait(1200);
-const after = await scrollState();
+let after;
+for (let k = 0; k < 3; k++) {                // a swipe lost to a system popup is retried
+  await front();
+  await device.shell(`input swipe ${w >> 1} ${Math.round(h * 0.75)} ${w >> 1} ${Math.round(h * 0.3)} 400`);
+  await wait(1200);
+  after = await scrollState();
+  if (after.y > 100 || /top=[1-9]/.test(after.body)) break;
+  console.log("swipe did not move the page; focus:", (await focused().catch((e) => e.message)).replace(/\s+/g, " "));
+}
 console.log("after swipe:", JSON.stringify(after));
 check(after.y > 100 || /top=[1-9]/.test(after.body), "Home scrolls with a finger swipe");
 await shot("2b-home-scrolled");
