@@ -304,7 +304,7 @@
   const TOUR_KEY = "sf_tour_done_v1";
   const TOUR = [
     ["scan", "gold", "Scan any message",
-      "Paste an SMS or WhatsApp. Shield AI checks it on your phone and explains every red flag."],
+      "Paste an SMS or WhatsApp message. Shield AI checks it on your phone and explains every red flag."],
     ["shield", "blue", "Know the scams",
       "Eight scams that target defence families, explained step by step, with quick quizzes to practise."],
     ["phone", "red", "Scammed? Act fast",

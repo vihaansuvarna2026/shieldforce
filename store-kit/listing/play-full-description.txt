@@ -30,7 +30,8 @@ OFFICIAL SOURCES OF GOVERNMENT INFORMATION IN THIS APP
 - SPARSH defence pensions https://sparsh.defencepension.gov.in
 - ECHS health scheme https://echs.gov.in
 - DSOP fund, PCDA (Officers) https://pcdaopune.gov.in
-- Kendriya Sainik Board, PMSS and AFBCWF https://ksb.gov.in
+- Kendriya Sainik Board and PMSS https://ksb.gov.in
+- Department of Ex-Servicemen Welfare, AFBCWF https://desw.gov.in
 - Canteen Stores Department https://csdindia.gov.in
 - Indian Army, AGIF and AWWA https://indianarmy.nic.in
 - Ministry of Defence https://mod.gov.in
