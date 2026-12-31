@@ -264,7 +264,7 @@ jobs:
         run: |
           xcodebuild -quiet -project ios/App/App.xcodeproj -scheme App -configuration Debug \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" \
-            CODE_SIGNING_ALLOWED=NO build
+            CODE_SIGNING_ALLOWED=NO CAPACITOR_DEBUG=true build
 
       - name: Drive the app like a user
         run: |
