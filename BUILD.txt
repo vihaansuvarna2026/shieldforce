@@ -1,0 +1,9 @@
+Shield Force Android build 62
+Source commit: 9c91a552e73416a6227c667c0764016f21f31050
+package:     in.shieldforce.app
+versionCode: 62
+versionName: 1.0.0
+minSdk:      24
+targetSdk:   36
+permissions: android.permission.INTERNET in.shieldforce.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION 
+native libraries (.so): 0
