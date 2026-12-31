@@ -38,10 +38,14 @@ async function attach() {
   for (let k = 0; k < 8; k++) {
     try {
       await wait(1500);
-      const pg = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page();
+      const pg = await (await device.webView({ pkg: PKG }, { timeout: 30000 })).page();
       await pg.evaluate(() => 1);
       return pg;
-    } catch (e) { console.log("re-attaching to the WebView:", e.message.split("\n")[0]); }
+    } catch (e) {
+      console.log("re-attaching to the WebView:", e.message.split("\n")[0]);
+      // a slow emulator sometimes never shows the app: open it again
+      if (k % 2 === 1) await device.shell(`am start -W -n ${PKG}/.MainActivity`).catch(() => {});
+    }
   }
   throw new Error("could not attach to the app's WebView");
 }
