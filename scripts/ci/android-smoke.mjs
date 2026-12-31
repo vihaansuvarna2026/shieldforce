@@ -45,13 +45,15 @@ async function attach() {
   }
   throw new Error("could not attach to the app's WebView");
 }
-const page = await attach();
 const errors = [];
-page.on("pageerror", (e) => errors.push(e.message));
-page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+const watch = (pg) => { pg.on("pageerror", (e) => errors.push(e.message)); pg.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); }); return pg; };
+let page = watch(await attach());
+// On some Android versions the WebView handle closes when the app moves to another screen;
+// pick up the new one so the remaining checks talk to the live screen.
+async function live() { if (page.isClosed()) { console.log("screen changed, re-attaching"); page = watch(await attach()); } return page; }
 
-const path = () => page.evaluate(() => location.pathname + location.search);
-const settle = async () => { await page.waitForLoadState("load"); await wait(900); };
+const path = async () => { try { return await page.evaluate(() => location.pathname + location.search); } catch (e) { await live(); return page.evaluate(() => location.pathname + location.search); } };
+const settle = async () => { await page.waitForLoadState("load").catch(() => {}); await wait(900); await live(); await page.waitForLoadState("load").catch(() => {}); };
 
 await settle();
 check(await page.evaluate(() => !!window.Capacitor?.isNativePlatform?.()), "runs as a native app");
@@ -107,7 +109,7 @@ check(bar.h >= 56, "app bar has room for its controls");
 await page.click('#tabbar a[href$="scam-intel.html"]');
 await settle();
 check((await path()).endsWith("scam-intel.html"), "Intel tab opens");
-await page.click(".intel-card");
+await (await live()).click(".intel-card");
 await settle();
 check((await path()).includes("scam-detail.html?id="), "a scam opens its detail screen");
 await shot("3-detail");
@@ -123,7 +125,7 @@ await wait(600);
 await back();
 check(await reaches(/\/(index\.html)?$/), "Back again returns Home");
 await wait(600);
-console.log("history on Home:", await page.evaluate(() => ({ len: history.length, url: location.href })).catch((e) => e.message));
+console.log("history on Home:", await (await live()).evaluate(() => ({ len: history.length, url: location.href })).catch((e) => e.message));
 await back();
 const resumed = async () => (await device.shell("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'")).toString();
 let left = false;
