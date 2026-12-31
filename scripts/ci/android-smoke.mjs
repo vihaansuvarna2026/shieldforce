@@ -105,9 +105,13 @@ await wait(600);
 await back();
 check(await reaches(/\/(index\.html)?$/), "Back again returns Home");
 await wait(600);
-await back(); await wait(1500);
-const top = await device.shell("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'");
-check(!top.toString().includes(PKG), "Back on Home leaves the app like any other app");
+console.log("history on Home:", await page.evaluate(() => ({ len: history.length, url: location.href })).catch((e) => e.message));
+await back();
+const resumed = async () => (await device.shell("dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity'")).toString();
+let left = false;
+for (let i = 0; i < 12 && !left; i++) { await wait(500); left = !(await resumed()).includes(PKG); }
+if (!left) console.log("still in the app after Back:", await path().catch((e) => e.message), (await resumed()).trim());
+check(left, "Back on Home leaves the app like any other app");
 
 // a second launch skips the gate
 await device.shell(`am force-stop ${PKG}`);
