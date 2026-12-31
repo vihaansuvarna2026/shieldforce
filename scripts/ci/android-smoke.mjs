@@ -23,7 +23,6 @@ async function front() {
   const f = await focused().catch(() => "");
   if (!/mCurrentFocus=[^\n]*in\.shieldforce\.app/.test(f)) {
     console.log("focus was elsewhere:", f.replace(/\s+/g, " "));
-    await device.shell("input keyevent 111").catch(() => {});      // Escape closes most popups
     await device.shell("am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS").catch(() => {});
     await wait(800);
   }
