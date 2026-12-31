@@ -238,6 +238,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
+      max-parallel: 3          # macOS runners are scarce; more at once get dropped
       matrix:
         include:
           - { name: "iPhone SE small screen", sim: "iPhone SE", runtime: "newest" }
@@ -267,14 +268,14 @@ jobs:
 
       - name: Drive the app like a user
         run: |
-          UDID=$(python3 scripts/ci/pick-simulator.py "${{ matrix.sim }}" "${{ matrix.runtime }}")
-          echo "simulator: $UDID"
+          read -r UDID IOS <<< "$(python3 scripts/ci/pick-simulator.py "${{ matrix.sim }}" "${{ matrix.runtime }}" --with-version)"
+          echo "simulator: $UDID (iOS $IOS)"
           xcrun simctl boot "$UDID"
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app"
           appium --log-level warn --log appium.log &
           for i in $(seq 60); do curl -sf http://127.0.0.1:4723/status >/dev/null && break; sleep 2; done
-          UDID="$UDID" OUT=ios-smoke node scripts/ci/ios-smoke.mjs
+          UDID="$UDID" IOS="$IOS" OUT=ios-smoke node scripts/ci/ios-smoke.mjs
 
       - uses: actions/upload-artifact@v4
         if: always()

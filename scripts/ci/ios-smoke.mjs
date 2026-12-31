@@ -20,6 +20,8 @@ const driver = await remote({
     platformName: "iOS",
     "appium:automationName": "XCUITest",
     "appium:udid": process.env.UDID,
+    ...(process.env.IOS ? { "appium:platformVersion": process.env.IOS } : {}),
+    "appium:simulatorStartupTimeout": 600000,
     "appium:bundleId": BUNDLE,
     "appium:noReset": true,
     "appium:newCommandTimeout": 600,
@@ -38,6 +40,8 @@ async function web() {
     if (ctx) { await driver.switchContext(ctx); return; }
     await wait(1500);
   }
+  console.log("contexts:", JSON.stringify(await driver.getContexts().catch((e) => e.message)));
+  await driver.saveScreenshot(`${OUT}/no-webview.png`).catch(() => {});
   throw new Error("the app's WebView never became available");
 }
 const native = () => driver.switchContext("NATIVE_APP");

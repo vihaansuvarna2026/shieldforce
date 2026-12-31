@@ -11,6 +11,16 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window?.rootViewController = CAPBridgeViewController()
         window?.makeKeyAndVisible()
 
+        #if DEBUG
+        // Test builds only: let the automated iPhone/iPad tests read the screen's web content.
+        // App Store (Release) builds never include this.
+        DispatchQueue.main.async { [weak self] in
+            if #available(iOS 16.4, *) {
+                (self?.window?.rootViewController as? CAPBridgeViewController)?.webView?.isInspectable = true
+            }
+        }
+        #endif
+
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
     }
 

@@ -21,7 +21,9 @@ for runtime in sorted(devices, key=version, reverse=not oldest):
         continue
     for d in devices[runtime]:
         if want.match(d["name"]):
-            print(d["udid"])
+            v = version(runtime)
+            # "<udid>" alone, or "<udid> <iOS version>" when asked for with "--with-version"
+            print(d["udid"] + (f" {v[0]}.{v[1]}" if "--with-version" in sys.argv else ""))
             print(f"{d['name']} on {runtime.split('.')[-1]}", file=sys.stderr)
             sys.exit(0)
 sys.exit(f"no simulator matching {sys.argv[1]} available")
