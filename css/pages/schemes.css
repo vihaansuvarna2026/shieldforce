@@ -1,7 +1,7 @@
 /* ============================================================
    SCHEMES
    ============================================================ */
-.scheme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 20px; }
+.scheme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr)); gap: 20px; }
 .scheme-card { cursor: pointer; min-height: 196px; display: flex; flex-direction: column; gap: 11px; }
 .scheme-card .abbr {
   align-self: flex-start; font-weight: 900; letter-spacing: .1em; font-size: .8rem; color: var(--teal);

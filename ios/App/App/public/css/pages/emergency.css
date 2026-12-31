@@ -26,7 +26,7 @@
 .golden-strip h3 { color: var(--gold); font-size: 1.2rem; }
 .golden-strip p { color: var(--mut); font-size: .9rem; }
 
-.contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 18px; }
 .contact-card { display: flex; flex-direction: column; gap: 8px; padding: 22px; }
 .contact-card .who { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 800; color: var(--mut); }
 .contact-card h3 { font-size: 1.02rem; }

@@ -1,7 +1,7 @@
 /* ============================================================
    DETECTION EDUCATION
    ============================================================ */
-.signs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; counter-reset: sign; }
+.signs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; counter-reset: sign; }
 .sign-card { padding: 22px; }
 .sign-card .n { font-size: .72rem; color: var(--gold); font-weight: 900; letter-spacing: .2em; }
 .sign-card h4 { margin: 8px 0 6px; font-size: 1rem; }

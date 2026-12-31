@@ -24,21 +24,21 @@
       ]
     },
     {
-      id: "dsop", abbr: "DSOP", name: "Defence Services Officers' / Personnel Provident Fund", source: "https://pcdaopune.gov.in",
+      id: "dsop", abbr: "DSOP", name: "Defence Services Officers Provident Fund", source: "https://pcdaopune.gov.in",
       category: "Savings",
       tagline: "The soldier's compounding engine — a government-backed provident fund on defence pay.",
       benefits: [
         "Government-guaranteed interest, compounded annually, free of market risk.",
-        "Convenient subscriptions straight from monthly pay with flexible top-ups.",
+        "Subscriptions deducted straight from monthly pay, from 6% of basic pay up to the annual limit.",
         "Withdrawals/advances permitted for education, marriage, housing and medical needs.",
         "Tax benefits on contributions and exempt interest under prevailing rules."
       ],
-      who: ["Serving officers and jawans", "Families relying on the retirement corpus"],
+      who: ["Serving officers", "Families relying on the retirement corpus", "JCOs and other ranks subscribe to the separate AFPP Fund"],
       risks: [
         "Ponzi pitches specifically target DSOP withdrawals ('double your DSOP in 90 days').",
         "Fraud 'financial advisors' circulate fake DSOP withdrawal forms to capture signatures and account data.",
         "Nobody outside the pay office needs your DSOP details — treat callers asking for balances as hostile.",
-        "Route every withdrawal through your unit accounts section / PCDA(O) only."
+        "Route every withdrawal only through your unit and your pay accounts office."
       ]
     },
     {
@@ -78,14 +78,14 @@
       ]
     },
     {
-      id: "afbcwf", abbr: "AFBCWF", name: "Armed Forces Battle Casualties Welfare Fund", source: "https://ksb.gov.in",
+      id: "afbcwf", abbr: "AFBCWF", name: "Armed Forces Battle Casualties Welfare Fund", source: "https://desw.gov.in",
       category: "Welfare",
       tagline: "Government fund giving financial assistance to battle casualties and their families.",
       benefits: [
         "Monetary grants to families of fatal battle casualties and to the severely disabled.",
         "Complements liberalised family pension, insurance and ex-gratia — not a replacement.",
         "Accepts voluntary citizen contributions through the official government portal.",
-        "Administered by the Ministry of Defence with published, auditable channels."
+        "Administered by the Department of Ex-Servicemen Welfare, Ministry of Defence, with published channels."
       ],
       who: ["Families of battle casualties", "Severely disabled battle casualties", "Citizens who wish to contribute safely"],
       risks: [
@@ -123,7 +123,7 @@
         "Support infrastructure at stations: creches, family counselling, emergency assistance.",
         "Works alongside unit Family Welfare Organisations for outreach."
       ],
-      who: ["Army spouses and families", "Veer naris and widows", "Differently-abled dependents"],
+      who: ["Army spouses and families", "Veer naris and other widows", "Differently-abled dependents"],
       risks: [
         "Fake 'AWWA membership renewal' QR codes circulated to families on WhatsApp.",
         "Fraud 'AWWA fund collections' after news events — AWWA does not crowd-fund via personal UPI.",
@@ -132,7 +132,7 @@
       ]
     },
     {
-      id: "csd", abbr: "CSD", name: "Canteen Stores Department Facilities", source: "https://csdindia.gov.in",
+      id: "csd", abbr: "CSD", name: "Canteen Stores Department", source: "https://csdindia.gov.in",
       category: "Entitlement",
       tagline: "Subsidised goods for serving personnel, veterans and families through unit-run canteens.",
       benefits: [

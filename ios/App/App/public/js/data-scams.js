@@ -47,7 +47,7 @@
       ],
       cases: [
         { title: "Sepoy's salary account emptied via fake KYC link", meta: "Jhansi, Uttar Pradesh • Bank fraud cell pattern", text: "An SMS about 'PNB KYC suspension' led to a cloned page. The soldier entered credentials and one OTP; three transfers followed in six minutes while he was on duty.", loss: "₹84,000" },
-        { title: "Veteran's SIM swapped after 'Jio verification' call", meta: "Kochi, Kerala • TRAI advisory pattern", text: "A caller posing as telecom staff got a veteran to forward an SMS 'to keep the SIM active'. His SIM deactivated that evening; by morning the pension account showed nine debits.", loss: "₹3.2 lakh" }
+        { title: "Veteran's SIM swapped after 'Jio verification' call", meta: "Kochi, Kerala • TRAI advisory pattern", text: "A caller posing as telecom staff got a veteran to forward an SMS 'to keep the SIM active'. His SIM was deactivated that evening; by morning the pension account showed nine debits.", loss: "₹3.2 lakh" }
       ],
       protect: [
         "Banks, SPARSH, telecom operators and record offices never ask for OTP/PIN/passwords — ever.",

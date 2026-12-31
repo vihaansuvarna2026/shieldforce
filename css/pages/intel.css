@@ -1,7 +1,7 @@
 /* ============================================================
    SCAM INTEL GRID + DETAIL
    ============================================================ */
-.intel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(262px, 1fr)); gap: 20px; }
+.intel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(262px, 100%), 1fr)); gap: 20px; }
 .intel-card { cursor: pointer; display: flex; flex-direction: column; gap: 13px; min-height: 218px; }
 .intel-card .ico {
   width: 58px; height: 58px; border-radius: 17px; display: grid; place-items: center; font-size: 1.7rem;

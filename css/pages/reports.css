@@ -1,7 +1,7 @@
 /* ============================================================
    REPORTS
    ============================================================ */
-.report-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.report-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; }
 .report-card { display: flex; flex-direction: column; gap: 13px; }
 .report-card .doc-ico {
   width: 60px; height: 74px; border-radius: 9px; position: relative; flex: 0 0 auto;
