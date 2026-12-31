@@ -219,64 +219,20 @@
   "en": "DEC",
   "at": "index.html"
  },
- "p3qa8h": {
-  "en": "📲 Collect-request fraud posed as canteen refund",
+ "4dp3te": {
+  "en": "🔐 Cloned bank page captures OTP, savings hit",
   "at": "index.html"
  },
  "f82uvl": {
   "en": "<1/> · approx. ₹{0} · <2/>",
   "at": "index.html"
  },
- "k4tngv": {
-  "en": "Serving NCO's parent",
-  "at": "index.html"
- },
- "kplnos": {
-  "en": "{0} helpline log",
-  "at": "index.html"
- },
- "1tk5msi": {
-  "en": "Mumbai",
-  "at": "index.html"
- },
- "svmsw7": {
-  "en": "Maharashtra",
-  "at": "index.html"
- },
- "kt8oc8": {
-  "en": "🎖️ Advance-fee trap on 'army auction' bikes page",
-  "at": "index.html"
- },
  "hkhxoy": {
   "en": "Serving jawan",
   "at": "index.html"
  },
- "1tmwoo6": {
-  "en": "Kolkata",
-  "at": "index.html"
- },
- "6wilmx": {
-  "en": "West Bengal",
-  "at": "index.html"
- },
- "1072q6x": {
-  "en": "🔐 SIM swap follows fake telecom verification call",
-  "at": "index.html"
- },
  "4do9i6": {
   "en": "I{0}C advisory",
-  "at": "index.html"
- },
- "1pw8q1w": {
-  "en": "Nagpur",
-  "at": "index.html"
- },
- "1kq2nkc": {
-  "en": "Veteran (Subedar retd.)",
-  "at": "index.html"
- },
- "yr6ej4": {
-  "en": "State Cyber Cell bulletin",
   "at": "index.html"
  },
  "1vxtz5j": {
@@ -287,12 +243,12 @@
   "en": "Delhi",
   "at": "index.html"
  },
- "1cw7d6w": {
-  "en": "🪪 Loan APK extorts family with morphed photos",
+ "1gjqvov": {
+  "en": "🚨 'Digital arrest' video call extorts family",
   "at": "index.html"
  },
- "dzk0kh": {
-  "en": "Unit FWO alert",
+ "k4tngv": {
+  "en": "Serving NCO's parent",
   "at": "index.html"
  },
  "12rc4tv": {
@@ -303,16 +259,80 @@
   "en": "Tamil Nadu",
   "at": "index.html"
  },
+ "psrw95": {
+  "en": "🧓 Fake SPARSH KYC call drains pension account",
+  "at": "index.html"
+ },
+ "1kq2nkc": {
+  "en": "Veteran (Subedar retd.)",
+  "at": "index.html"
+ },
+ "kplnos": {
+  "en": "{0} helpline log",
+  "at": "index.html"
+ },
+ "148512d": {
+  "en": "Bhopal",
+  "at": "index.html"
+ },
+ "b1um7c": {
+  "en": "Madhya Pradesh",
+  "at": "index.html"
+ },
+ "p3qa8h": {
+  "en": "📲 Collect-request fraud posed as canteen refund",
+  "at": "index.html"
+ },
  "1ash14a": {
   "en": "Veer nari (family pension)",
   "at": "index.html"
  },
- "1sngbbb": {
-  "en": "Hyderabad",
+ "imsnuv": {
+  "en": "Station HQ circular",
   "at": "index.html"
  },
- "1wtknx4": {
-  "en": "Telangana",
+ "4uczew": {
+  "en": "Bengaluru",
+  "at": "index.html"
+ },
+ "5esnsz": {
+  "en": "Karnataka",
+  "at": "index.html"
+ },
+ "d4vnm0": {
+  "en": "🤝 Martyr charity appeal traced to mule account",
+  "at": "index.html"
+ },
+ "179z0v2": {
+  "en": "Officer's spouse",
+  "at": "index.html"
+ },
+ "10fhk81": {
+  "en": "Bank fraud-cell referral",
+  "at": "index.html"
+ },
+ "hgvsu4": {
+  "en": "Ahmedabad",
+  "at": "index.html"
+ },
+ "gpqfjf": {
+  "en": "Gujarat",
+  "at": "index.html"
+ },
+ "1xfh1qy": {
+  "en": "📈 Crypto 'mentor' vanishes with unit group's corpus",
+  "at": "index.html"
+ },
+ "eiycn0": {
+  "en": "Defence civilian employee",
+  "at": "index.html"
+ },
+ "bzobts": {
+  "en": "Amritsar",
+  "at": "index.html"
+ },
+ "z28xdp": {
+  "en": "Punjab",
   "at": "index.html"
  },
  "1j9li74": {
@@ -455,36 +475,28 @@
   "en": "Incident in {city}: {scam}",
   "at": "threat-map.html"
  },
- "hwcrau": {
-  "en": "Jaipur",
+ "gpphs8": {
+  "en": "Lucknow",
   "at": "threat-map.html"
  },
- "4uczew": {
-  "en": "Bengaluru",
+ "1tmwoo6": {
+  "en": "Kolkata",
   "at": "threat-map.html"
  },
  "1bcjdyf": {
   "en": "Kochi",
   "at": "threat-map.html"
  },
- "bzobts": {
-  "en": "Amritsar",
+ "hwcrau": {
+  "en": "Jaipur",
   "at": "threat-map.html"
  },
- "1v1wzbs": {
-  "en": "Chandigarh",
+ "1tk5msi": {
+  "en": "Mumbai",
   "at": "threat-map.html"
  },
  "158ce7d": {
   "en": "Visakhapatnam",
-  "at": "threat-map.html"
- },
- "1ndi1t3": {
-  "en": "Patna",
-  "at": "threat-map.html"
- },
- "gpphs8": {
-  "en": "Lucknow",
   "at": "threat-map.html"
  },
  "1hzmxtu": {
@@ -527,10 +539,6 @@
   "en": "🗂 Threat Legend",
   "at": "threat-map.html"
  },
- "1db3lvi": {
-  "en": "<1></1>Fake UPI / QR Reversal Fraud <2>{0}</2>",
-  "at": "threat-map.html"
- },
  "fnxt7l": {
   "en": "<1></1>OTP, KYC &amp; SIM-Swap Phishing <2>{0}</2>",
   "at": "threat-map.html"
@@ -539,12 +547,20 @@
   "en": "<1></1>Pension, Arrears &amp; SPARSH Fraud <2>{0}</2>",
   "at": "threat-map.html"
  },
+ "1bzfaxk": {
+  "en": "<1></1>Investment &amp; Crypto Ponzi Pitches <2>{0}</2>",
+  "at": "threat-map.html"
+ },
+ "bkcxu0": {
+  "en": "<1></1>Officer Impersonation &amp; Advance-Fee Deals <2>{0}</2>",
+  "at": "threat-map.html"
+ },
  "1mgtxq2": {
   "en": "<1></1>Fake Welfare Funds &amp; Martyr Charity Fraud <2>{0}</2>",
   "at": "threat-map.html"
  },
- "1ly99p0": {
-  "en": "<1></1>Loan App Traps &amp; Identity Theft <2>{0}</2>",
+ "1htzjzq": {
+  "en": "<1></1>Digital Arrest &amp; Fake Police Extortion <2>{0}</2>",
   "at": "threat-map.html"
  },
  "1vdz074": {
@@ -571,8 +587,8 @@
   "en": "Hottest zone",
   "at": "threat-map.html"
  },
- "z28xdp": {
-  "en": "Punjab",
+ "1k12toi": {
+  "en": "Uttar Pradesh",
   "at": "threat-map.html"
  },
  "1o8bdof": {
@@ -4375,6 +4391,14 @@
   "en": "FRAUD — DO NOT ENGAGE",
   "at": "ai-analyzer.html"
  },
+ "1q97npp": {
+  "en": "Shield AI: reads like a scam",
+  "at": "ai-analyzer.html"
+ },
+ "gaimg8": {
+  "en": "The on-device AI model rates this message {0}% likely to be a scam, judging its wording, requests and tone against {1} known scam and genuine messages. Weighed most: “<1/>”",
+  "at": "ai-analyzer.html"
+ },
  "kmbzhc": {
   "en": "Matched: “<1/>” — Deadlines in minutes or hours exist to stop you thinking or consulting anyone. Real institutions give written notice and time.",
   "at": "ai-analyzer.html"
@@ -4433,6 +4457,14 @@
  },
  "11w8h9p": {
   "en": "Matched: “<1/>” — Fake scarcity ('{0} slots left') manufactures the same rushed decision as a deadline.",
+  "at": "ai-analyzer.html"
+ },
+ "5989pi": {
+  "en": "Fake recruitment fee",
+  "at": "ai-analyzer.html"
+ },
+ "1dt23bx": {
+  "en": "Matched: “<1/>” — The Armed Forces and government departments never charge money to get you selected or to send a joining letter. Anyone asking for a 'fee' or 'deposit' for a job is a fraud.",
   "at": "ai-analyzer.html"
  },
  "1sdaift": {
@@ -4635,24 +4667,208 @@
   "en": "Warns you never to share the code",
   "at": "ai-analyzer.html"
  },
+ "1ek81jx": {
+  "en": "Generic greeting",
+  "at": "ai-analyzer.html"
+ },
+ "13y7eey": {
+  "en": "Matched: “<1/>” — Your bank and the forces' offices know your name. 'Dear Customer' messages are sent in bulk to thousands of numbers.",
+  "at": "ai-analyzer.html"
+ },
+ "xibbzp": {
+  "en": "SUSPICIOUS — VERIFY FIRST",
+  "at": "ai-analyzer.html"
+ },
+ "1fmdh7o": {
+  "en": "Unsolicited loan offer",
+  "at": "ai-analyzer.html"
+ },
+ "hk1jor": {
+  "en": "Matched: “<1/>” — Loan offers you never asked for, with a link or button to 'check status' or 'apply', are how fake loan apps start. They steal your contacts and photos, charge hidden fees and then harass you. Apply only in your bank's own app or branch.",
+  "at": "ai-analyzer.html"
+ },
+ "172bvag": {
+  "en": "Pushes you to tap a link or button",
+  "at": "ai-analyzer.html"
+ },
+ "1fyb9n5": {
+  "en": "Matched: “<1/>” — Messages that steer you to 'click the button below' want you on a page they control. Open the official app or type the address yourself instead.",
+  "at": "ai-analyzer.html"
+ },
+ "o6ebyk": {
+  "en": "Unexpected account-change notice",
+  "at": "ai-analyzer.html"
+ },
+ "jhgfdr": {
+  "en": "Matched: “<1/>” — 'Your account details were updated' is often sent so you call a fake support team in a panic. If you did not make the change, ignore any number or link in the message and call the helpline printed on your card, passbook or the official app.",
+  "at": "ai-analyzer.html"
+ },
+ "9rfprd": {
+  "en": "'Sent by mistake' refund request",
+  "at": "ai-analyzer.html"
+ },
+ "676hir": {
+  "en": "Matched: “<1/>” — Scammers send a fake credit SMS, then beg you to 'return' money sent by mistake. Check your own bank app: if nothing arrived, there is nothing to return. A real wrong transfer is reversed by the bank.",
+  "at": "ai-analyzer.html"
+ },
+ "ycocz7": {
+  "en": "Reward points bait",
+  "at": "ai-analyzer.html"
+ },
+ "1b1h1sb": {
+  "en": "Matched: “<1/>” — 'Your reward points expire today, redeem now' links lead to pages that copy your card number and OTP. Check points only in your bank's own app.",
+  "at": "ai-analyzer.html"
+ },
+ "ps50rn": {
+  "en": "Fake traffic challan / FASTag notice",
+  "at": "ai-analyzer.html"
+ },
+ "l103nz": {
+  "en": "Matched: “<1/>” — Fake e-challan and FASTag messages carry links or app files that steal your bank details. Check fines only on echallan.parivahan.gov.in or your FASTag bank's app.",
+  "at": "ai-analyzer.html"
+ },
+ "z87kyc": {
+  "en": "Fake parcel delivery problem",
+  "at": "ai-analyzer.html"
+ },
+ "d74dwz": {
+  "en": "Matched: “<1/>” — 'Your parcel is held, update the address' messages lead to fake courier pages that charge a small fee to steal your card details. Track parcels only in the courier's own app or website.",
+  "at": "ai-analyzer.html"
+ },
+ "194tqzs": {
+  "en": "Telecom / SIM disconnection threat",
+  "at": "ai-analyzer.html"
+ },
+ "9iae9a": {
+  "en": "Matched: “<1/>” — TRAI and the Department of Telecom never call or message to cut your number. 'Upgrade to {0}G or eSIM' messages are used to take over your SIM and receive your OTPs.",
+  "at": "ai-analyzer.html"
+ },
+ "bmge5j": {
+  "en": "Pension arrears / pay revision bait",
+  "at": "ai-analyzer.html"
+ },
+ "1uwgvwu": {
+  "en": "Matched: “<1/>” — OROP, DA and pension arrears are credited automatically by PCDA/SPARSH. No one needs a fee, a link or your bank details to release them.",
+  "at": "ai-analyzer.html"
+ },
+ "8n87xr": {
+  "en": "'New number' family emergency",
+  "at": "ai-analyzer.html"
+ },
+ "teizya": {
+  "en": "Matched: “<1/>” — Fraudsters pose as a son, daughter or relative on a 'new number' and ask for urgent money. Call the person on their old, known number before sending anything.",
+  "at": "ai-analyzer.html"
+ },
+ "35bcnl": {
+  "en": "Emergency money demand",
+  "at": "ai-analyzer.html"
+ },
+ "c6dz7f": {
+  "en": "Matched: “<1/>” — 'Your relative is in hospital / with the police, pay now' calls rely on panic. Hang up and call your relative or the hospital or police station directly.",
+  "at": "ai-analyzer.html"
+ },
  "ei543j": {
   "en": "LOW RISK — STAY ALERT",
   "at": "ai-analyzer.html"
  },
- "1up0nr0": {
-  "en": "🧓 Pension, Arrears &amp; SPARSH Fraud",
+ "13pmd5a": {
+  "en": "Stock tips / trading group",
+  "at": "ai-analyzer.html"
+ },
+ "1j8hlhl": {
+  "en": "Matched: “<1/>” — WhatsApp and Telegram 'trading groups' show fake profits on a fake app, then block withdrawals. Invest only through a SEBI-registered broker's own app.",
+  "at": "ai-analyzer.html"
+ },
+ "xuisxj": {
+  "en": "Credit card offer or threat",
+  "at": "ai-analyzer.html"
+ },
+ "6yj5bz": {
+  "en": "Matched: “<1/>” — Limit increases, card upgrades and fee waivers are never done over a link or call that asks for your card number, CVV or OTP. Use your bank's own app.",
+  "at": "ai-analyzer.html"
+ },
+ "apxeum": {
+  "en": "JAN",
+  "at": "index.html"
+ },
+ "43yi9l": {
+  "en": "Jodhpur",
+  "at": "index.html"
+ },
+ "47c1dh": {
+  "en": "Rajasthan",
+  "at": "index.html"
+ },
+ "1072q6x": {
+  "en": "🔐 SIM swap follows fake telecom verification call",
+  "at": "index.html"
+ },
+ "6wilmx": {
+  "en": "West Bengal",
+  "at": "index.html"
+ },
+ "yr6ej4": {
+  "en": "State Cyber Cell bulletin",
+  "at": "index.html"
+ },
+ "1ndi1t3": {
+  "en": "Patna",
+  "at": "index.html"
+ },
+ "1fm15dj": {
+  "en": "Bihar",
+  "at": "index.html"
+ },
+ "11c7yk1": {
+  "en": "Havildar's spouse",
+  "at": "index.html"
+ },
+ "dzk0kh": {
+  "en": "Unit FWO alert",
+  "at": "index.html"
+ },
+ "kt8oc8": {
+  "en": "🎖️ Advance-fee trap on 'army auction' bikes page",
+  "at": "index.html"
+ },
+ "1q0krvj": {
+  "en": "Pune",
+  "at": "index.html"
+ },
+ "svmsw7": {
+  "en": "Maharashtra",
+  "at": "index.html"
+ },
+ "19cyh5v": {
+  "en": "🎖️ Fake Colonel sells phantom CSD car quota",
+  "at": "index.html"
+ },
+ "xyus5x": {
+  "en": "Jammu",
+  "at": "index.html"
+ },
+ "75wwz": {
+  "en": "J&amp;K",
+  "at": "index.html"
+ },
+ "1ns0lpo": {
+  "en": "Jhansi",
+  "at": "threat-map.html"
+ },
+ "1db3lvi": {
+  "en": "<1></1>Fake UPI / QR Reversal Fraud <2>{0}</2>",
+  "at": "threat-map.html"
+ },
+ "1ly99p0": {
+  "en": "<1></1>Loan App Traps &amp; Identity Theft <2>{0}</2>",
+  "at": "threat-map.html"
+ },
+ "q6tgwv": {
+  "en": "📈 Investment &amp; Crypto Ponzi Pitches",
   "at": "threat-map.html"
  },
  "1twnure": {
   "en": "<1/> targeted near <2><3/>, <4/></2> — pattern intercepted {0} min into the hour. Source: <5/>.",
-  "at": "threat-map.html"
- },
- "4p4uk4": {
-  "en": "Agniveer trainee's family",
-  "at": "threat-map.html"
- },
- "47c1dh": {
-  "en": "Rajasthan",
   "at": "threat-map.html"
  },
  "1xjll3l": {
@@ -4671,100 +4887,44 @@
   "en": "Report ⟶",
   "at": "threat-map.html"
  },
- "fbt113": {
-  "en": "📲 Fake UPI / QR Reversal Fraud",
-  "at": "threat-map.html"
- },
- "1pg24uo": {
-  "en": "Retired officer",
-  "at": "threat-map.html"
- },
- "109m48j": {
-  "en": "NCRP portal filing",
-  "at": "threat-map.html"
- },
- "abnn0r": {
-  "en": "Funds freeze initiated",
+ "c9m7wx": {
+  "en": "🤝 Fake Welfare Funds &amp; Martyr Charity Fraud",
   "at": "threat-map.html"
  },
  "17iie5i": {
   "en": "🪪 Loan App Traps &amp; Identity Theft",
   "at": "threat-map.html"
  },
- "5esnsz": {
-  "en": "Karnataka",
-  "at": "threat-map.html"
- },
- "pb81jc": {
-  "en": "🔐 OTP, KYC &amp; SIM-Swap Phishing",
-  "at": "threat-map.html"
- },
- "16bm8ve": {
-  "en": "Retired JCO",
+ "1pg24uo": {
+  "en": "Retired officer",
   "at": "threat-map.html"
  },
  "1si4r9n": {
   "en": "Kerala",
   "at": "threat-map.html"
  },
- "apxeum": {
-  "en": "JAN",
+ "1pw8q1w": {
+  "en": "Nagpur",
   "at": "index.html"
  },
- "4dp3te": {
-  "en": "🔐 Cloned bank page captures OTP, savings hit",
+ "pxcfde": {
+  "en": "🧓 'OROP arrears' processing-fee fraud on veteran",
   "at": "index.html"
  },
- "imsnuv": {
-  "en": "Station HQ circular",
+ "109m48j": {
+  "en": "NCRP portal filing",
   "at": "index.html"
  },
- "psrw95": {
-  "en": "🧓 Fake SPARSH KYC call drains pension account",
+ "7vb2u9": {
+  "en": "Thiruvananthapuram",
   "at": "index.html"
  },
- "tanzb8": {
-  "en": "Assam",
+ "1cw7d6w": {
+  "en": "🪪 Loan APK extorts family with morphed photos",
   "at": "index.html"
  },
- "1gjqvov": {
-  "en": "🚨 'Digital arrest' video call extorts family",
-  "at": "index.html"
- },
- "eiycn0": {
-  "en": "Defence civilian employee",
-  "at": "index.html"
- },
- "11c7yk1": {
-  "en": "Havildar's spouse",
-  "at": "index.html"
- },
- "xyus5x": {
-  "en": "Jammu",
-  "at": "index.html"
- },
- "75wwz": {
-  "en": "J&amp;K",
-  "at": "index.html"
- },
- "179z0v2": {
-  "en": "Officer's spouse",
-  "at": "index.html"
- },
- "d4vnm0": {
-  "en": "🤝 Martyr charity appeal traced to mule account",
-  "at": "index.html"
- },
- "148512d": {
-  "en": "Bhopal",
-  "at": "index.html"
- },
- "b1um7c": {
-  "en": "Madhya Pradesh",
-  "at": "index.html"
- },
- "10fhk81": {
-  "en": "Bank fraud-cell referral",
+ "4p4uk4": {
+  "en": "Agniveer trainee's family",
   "at": "index.html"
  },
  "1juinad": {
@@ -4775,76 +4935,56 @@
   "en": "FEB",
   "at": "index.html"
  },
- "1xfh1qy": {
-  "en": "📈 Crypto 'mentor' vanishes with unit group's corpus",
+ "tanzb8": {
+  "en": "Assam",
   "at": "index.html"
  },
- "43yi9l": {
-  "en": "Jodhpur",
-  "at": "index.html"
- },
- "1fm15dj": {
-  "en": "Bihar",
-  "at": "index.html"
- },
- "hgvsu4": {
-  "en": "Ahmedabad",
-  "at": "index.html"
- },
- "gpqfjf": {
-  "en": "Gujarat",
-  "at": "index.html"
- },
- "19cyh5v": {
-  "en": "🎖️ Fake Colonel sells phantom CSD car quota",
+ "a1kff6": {
+  "en": "Andhra Pradesh",
   "at": "index.html"
  },
  "9cm7p2": {
   "en": "Dehradun",
   "at": "threat-map.html"
  },
- "1q0krvj": {
-  "en": "Pune",
+ "1v1wzbs": {
+  "en": "Chandigarh",
   "at": "threat-map.html"
  },
- "1bzfaxk": {
-  "en": "<1></1>Investment &amp; Crypto Ponzi Pitches <2>{0}</2>",
+ "fbt113": {
+  "en": "📲 Fake UPI / QR Reversal Fraud",
   "at": "threat-map.html"
  },
- "1htzjzq": {
-  "en": "<1></1>Digital Arrest &amp; Fake Police Extortion <2>{0}</2>",
+ "1xjr5wn": {
+  "en": "🎖️ Officer Impersonation &amp; Advance-Fee Deals",
   "at": "threat-map.html"
  },
- "q6tgwv": {
-  "en": "📈 Investment &amp; Crypto Ponzi Pitches",
+ "abnn0r": {
+  "en": "Funds freeze initiated",
   "at": "threat-map.html"
  },
- "pxcfde": {
-  "en": "🧓 'OROP arrears' processing-fee fraud on veteran",
+ "16qbzdx": {
+  "en": "🚨 Digital Arrest &amp; Fake Police Extortion",
+  "at": "threat-map.html"
+ },
+ "16bm8ve": {
+  "en": "Retired JCO",
+  "at": "threat-map.html"
+ },
+ "1sngbbb": {
+  "en": "Hyderabad",
+  "at": "threat-map.html"
+ },
+ "1sw45py": {
+  "en": "Uttarakhand",
   "at": "index.html"
- },
- "1ns0lpo": {
-  "en": "Jhansi",
-  "at": "index.html"
- },
- "1k12toi": {
-  "en": "Uttar Pradesh",
-  "at": "index.html"
- },
- "7vb2u9": {
-  "en": "Thiruvananthapuram",
-  "at": "index.html"
- },
- "bkcxu0": {
-  "en": "<1></1>Officer Impersonation &amp; Advance-Fee Deals <2>{0}</2>",
-  "at": "threat-map.html"
  },
  "9j42cr": {
   "en": "MAR",
   "at": "index.html"
  },
- "1sw45py": {
-  "en": "Uttarakhand",
+ "1wtknx4": {
+  "en": "Telangana",
   "at": "index.html"
  },
  "rne3le": {
@@ -4857,10 +4997,6 @@
  },
  "anzq1u": {
   "en": "JUN",
-  "at": "index.html"
- },
- "a1kff6": {
-  "en": "Andhra Pradesh",
   "at": "index.html"
  },
  "a40inw": {

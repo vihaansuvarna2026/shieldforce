@@ -112,7 +112,9 @@
     const p = 1 / (1 + Math.exp(-z));
     // the readable words and phrases that pushed most towards "scam"
     const seen = new Set();
-    const why = parts.filter(([k, c]) => c > 0 && /^[wbt]:/.test(k) && !/\bz(url|upi|mobile|amount|tollfree)\b/.test(k))
+    const STOP = /^(to|the|a|an|and|or|of|on|in|at|for|is|are|be|you|your|my|me|i|we|our|it|this|that|with|from|by|as|hi|hello|dear|sir|madam|ji|hai|ka|ki|ke|ko|se|me|aap|apna|apne|please|pls|kindly|will|can|has|have|was|now|now|all|any|not|no|do|get|here|there)$/;
+    const useful = (k) => { const ws = k.slice(2).split(" "); return ws.some((w) => w.length > 2 && !STOP.test(w)) && !STOP.test(ws[0]) && !STOP.test(ws[ws.length - 1]); };
+    const why = parts.filter(([k, c]) => c > 0 && /^[wbt]:/.test(k) && !/\bz(url|upi|mobile|amount|tollfree)\b/.test(k) && useful(k))
       .sort((a, b) => b[1] - a[1]).map(([k]) => k.slice(2))
       .filter((p) => { if ([...seen].some((s) => s.includes(p) || p.includes(s))) return false; seen.add(p); return true; })
       .slice(0, 4);
