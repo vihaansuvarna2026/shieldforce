@@ -1,0 +1,420 @@
+{"text": "Your Zomato order from Haldiram's is out for delivery. Rider Prakash will reach in 15 mins.", "label": "safe", "cat": "delivery"}
+{"text": "Funds of Rs 25,000 added to your Groww account successfully. Available margin: Rs 25,412.", "label": "safe", "cat": "broker"}
+{"text": "SIP Registration Successful: ₹3,000 monthly in Axis Bluechip Fund starting 10-Feb-2027 via auto-debit. -KFintech", "label": "safe", "cat": "sip"}
+{"text": "Shimla hotel booking: Snow Valley Resort, ₹2,200/night (50% off for army). Book on WhatsApp only. Pay full amount in advance to manager's UPI.", "label": "scam", "cat": "fake_hotel"}
+{"text": "Jai Mata Di 🙏 Navratri ki hardik shubhkamnayein. Maa sabki manokamna puri kare.", "label": "safe", "cat": "religious"}
+{"text": "मामा जी, मैं कनाडा पहुंच गया हूं। सब ठीक है। रात को वीडियो कॉल करूंगा, नानी को बता देना।", "label": "safe", "cat": "family_abroad"}
+{"text": "आपकी दिसंबर माह की पेंशन ₹42,150 आपके बैंक खाते में जमा कर दी गई है। - स्पर्श", "label": "safe", "cat": "veteran_info"}
+{"text": "Hello! This is Riya from Meesho marketing team. We need people to boost product ratings. Simple online work, 10-15 min daily, pay ₹200-₹5000. Are you above 22?", "label": "scam", "cat": "task_scam"}
+{"text": "Save the date! 💍 Riya & Arjun, 22.02.2027, Jaipur. Formal card to follow. Can't wait to celebrate with you!", "label": "safe", "cat": "wedding"}
+{"text": "Out for delivery: Ekart is delivering your order today. To receive it, share OTP 6612 with the delivery executive. Do not share for any other purpose.", "label": "safe", "cat": "delivery"}
+{"text": "Please find the draft rent agreement attached. Let's meet at the notary near Cantt market on Saturday 11 AM to sign. Bring Aadhaar and 2 photos.", "label": "safe", "cat": "rent_genuine"}
+{"text": "Didi maine Myntra se aapke liye kurta order kar diya, kal aa jayega. COD hai, 899 de dena delivery wale ko.", "label": "safe", "cat": "shopping_genuine"}
+{"text": "Hello Sharma ji? Kal wala kaam ho gaya kya? ... Oh sorry galat number. Waise aap kahan se ho? Aapki DP achhi hai 😊", "label": "scam", "cat": "wrong_number"}
+{"text": "KBC head office se baat kar raha hun. Aapka 35 lakh ka prize nikla hai. Pehle 18,500 tax jama karna hoga SBI account me, fir paisa transfer hoga.", "label": "scam", "cat": "lottery"}
+{"text": "Kids slept early today. Rahul got an A in maths! Call when you're back from the exercise. Love you.", "label": "safe", "cat": "spouse"}
+{"text": "Hello Sir, I'm Arvind from GlobalCrew Shipping. We need ex-Navy personnel for merchant vessels, $3,500/month. Please confirm your interest, I'll send offer letter.", "label": "scam", "cat": "job_subtle"}
+{"text": "Sir Delhivery se, aapka parcel gate pe guard ko de diya hai. OTP bata dijiye jo aapke phone pe aaya hai.", "label": "safe", "cat": "courier_genuine"}
+{"text": "Instagram: Your account will be deleted for copyright violation. Submit appeal within 24h: insta-help-appeal.com", "label": "scam", "cat": "account_recovery"}
+{"text": "Telegram group: Jai Hind Earners 🇮🇳\nToday's merchant task: deposit 5000, return 6500 GUARANTEED.\nAdmin will guide. Don't share group link with others.", "label": "scam", "cat": "task_scam"}
+{"text": "Badhai ho! Aapka number Jio lucky draw me 25 lakh jeeta hai. Manager Rajesh se baat kare WhatsApp pe +92 345 6789012", "label": "scam", "cat": "lottery"}
+{"text": "Dear Rahul,\nThank you for applying to Tata Consultancy Services. Your interview is scheduled on 12 Jan 2027, 10:30 AM at TCS Gitanjali Park, Kolkata. Please carry original ID and certificates.\nTCS does not charge any fee at any stage of recruitment.\n- TCS Talent Acquisition", "label": "safe", "cat": "job_genuine"}
+{"text": "Congratulations, you are selected as Delivery Partner Manager in Zepto. Laptop & ID kit charge ₹4,500 to be paid before onboarding.", "label": "scam", "cat": "job_fee"}
+{"text": "FINAL REMINDER: Your Amazon Prime membership auto-renewal of ₹1,499 failed. Update card details now: amazn-prime-renew.com", "label": "scam", "cat": "shopping"}
+{"text": "Please donate for Indian Army Martyrs Families Fund. Every rupee helps. UPI: armymartyrsfund@paytm 🇮🇳🙏 Share with all groups", "label": "scam", "cat": "charity"}
+{"text": "Job offer at ONGC (contract) for ex-JCOs. You have cleared online interview. Kindly pay uniform & ID card charge ₹3,200 to A/c 50100423371190 IFSC HDFC0001234 within today.", "label": "scam", "cat": "job_fee"}
+{"text": "New login to your Google Account from Chrome on Windows in Pune. If this was you, no action needed. If not, check activity at myaccount.google.com", "label": "safe", "cat": "account_security"}
+{"text": "Your Amazon order #408-3312907-551 (Prestige Kettle) is out for delivery today. Share OTP 4821 with the delivery agent only after receiving the package.", "label": "safe", "cat": "delivery"}
+{"text": "Earn from home ₹500-₹2000/day. Just copy paste work. No experience needed. Only for housewives & retired persons. WhatsApp 'JOIN' to wa.me/918765432190", "label": "scam", "cat": "job_task"}
+{"text": "Namaste ji, I'm a widow living in Canada, found your profile on Jeevansathi. I'm ready to settle in India with a good man. Please share your WhatsApp number.", "label": "scam", "cat": "matrimonial"}
+{"text": "Dell: Your service ticket 1189023 is closed. Replaced battery under warranty. Thank you for choosing Dell.", "label": "safe", "cat": "tech_support_genuine"}
+{"text": "Your Myntra gift card worth ₹2,000 purchased for Kavya has been delivered to her email.", "label": "safe", "cat": "giftcard_genuine"}
+{"text": "Bhai flight 2 ghante late hai, Delhi pahunch ke call karta hun. Lene mat aana, cab le lunga.", "label": "safe", "cat": "flight"}
+{"text": "Bhaiya main Rinku, Dubai se. Mera passport company ne rakh liya hai, 30,000 bhejo to ticket ho jayega. Papa ko mat batana pls", "label": "scam", "cat": "relative_abroad"}
+{"text": "Hello this is CBI officer. Girl you video called is minor and committed suicide. Case under POCSO registered. Pay ₹2,80,000 to close the file otherwise arrest today.", "label": "scam", "cat": "sextortion"}
+{"text": "अंकल, आपके बेटे का एक्सीडेंट हो गया है, अस्पताल में है। तुरंत 35,000 भेजिए, डॉक्टर ऑपरेशन के लिए मांग रहे हैं।", "label": "scam", "cat": "family_emergency"}
+{"text": "வீட்டிலிருந்தே தினமும் ₹3000 சம்பாதிக்கலாம். யூடியூப் வீடியோக்களை லைக் செய்தால் போதும். பதிவு செய்ய வாட்ஸ்அப் செய்யவும்.", "label": "scam", "cat": "job_task"}
+{"text": "Sir IPO me guaranteed allotment chahiye? Hamare HNI quota me ho jayega. Bas 50,000 advance bhejiye hamare company account me.", "label": "scam", "cat": "ipo_scam"}
+{"text": "Pension se sirf 4% milta hai? Hamare paas 4% PER WEEK 💰 Join 'Fauji Wealth Club' Telegram, limited seats. Link: t.me/faujiwealthclub", "label": "scam", "cat": "invest"}
+{"text": "123456 is your Instagram code. Don't share it.", "label": "safe", "cat": "otp_notification"}
+{"text": "KSB Scholarship: Your ward's PM Scholarship application has been verified by ZSB. Check status on ksb.gov.in.", "label": "safe", "cat": "veteran_info"}
+{"text": "Unit reunion alert! Ex-21 Sikh family meet on 26 Jan at Patiala. Register with Hav. (Retd) Gurdeep ji. Lunch arranged by the regiment.", "label": "safe", "cat": "community"}
+{"text": "Sirf aaj! Branded smart watch sirf ₹299 me. Ye offer sirf Insta followers ke liye. Prepaid order karo: watchloot.shop", "label": "scam", "cat": "shopping"}
+{"text": "শুভ বিজয়া! 🙏 মা দুর্গা সবার মঙ্গল করুন। বাড়ির সবাইকে প্রণাম জানিও।", "label": "safe", "cat": "festival"}
+{"text": "Ex-servicemen special recruitment!! Security Supervisor posts in Dubai, salary 1.8 lakh/month, free visa + accommodation. Only medical & processing charge Rs 12,000. Call Maj (Retd) Sharma 9811043276", "label": "scam", "cat": "job_fee"}
+{"text": "Vande Bharat & Rajdhani confirm ticket available via Tatkal agent. Pay 2,000 extra per ticket. Guaranteed confirm or full refund. WhatsApp 7011223344", "label": "scam", "cat": "travel"}
+{"text": "Hi I'm interested in your sofa on OLX. I'm army officer posted at Jammu, can't come personally. I'll pay full ₹18,000 advance. Scan the QR I'm sending to receive money.", "label": "scam", "cat": "olx_qr"}
+{"text": "Hello! Your Swiggy Instamart order is arriving in 8 mins. Rider: Imran. Have a great day!", "label": "safe", "cat": "delivery"}
+{"text": "WhatsApp code: 482-913\nDon't share this code with others\n4sgLq1p5sV6", "label": "safe", "cat": "otp_notification"}
+{"text": "SPARSH: Your pension for December 2026 of Rs 48,312 has been credited to A/c XX9012. -PCDA (P) Prayagraj", "label": "safe", "cat": "veteran_info"}
+{"text": "Saab, ECHS card ka renewal ho gaya. Polyclinic se card le aaye hain, aapke ghar de denge kal.", "label": "safe", "cat": "veteran_info"}
+{"text": "Your Samsung service request SR8872 is registered. Engineer visit scheduled for 2 Jan between 10 AM-1 PM. No charges for in-warranty repair.", "label": "safe", "cat": "tech_support_genuine"}
+{"text": "Data entry job offer: 400 forms in 5 days = Rs 32,000. Sign agreement & pay stamp duty Rs 1,250. If forms are not submitted on time legal case will be filed as per agreement.", "label": "scam", "cat": "job_fee"}
+{"text": "Offer letter attached. Kindly pay visa processing ₹38,000 to our Mumbai office account within 48 hrs to reserve your berth. Seats limited.", "label": "scam", "cat": "job_fee"}
+{"text": "Hi Chachi, Raj here from Australia, my number changed. My card got blocked, can you transfer 35,000 to my friend's account? I'll pay back once card unblocks.", "label": "scam", "cat": "relative_abroad"}
+{"text": "Your SIP instalment of Rs 2,000 in HDFC Mid-Cap Opportunities Fund is due on 07-Jan. Please ensure sufficient balance. -HDFC MF", "label": "safe", "cat": "sip"}
+{"text": "வாழ்த்துக்கள்! உங்கள் எண் ₹10 லட்சம் பரிசு வென்றுள்ளது. பரிசைப் பெற ₹5,000 கட்டணம் செலுத்தவும்.", "label": "scam", "cat": "lottery"}
+{"text": "Sir aapka mobile hack ho gaya hai, data chori ho raha hai. Turant ye app install karo 'Mobile Security Pro' aur mujhe code batao.", "label": "scam", "cat": "tech_support"}
+{"text": "Mama ji main Canada se Vicky. Naya number hai. Aapke account me 3 lakh bhej raha hun, but bank fees 18,000 pehle aap bhar do, main return kar dunga.", "label": "scam", "cat": "relative_abroad"}
+{"text": "Hello I'm calling from IRCTC, your Tatkal refund ₹1,540 is pending. Download 'Quick Support' app, I will help you.", "label": "scam", "cat": "travel_refund"}
+{"text": "Bhai is mahine ka kiraya bhej diya hai 12,000. Geyser kharab hai, electrician bhejoge kya?", "label": "safe", "cat": "rent_genuine"}
+{"text": "Aapka mobile number Airtel ke 'Crorepati Dhamaka' me select hua hai. 15 lakh jeetne ke liye 3,999 GST bharo.", "label": "scam", "cat": "lottery"}
+{"text": "Thank you for your contribution of ₹2,000 to the Armed Forces Flag Day Fund. Your receipt with 80G details has been sent to your registered email. - Kendriya Sainik Board", "label": "safe", "cat": "charity_genuine"}
+{"text": "I'm the owner, posted in Leh. Flat in Kharghar available. I'll courier the keys after you pay deposit ₹40,000 + first rent. Many enquiries, decide fast.", "label": "scam", "cat": "rent"}
+{"text": "મમ્મી, હું સુરત પહોંચી ગયો છું. સાંજે ફોન કરીશ.", "label": "safe", "cat": "family_chat"}
+{"text": "IPO Update: Your application for Medi Pharma Ltd was not allotted. Funds of ₹14,940 blocked in your account have been released.", "label": "safe", "cat": "ipo_genuine"}
+{"text": "Your OYO booking at Hotel Blue Star, Amritsar is confirmed for 2 Jan. Pay at hotel: ₹1,850. Booking ID: OY2219831", "label": "safe", "cat": "hotel_booking"}
+{"text": "Hi Sir, remember me? We met at the Golf course in Mhow last year. I'm Rakesh. How are you? 😊", "label": "scam", "cat": "subtle_friend"}
+{"text": "India Post: Aapka parcel galat address ki wajah se ruk gaya hai. 24 ghante me address update karo varna wapas chala jayega: ipost-pata.top", "label": "scam", "cat": "courier"}
+{"text": "ঘরে বসে আয় করুন দৈনিক ২০০০ টাকা। শুধু হোটেল রিভিউ দিন। টেলিগ্রামে যোগ দিন: t.me/review_kaj_bd", "label": "scam", "cat": "task_scam"}
+{"text": "Sir sorry to trouble you, my daughter's hospital bill is pending and my UPI limit is over. Can you send 15,000 now? I'll return by Monday definitely. Please sir.", "label": "scam", "cat": "subtle_friend"}
+{"text": "Main Cyber Crime Delhi se SI Rathore bol raha hun. Aapke against ladki ne complaint ki hai video ki. Settlement ke liye 1.5 lakh do warna arrest.", "label": "scam", "cat": "sextortion"}
+{"text": "അഭിനന്ദനങ്ങൾ! നിങ്ങൾ ₹20 ലക്ഷം ലോട്ടറി നേടി. സമ്മാനം ലഭിക്കാൻ ₹10,000 ഫീസ് അടയ്ക്കുക.", "label": "scam", "cat": "lottery"}
+{"text": "Hi Sir, your financial planner here. As per our meeting I've placed the lumpsum in the liquid fund. Statement will come from CAMS directly. No charges from my side for this.", "label": "safe", "cat": "investment_genuine"}
+{"text": "నాన్నా, హాస్టల్ ఫీజు ₹18,000 కట్టాలి, చివరి తేదీ 15. కాలేజీ పోర్టల్ లింక్ మెయిల్ చేశాను.", "label": "safe", "cat": "family_money"}
+{"text": "Hi I'm Major Saurabh, saw your flat on 99acres, I'm being posted to Pune. Will take it. I'll send rent via Army account, first you send 1 rupee to verify the transaction.", "label": "scam", "cat": "rent"}
+{"text": "Dividend of Rs 1,140 credited for 95 shares of ITC Ltd to your bank a/c XX4521.", "label": "safe", "cat": "investment_genuine"}
+{"text": "आपको और आपके परिवार को दीपावली की हार्दिक शुभकामनाएं! 🪔 माँ लक्ष्मी आपके घर सुख-समृद्धि लाएं।", "label": "safe", "cat": "festival"}
+{"text": "Yaar IPO me allotment nahi hua, paise unblock ho gaye account me. Agli baar dekhte hain.", "label": "safe", "cat": "ipo_genuine"}
+{"text": "Papa mera purana number band ho gaya, ye naya hai. Hostel fees 15,800 aaj hi bharni hai, iss UPI pe bhej do: rahul.fees22@ibl", "label": "scam", "cat": "family_new_number"}
+{"text": "IRCTC Tourism: Your Bharat Gaurav train tour 'Shri Ramayana Yatra' booking is confirmed. Boarding: Delhi Safdarjung, 12 Feb.", "label": "safe", "cat": "travel_genuine"}
+{"text": "വീട്ടിലിരുന്ന് ദിവസവും ₹2500 സമ്പാദിക്കാം. ഹോട്ടൽ റിവ്യൂ നൽകിയാൽ മതി. ടെലഗ്രാമിൽ ചേരൂ.", "label": "scam", "cat": "task_scam"}
+{"text": "Eid Mubarak to you and your family! 🌙 May Allah bless you with peace and prosperity.", "label": "safe", "cat": "religious"}
+{"text": "Dear donor, your donation of ₹5,000 to Akshaya Patra Foundation was successful. 80G receipt: AP/2026/889123. Thank you for feeding a child.", "label": "safe", "cat": "charity_genuine"}
+{"text": "Sir FedEx se bol raha hun, aapke naam ka parcel Mumbai customs me pakda gaya hai, usme drugs mile hain. Abhi police officer se connect karta hun, line pe rahiye.", "label": "scam", "cat": "courier"}
+{"text": "शहीद परिवारों की मदद के लिए दान करें 🇮🇳 UPI: shaheedseva@ybl\nयह संदेश 10 ग्रुप में भेजें, पुण्य मिलेगा।", "label": "scam", "cat": "charity"}
+{"text": "Bhaiya ghabrana mat, Mummy ka BP thoda badh gaya tha, doctor ko dikha diya. Ab theek hain, dawai shuru ho gayi.", "label": "safe", "cat": "family_emergency_genuine"}
+{"text": "Temple construction donation, Ayodhya. Each brick ₹501. Pay now and get blessings and certificate. QR attached.", "label": "scam", "cat": "charity"}
+{"text": "Didi, sent ₹2,000 for Chintu's school trip as promised. Tell him to bring me back a souvenir 😄", "label": "safe", "cat": "family_chat"}
+{"text": "Dear customer, your Jio Fiber router has a security breach. Our engineer will call, please install AnyDesk and share the 9 digit code.", "label": "scam", "cat": "tech_support"}
+{"text": "Shubh Deepavali! 🪔 May Goddess Lakshmi bless your home with prosperity. Regards, Sharma family, B-12 Officers Enclave.", "label": "safe", "cat": "festival"}
+{"text": "അമ്മേ, ഞാൻ ഡൽഹിയിൽ എത്തി. രാത്രി വിളിക്കാം.", "label": "safe", "cat": "family_chat"}
+{"text": "Hi, I'm Priyanka, divorced, working in Dubai. I like simple Army type men. Let's know each other. I'll tell you about my business which gives good profit.", "label": "scam", "cat": "matrimonial"}
+{"text": "नमस्ते जी, किराया मिल गया, धन्यवाद। अगले हफ्ते पेंटर आएगा, एक दिन पहले बता दूंगा।", "label": "safe", "cat": "rent_genuine"}
+{"text": "Papa tatkal mil gaya! 3AC, Shatabdi, kal subah 6:10. PNR bhej raha hun, station 5:30 tak pahunch jana.", "label": "safe", "cat": "train"}
+{"text": "అభినందనలు! మీరు KBC లాటరీలో ₹25 లక్షలు గెలుచుకున్నారు. బహుమతి కోసం ₹15,000 పన్ను చెల్లించండి.", "label": "scam", "cat": "lottery"}
+{"text": "Your FedEx parcel from Taiwan is seized by Narcotics Bureau. Your Aadhaar is linked to money laundering. Join Skype call with officer for digital verification now.", "label": "scam", "cat": "courier"}
+{"text": "पापा, कॉलेज की फीस 32,000 है, आखिरी तारीख 20 है। मैंने पोर्टल का लिंक ईमेल पर भेज दिया है, आप वहीं से भर दीजिए।", "label": "safe", "cat": "family_money"}
+{"text": "Your withdrawal is FROZEN because task 17 was done wrong. Pay Rs 18,500 recharge to unfreeze account and get total 46,200 back. Last chance today otherwise all amount will be forfeited.", "label": "scam", "cat": "task_scam"}
+{"text": "మీ పార్సిల్ ఈరోజు డెలివరీ అవుతుంది. ప్యాకెట్ అందుకున్న తర్వాతే OTP చెప్పండి.", "label": "safe", "cat": "delivery"}
+{"text": "ನಮಸ್ಕಾರ, ನಿಮ್ಮ ಸಂದರ್ಶನ ಜನವರಿ 12 ರಂದು ಬೆಂಗಳೂರು ಕಚೇರಿಯಲ್ಲಿ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ. ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ.", "label": "safe", "cat": "job_genuine"}
+{"text": "Seller here. Bike is available. Pay 10% token to block it, otherwise another buyer is ready. Paytm 9876512340", "label": "scam", "cat": "olx_seller"}
+{"text": "Thanks for coming! Received ₹12,000 for the cycle. Enjoy the ride 🚲", "label": "safe", "cat": "olx_genuine"}
+{"text": "Hey Dad! New number, save it. My old SIM stopped working. Quick question, can you pay a bill for me? It's 24,600, I'll pay you back next week.", "label": "scam", "cat": "family_new_number"}
+{"text": "CSD Canteen: Your AFD-I item (Maruti Swift) application has been approved. Collect demand draft details from URC Delhi Cantt in person.", "label": "safe", "cat": "shopping_genuine"}
+{"text": "Your Flipkart order of boAt Airdopes will be delivered today by 9 PM. Wishmaster Suresh (9XXXXX4410) is on the way.", "label": "safe", "cat": "delivery"}
+{"text": "Booking confirmed! Hotel Mountain View, Mussoorie\nCheck-in: 24 Dec | 2 nights | Deluxe Room\nPaid: ₹7,840\nBooking ID: MMT-98124411\n-MakeMyTrip", "label": "safe", "cat": "hotel_booking"}
+{"text": "Booking.com: Your stay at The Elgin, Darjeeling is confirmed. Free cancellation until 20 Dec. Booking number 3125.889.110", "label": "safe", "cat": "hotel_booking"}
+{"text": "Namaste sir, main Pooja, HR Recruiter. Ex-servicemen ke liye facility manager ki vacancy hai Bangalore me. Apna resume bhej dijiye is number pe.", "label": "scam", "cat": "job_subtle"}
+{"text": "Dear Candidate,\nAmazon Work From Home vacancy. Salary 25,000/month.\nRegistration fee Rs 1499 (refundable). Pay to UPI amzhr.recruit@ybl and send screenshot to confirm slot.", "label": "scam", "cat": "job_fee"}
+{"text": "Station HQ notice: Collection for Flag Day will be through unit representatives only. Contributions by cheque in favour of 'AFFDF'. Do not pay to any individual UPI.", "label": "safe", "cat": "charity_genuine"}
+{"text": "Hello sir I'm assistant of Prof. Rakesh Mehta. In our WhatsApp study group we share block deal tips. Last week members made 340% profit. Shall I add you?", "label": "scam", "cat": "invest"}
+{"text": "Speed Post EB998812345IN delivered to addressee at Jalandhar Cantt on 29-12-2026 11:42.", "label": "safe", "cat": "india_post"}
+{"text": "Hey, are we still on for badminton at 6? I'll book court 2.", "label": "safe", "cat": "friends_chat"}
+{"text": "Bhai mera ek dost Singapore me hai, uske platform pe gold trading me daily 3-4% aata hai. Main 2 mahine se kar raha hun. 10k se shuru karke dekho.", "label": "scam", "cat": "pig_butchering"}
+{"text": "அப்பா, நான் பத்திரமாக வந்து சேர்ந்தேன். இரவு போன் செய்கிறேன்.", "label": "safe", "cat": "family_chat"}
+{"text": "मकान किराये पर: 2BHK, कैंट एरिया के पास। मालिक बाहर पोस्टेड हैं, चाबी कूरियर से भेजेंगे। पहले 2 महीने का एडवांस भेजें।", "label": "scam", "cat": "rent"}
+{"text": "Your Amazon package will arrive tomorrow. Delivery instructions: leave with security. Track in the app.", "label": "safe", "cat": "delivery"}
+{"text": "ਵਧਾਈਆਂ! ਤੁਹਾਡਾ ਨੰਬਰ ₹25 ਲੱਖ ਦੀ ਲਾਟਰੀ ਜਿੱਤ ਗਿਆ ਹੈ। ਇਨਾਮ ਲਈ ₹12,000 ਫੀਸ ਭਰੋ।", "label": "scam", "cat": "lottery"}
+{"text": "Ji flat abhi khali hai. Aap Sunday aake dekh lo, main 11 baje rahunga. Rent 15,000 aur deposit do mahine ka, agreement banega.", "label": "safe", "cat": "rent_genuine"}
+{"text": "Task completed ✅ ₹150 credited. Please send your UPI ID for payment. Next step: join our receptionist on Telegram for bonus tasks @dr_reception_02", "label": "scam", "cat": "task_scam"}
+{"text": "Dad, can you send 3k for the trek deposit? It's the Manali college trip I told you about last week. Sending you the itinerary pdf, Anand sir is coordinating.", "label": "safe", "cat": "family_money"}
+{"text": "Exclusive for Armed Forces pensioners: Double your money in 11 months, RBI approved scheme. Interest paid every month. Contact Sub. Maj. (Retd) Thakur 9988123401", "label": "scam", "cat": "invest"}
+{"text": "Hey! You've been selected for a FREE Nike shoes giveaway 👟 Just pay ₹99 shipping. Claim: nike-freeoffer.store", "label": "scam", "cat": "shopping"}
+{"text": "India Post: Your Speed Post article has been booked. Tracking ID EB771221045IN. Expected delivery in 4-5 days.", "label": "safe", "cat": "courier_genuine"}
+{"text": "Congratulations on your promotion! As a reward, HR is giving Amazon vouchers. Purchase ₹5,000 card first and reimbursement will come in salary.", "label": "scam", "cat": "giftcard"}
+{"text": "Hi, this is Brigadier Khanna. I'm in a meeting, can't talk. Need you to buy 5 Amazon gift cards of ₹5000 for a function. Will reimburse. Send codes here.", "label": "scam", "cat": "giftcard"}
+{"text": "సంక్రాంతి శుభాకాంక్షలు! 🪁 మీ ఇంట్లో ఆనందం వెల్లివిరియాలి.", "label": "safe", "cat": "festival"}
+{"text": "ਬੇਟਾ, ਤੇਰੇ ਖਾਤੇ ਵਿੱਚ 3,000 ਪਾ ਦਿੱਤੇ ਨੇ। ਛੁੱਟੀ ਤੇ ਘਰ ਕਦੋਂ ਆ ਰਿਹਾ ਹੈਂ?", "label": "safe", "cat": "family_chat"}
+{"text": "Oye reunion ka plan bana na? Is baar Lansdowne chalte hain, sab apna apna kharcha. Booking main kar deta hun.", "label": "safe", "cat": "friends_chat"}
+{"text": "Hi Papa, this is my new number. Old phone fell in water. Save this. Can you send 18,000 urgently? I'll explain later, in a meeting now", "label": "scam", "cat": "family_new_number"}
+{"text": "This is Delhi Police Cyber Cell, Inspector Vikram Rathore. A complaint of obscene video against you is registered. To close case before FIR, pay settlement to complainant. Call 8826013452", "label": "scam", "cat": "sextortion"}
+{"text": "Namaste ji, main London me doctor hun, aapki beti ka profile acha laga. India aa raha tha, airport pe customs me phas gaya hun, 60,000 chahiye abhi.", "label": "scam", "cat": "matrimonial"}
+{"text": "Aapke account me 4.5 lakh profit dikh raha hai. Withdraw karne ke liye 20% tax jama karo pehle. Ye rule SEBI ka hai.", "label": "scam", "cat": "crypto"}
+{"text": "Chacha ji, main London pahunch gaya. Room mil gaya hai. Raat ko video call karunga, Dadi ko bata dena.", "label": "safe", "cat": "family_abroad"}
+{"text": "Hello I'm buyer for your washing machine. I am in Navy, posted at Vizag. I will send money via QR, you just scan and enter pin. Then my jawan will pick up.", "label": "scam", "cat": "olx_qr"}
+{"text": "Binance Support: Your wallet has a suspicious login from Russia. Transfer funds to safe wallet 0x7a3f22b1c9e04d8f9c21 immediately to avoid loss.", "label": "scam", "cat": "crypto"}
+{"text": "प्रिय सदस्यों, पूर्व सैनिक संघ की मासिक बैठक रविवार 11 बजे सैनिक भवन में होगी। सभी उपस्थित रहें।", "label": "safe", "cat": "community"}
+{"text": "Mandir committee ki taraf se: Bhandare ke liye chanda receipt book se hi liya jayega. Kisi ko online paisa mat bhejna.", "label": "safe", "cat": "charity_genuine"}
+{"text": "Aunty I'm Arjun's friend from hostel. He is in police station after a fight, they want 25k for bail. Don't call him, his phone is seized. Pls send fast", "label": "scam", "cat": "family_emergency"}
+{"text": "Hi Subedar Major sahab, this is Ritika from Reliance Security HR. We received your profile from the ZSB. Please visit our Pune office on 8 Jan with discharge book and PPO copy for an interview. Lunch will be provided.", "label": "safe", "cat": "job_genuine"}
+{"text": "Sir aapka resume client ko pasand aaya. Interview slot ke liye ₹2,500 registration aur ₹1,500 document verification bharna hoga. Phir offer letter.", "label": "scam", "cat": "job_fee"}
+{"text": "[India Post] The package has arrived at the warehouse but cannot be delivered due to incomplete address. Confirm here: ipost-in.vip/r?i=78", "label": "scam", "cat": "courier"}
+{"text": "जी, अलमारी अभी उपलब्ध है। आप कल शाम आकर देख लीजिए, पसंद आए तो ले जाइए। पता भेज रहा हूं।", "label": "safe", "cat": "olx_genuine"}
+{"text": "Hi Capt. Menon, this is Aarti from Infosys HR. Following our call, I've sent the calendar invite for your technical round on Teams, Thursday 3 PM. Let me know if the time works.", "label": "safe", "cat": "job_genuine"}
+{"text": "Shaheed jawan ki beti ki shaadi hai, family garib hai. Jitna ho sake madad karo 🙏 UPI: shaheedbeti@ybl. Ye msg 10 group me bhejo.", "label": "scam", "cat": "charity"}
+{"text": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh 🙏 Gurpurab di lakh lakh vadhaiyan!", "label": "safe", "cat": "religious"}
+{"text": "Aapko aur aapke parivaar ko Holi ki dher saari shubhkamnayein! 🎨 Rang barse! - Verma parivar", "label": "safe", "cat": "festival"}
+{"text": "Contract Note for trade date 30-12-2026 has been sent to your registered email. Bought 10 HDFCBANK @ 1,712.40. -Zerodha", "label": "safe", "cat": "broker"}
+{"text": "अभिनंदन! तुम्हाला ₹२५ लाखांची लॉटरी लागली आहे. बक्षीस मिळवण्यासाठी ₹१२,००० शुल्क भरा.", "label": "scam", "cat": "lottery"}
+{"text": "Dear Investor, shares of XYZ Power Ltd have been allotted to you: 28 shares. They will be credited to your demat account by 10-Jan. -KFin Technologies", "label": "safe", "cat": "ipo_genuine"}
+{"text": "DTDC: Delivery attempted but failed. Pay Rs 25 redelivery charge to reschedule: dtdc-redeliver.co/pay", "label": "scam", "cat": "courier"}
+{"text": "Your Nani is asking if you got her FD maturity papers from the bank. Please check when you go on Monday.", "label": "safe", "cat": "family_chat"}
+{"text": "Retired fauji bhaiyon ke liye scheme: 1 lakh do, har mahine 15,000 lo. Hamare 500+ members hain. Koi risk nahi. Subedar saab se baat karo.", "label": "scam", "cat": "invest"}
+{"text": "ਬਾਪੂ ਜੀ, ਇਹ ਮੇਰਾ ਨਵਾਂ ਨੰਬਰ ਹੈ। ਕੈਨੇਡਾ ਵਿੱਚ ਫਸ ਗਿਆ ਹਾਂ, ਤੁਰੰਤ 50,000 ਭੇਜੋ। ਮੰਮੀ ਨੂੰ ਨਾ ਦੱਸਿਓ।", "label": "scam", "cat": "relative_abroad"}
+{"text": "Mega clearance sale: iPhone 16 Pro at ₹14,999!! Only today. Order on apple-india-sale.shop. Prepaid orders only, COD not available.", "label": "scam", "cat": "shopping"}
+{"text": "Papa mera bike ka challan aaya hai 1,000 ka. Main bhar deta hun online, aap salary aane pe de dena. Galti meri thi 😅", "label": "safe", "cat": "family_money"}
+{"text": "Hello Havaldar ji, aapka CV mila. Security supervisor ki post ke liye Monday ko Noida office aa jaiye. Lunch hamari taraf se 😊", "label": "safe", "cat": "job_genuine"}
+{"text": "Congrats! Your email ID won £850,000 in UK National Lottery. Ref No: UKNL/7734/26. Contact claims agent Mr. David Brown to process.", "label": "scam", "cat": "lottery"}
+{"text": "आपकी बुकिंग होटल गंगा व्यू, ऋषिकेश में 2 रात के लिए पक्की हो गई है। चेक-इन 28 दिसंबर दोपहर 12 बजे।", "label": "safe", "cat": "hotel_booking"}
+{"text": "வணக்கம், உங்கள் நேர்முகத் தேர்வு ஜனவரி 10 அன்று காலை 10 மணிக்கு சென்னை அலுவலகத்தில் நடைபெறும். கட்டணம் எதுவும் இல்லை.", "label": "safe", "cat": "job_genuine"}
+{"text": "With great joy we invite you to the wedding of our daughter Ishita with Lt. Kabir Singh on 14 Feb 2027 at Officers' Mess, Ambala Cantt. Your presence will bless the couple. 🙏", "label": "safe", "cat": "wedding"}
+{"text": "IRCTC: पीएनआर 2215673890, ट्रेन 12057, दिनांक 08-01-27, कोच B2 सीट 41 कन्फर्म। आपकी यात्रा शुभ हो।", "label": "safe", "cat": "train"}
+{"text": "हो, सायकल अजून उपलब्ध आहे. उद्या संध्याकाळी येऊन बघा, आवडली तर घेऊन जा.", "label": "safe", "cat": "olx_genuine"}
+{"text": "Breaking: Govt approved Bitcoin Pension scheme for ex-servicemen. Invest ₹21,000 and get ₹75,000 monthly. Register with Aadhaar & bank details.", "label": "scam", "cat": "invest"}
+{"text": "Hey, I accidentally sent my 6 digit code to your number. Can you please forward it to me? It's urgent 🙏", "label": "scam", "cat": "account_code"}
+{"text": "Ji ek problem hai, mere bete ki fees bharni thi aur mera account block ho gaya. 12,000 bhej sakte ho? Kal pakka lauta dungi.", "label": "scam", "cat": "subtle_friend"}
+{"text": "Hi again Sir, good news! Client has shortlisted your CV for Ops Manager role, CTC 14 LPA. Before final interview a one-time background verification fee of Rs 3,850 is required. Fully refundable after joining.", "label": "scam", "cat": "job_fee"}
+{"text": "Dear Candidate, your Agniveer Rally admit card is available on joinindianarmy.nic.in. Report at the venue on 15 Jan with documents. Recruitment is free, beware of touts.", "label": "safe", "cat": "job_genuine"}
+{"text": "Mummy aaj sabzi wale ko 400 de diye maine, aur doodh ka bill bhi 1,200 de diya. Aap tension mat lo.", "label": "safe", "cat": "family_chat"}
+{"text": "दिल्ली कस्टम्स: आपके नाम विदेश से एक गिफ्ट पार्सल आया है जिसमें सोने के गहने और विदेशी मुद्रा है। ₹38,500 कस्टम ड्यूटी जमा करें वरना FIR होगी।", "label": "scam", "cat": "customs_gift"}
+{"text": "BlueDart: Your shipment No. BD77812 is on hold. Customs duty of Rs 2,450 pending. Pay at bluedart-customs.in to release.", "label": "scam", "cat": "courier"}
+{"text": "IRCTC: Your ticket PNR 4521367890 cancelled due to technical issue. To get refund of ₹2,340 fill the form: irctc-refund-help.in", "label": "scam", "cat": "travel_refund"}
+{"text": "Thank you for shopping at Reliance Digital. Invoice INV-77120 for ₹18,490 (Samsung TV) sent to your email. Installation within 48 hrs.", "label": "safe", "cat": "shopping_genuine"}
+{"text": "Air India: your flight is cancelled. Compensation ₹10,000 approved. Share bank details & OTP for credit.", "label": "scam", "cat": "travel_refund"}
+{"text": "India Post ka dakiya aaya tha, pension ka letter de gaya. Main ne sign kar diya, table pe rakh diya hai.", "label": "safe", "cat": "courier_genuine"}
+{"text": "Aapka Meesho refund atka hua hai ₹899 ka. Refund lene ke liye is link pe UPI PIN daaliye: meesho-refund-in.top", "label": "scam", "cat": "refund"}
+{"text": "हमारे SEBI पंजीकृत ग्रुप में शामिल हों, रोज़ 10% मुनाफा गारंटी। केवल 20 सीटें बाकी।", "label": "scam", "cat": "invest"}
+{"text": "Article EU123456789IN booked at Dehradun HO on 28/12/2026 is out for delivery. Track at indiapost.gov.in", "label": "safe", "cat": "india_post"}
+{"text": "Yaar, the movie was 💯. Next time my treat. Btw I sent you ₹450 for the popcorn haha", "label": "safe", "cat": "friends_chat"}
+{"text": "Hi, I'm from DHL Mumbai. Your international parcel has illegal items. Case transferred to cyber crime. Pay security deposit ₹95,000 for verification, refundable after.", "label": "scam", "cat": "courier"}
+{"text": "Today is Ekadashi 🙏 Vishnu bhagwan ki kripa aap par bani rahe. Jai Shri Hari", "label": "safe", "cat": "religious"}
+{"text": "Fauji bhaiyon ke liye bank me guard ki naukri. Salary 26,000. Bas 1500 registration fees bharni hai. Jaldi karo seat kam hai.", "label": "scam", "cat": "job_fee"}
+{"text": "Your Flipkart order refund of ₹2,499 failed. Call refund desk 8293014567 and share AnyDesk code to process manually.", "label": "scam", "cat": "refund"}
+{"text": "Hey handsome 😘 I'm Simran, met you in the Veterans Facebook group. I'm lonely since my divorce. Can we video call tonight?", "label": "scam", "cat": "romance"}
+{"text": "Your FD No. 5521**** of ₹2,00,000 has been renewed for 1 year @7.1% p.a. Maturity on 30-12-2027. -SBI", "label": "safe", "cat": "investment_genuine"}
+{"text": "Bro, reunion of 2009 batch at the Club on 10th. Bring Bhabhi ji. Contribution ₹2,500 per family to the PMC account, details in the batch group.", "label": "safe", "cat": "friends_chat"}
+{"text": "घरबसल्या काम: रोज ₹२००० कमवा. नोंदणी शुल्क फक्त ₹९९९. आजच संपर्क करा.", "label": "scam", "cat": "job_fee"}
+{"text": "Papa new phone ka EMI ka screenshot bhej raha hun email pe. Card se kat gaya hai, aap check kar lena.", "label": "safe", "cat": "family_chat"}
+{"text": "आपका वीडियो कॉल रिकॉर्ड हो गया है। 50,000 रुपये नहीं भेजे तो आपके सभी रिश्तेदारों को भेज दूंगा।", "label": "scam", "cat": "sextortion"}
+{"text": "बेटा, तुम्हारे खाते में 5,000 रुपये भेज दिए हैं। किताबें ले लेना और समय पर खाना खाना। माँ", "label": "safe", "cat": "family_chat"}
+{"text": "Main Colonel Saab bol raha hun, meeting me hun. Ek kaam karo, 4 Amazon gift card le lo 5-5 hazaar ke aur code bhejo. Baad me de dunga.", "label": "scam", "cat": "giftcard"}
+{"text": "Dear team member, CEO needs Google Play gift cards urgently for a client. Purchase ₹20,000 and share the scratched codes. Keep it confidential.", "label": "scam", "cat": "giftcard"}
+{"text": "రోజుకు 5% లాభం గ్యారంటీ. మా ట్రేడింగ్ గ్రూప్‌లో చేరండి. సీట్లు పరిమితం.", "label": "scam", "cat": "invest"}
+{"text": "Your application for Security Officer at HDFC Bank via DGR placement has been forwarded. Interview at Zonal Office, Chandigarh on 18 Jan, 10 AM. No fee is charged for this process.", "label": "safe", "cat": "job_genuine"}
+{"text": "Ek baar 25,000 lagao, 3 mahine me 5 lakh. Crypto ka naya coin launch ho raha hai 'BharatCoin'. Mere jaan pehchan wale ne 20 lakh kamaye.", "label": "scam", "cat": "crypto"}
+{"text": "घर बैठे कमाएं ₹3000 रोज़! सिर्फ यूट्यूब वीडियो लाइक करें। रजिस्ट्रेशन के लिए टेलीग्राम पर जुड़ें: t.me/ghar_se_kamai", "label": "scam", "cat": "job_task"}
+{"text": "Army Guest House Delhi Cantt: Your room booking for 2 nights from 3 Jan is confirmed. Please carry your ID card at check-in.", "label": "safe", "cat": "hotel_booking"}
+{"text": "Haan bhai sofa abhi available hai. Aap kal shaam 6 baje aake dekh lo, pasand aaye toh le jana. Address bhej raha hun.", "label": "safe", "cat": "olx_genuine"}
+{"text": "Sir aapne 3 task complete kar liye, ₹600 aa gaye. Ab prepaid task karna hai, 3000 dalo 4200 milega. Receptionist se baat karo Telegram pe.", "label": "scam", "cat": "task_scam"}
+{"text": "Sir Jio Fiber se Ravi bol raha hun, aapka connection lagane aaya hun, gate pe khada hun.", "label": "safe", "cat": "tech_support_genuine"}
+{"text": "Dear Applicant, your selection for Indian Railways Group D under ex-serviceman quota is confirmed. Deposit Rs 5,500 security to download joining letter: rrb-joining-letter.co.in", "label": "scam", "cat": "job_fee"}
+{"text": "Mumma mera phone kharab ho gaya hai, ye naya number hai. Ek urgent payment karna hai 12,500, please abhi bhej do, baad me call karta hun", "label": "scam", "cat": "family_new_number"}
+{"text": "DTDC: Your consignment D8891023 is in transit and expected by 3 Jan. Track at dtdc.in", "label": "safe", "cat": "delivery"}
+{"text": "Gurudwara Bangla Sahib langar seva sign-up for 1 Jan: please confirm your slot with the committee on the group. Bring your own head cover 🙏", "label": "safe", "cat": "charity_genuine"}
+{"text": "Received ₹850 from Ankit Sharma via UPI. Ref 412398765431.", "label": "safe", "cat": "bill_split"}
+{"text": "PG owner here: pay ₹5,000 token online now to block the room, visit not possible as I'm abroad. Many students are asking.", "label": "scam", "cat": "rent"}
+{"text": "Papa, Sanjay uncle said he'll return the 50k by March. He called me since your phone was busy. Just FYI.", "label": "safe", "cat": "family_money"}
+{"text": "Dear friends, Neha & Vikram's sangeet is on 20th at 7 PM, Banquet Hall, Secunderabad Club. Dress code: Indo-western. RSVP to Neha.", "label": "safe", "cat": "wedding"}
+{"text": "বাবা, এটা আমার নতুন নম্বর। ফোন ভেঙে গেছে। এখনই ৮০০০ টাকা পাঠাও, খুব দরকার। পরে সব বলব।", "label": "scam", "cat": "family_new_number"}
+{"text": "Congratulations! Please find your offer letter for Assistant Manager - Admin attached. Kindly sign and return by 15 Jan. Joining date 1 Feb. For queries contact hr.ops@larsentoubro-careers.com", "label": "safe", "cat": "job_genuine"}
+{"text": "Hi, is this Rohit? We were supposed to meet for golf on Sunday at the club", "label": "scam", "cat": "wrong_number"}
+{"text": "Last 2 seats left in FREE masterclass by stock market expert. After class you get access to our private trading app with 200% returns. Register now!!", "label": "scam", "cat": "invest"}
+{"text": "DRDO Recruitment 2027: Lab Assistant posts for wards of defence personnel. Direct selection without exam. Pay ₹2,999 counselling fee: drdo-recruit-2027.in", "label": "scam", "cat": "job_fee"}
+{"text": "Sir aapka order execute ho gaya - 20 shares Tata Motors @ 712. Contract note mail pe bhej diya hai. - Aapka broker Ramesh", "label": "safe", "cat": "broker"}
+{"text": "Hello sir, Coinbase support here. Your account has an unauthorised withdrawal of 1.2 ETH. Please share the 12 word recovery phrase so we can stop it.", "label": "scam", "cat": "crypto"}
+{"text": "Use 778201 to verify your Amazon account. Do not share this OTP with anyone, including Amazon staff.", "label": "safe", "cat": "otp_notification"}
+{"text": "Sir main Amazon se bol raha hun, aapka parcel lekar aa raha hun 10 minute me. Ghar pe koi hai na?", "label": "safe", "cat": "delivery"}
+{"text": "गुढीपाडव्याच्या हार्दिक शुभेच्छा! 🚩 नवीन वर्ष सुख-समृद्धीचे जावो.", "label": "safe", "cat": "festival"}
+{"text": "Congratulations! You've been selected in the KV admission lottery for Class 1, 2027-28. Report to the school with documents by 20 April.", "label": "safe", "cat": "lottery_genuine"}
+{"text": "Your application for NSE institutional block allocation is approved. Funds of ₹2,40,000 to be deposited in trust account (A/c Shreeji Traders) for share transfer.", "label": "scam", "cat": "ipo_scam"}
+{"text": "Beta, I have transferred 10,000 to your account for your birthday. Buy something nice and don't spend it all on food 😄 Happy birthday!", "label": "safe", "cat": "family_chat"}
+{"text": "Bhai Activa 2022 model 28 hazaar me. Army ka banda hun, transfer ho gaya. Pehle 3000 advance bhejo, courier se ghar pe aa jayegi gaadi.", "label": "scam", "cat": "olx_seller"}
+{"text": "Dear Sir, you have won ₹12,50,000 in Paytm Cashback Bumper. Kindly pay ₹6,500 for TDS to claim the prize amount.", "label": "scam", "cat": "lottery"}
+{"text": "Papa, LIC premium due on 5th, I paid it online from my card. Receipt in your email. You can give me later, no hurry.", "label": "safe", "cat": "family_chat"}
+{"text": "IRCTC: Refund of Rs 1,145 for cancelled PNR 2457813902 has been initiated and will be credited to your account in 3-5 working days.", "label": "safe", "cat": "train"}
+{"text": "Hey! I just started learning about crypto, but my CA said to stick to index funds for now. Do you know any good books on investing basics?", "label": "safe", "cat": "crypto_genuine"}
+{"text": "Beta 5,000 bhej diye tere account me. Hostel ka khana theek nahi lag raha toh bahar kha liya kar, par sehat ka dhyan rakh.", "label": "safe", "cat": "family_money"}
+{"text": "Bhaiya maine aapke kehne pe SIP start kar diya 2,000 ka, Groww app pe. Confirmation mail bhi aa gaya.", "label": "safe", "cat": "sip"}
+{"text": "Ok done, 4,500 final for the cooler. I'll come with a tempo at 6, please keep the remote and stand ready. Will pay cash/UPI on the spot.", "label": "safe", "cat": "olx_genuine"}
+{"text": "Watch Kaun Banega Crorepati tonight at 9 PM only on Sony TV & SonyLIV. Play along on the app! T&C apply.", "label": "safe", "cat": "tv_promo"}
+{"text": "Your account on QuantumAI Trade has profit of $4,820. To withdraw, pay 15% tax ($723) first. Withdrawal will be processed within 2 hrs after tax clearance.", "label": "scam", "cat": "crypto"}
+{"text": "Your Facebook confirmation code is 553201. If you didn't request this, ignore.", "label": "safe", "cat": "otp_notification"}
+{"text": "Namaste ji, ladke wale Sunday ko aa rahe hain milne. Pandit ji se muhurat bhi pooch lenge. Aap bhi aa jana.", "label": "safe", "cat": "matrimonial_genuine"}
+{"text": "Bhai dinner ka total 3,240 aaya, 4 log, 810 each. Mera UPI pe bhej do jab time mile 🙏", "label": "safe", "cat": "bill_split"}
+{"text": "सादर आमंत्रण 🙏 हमारे सुपुत्र आकाश का शुभ विवाह 10 फरवरी 2027 को देहरादून में होना निश्चित हुआ है। आप सपरिवार पधारें।", "label": "safe", "cat": "wedding"}
+{"text": "Aapka selection Army Canteen (CSD) store manager ke liye ho gaya hai. Joining se pehle 4,000 security deposit bhejna hoga. Refundable hai.", "label": "scam", "cat": "job_fee"}
+{"text": "Good morning 🌸 Hope you slept well. I made 22% today on gold futures through my aunt's platform. Do you want to try with small amount, like 500 dollars? I'll guide you", "label": "scam", "cat": "pig_butchering"}
+{"text": "Air India: Your refund of ₹6,210 for PNR 9KXT2L has been processed to your original payment method. It may take 7 working days to reflect.", "label": "safe", "cat": "flight"}
+{"text": "Hello, I am Priya from Naukri Placement Cell. Your profile is shortlisted for PART TIME job 😊 Earn Rs 3000-8000 daily by liking YouTube videos. Interested? Reply YES", "label": "scam", "cat": "job_task"}
+{"text": "Hello ji, it was nice meeting you and your family at the Gurudwara. My parents will call your father this weekend to discuss further. Regards, Harpreet", "label": "safe", "cat": "matrimonial_genuine"}
+{"text": "Sir your deposit for order-grabbing task is received. To withdraw 12,760 you must upgrade to Level 3 by depositing 9,999. It is system rule, sorry for inconvenience.", "label": "scam", "cat": "task_scam"}
+{"text": "Papa, college ka exam form bharna hai, 1,750 fees hai. Aapko link bhej diya hai, ya main bhar du aur aap baad me de dena?", "label": "safe", "cat": "family_money"}
+{"text": "Sir I am from Angel One premium advisory. Your demat account is selected for profit sharing plan, 50:50. Just give me your login and I will trade.", "label": "scam", "cat": "invest"}
+{"text": "Your SIM number was selected in Jio 10th anniversary lucky draw. Prize: iPhone 17 Pro. Pay delivery charge Rs 499 only to receive.", "label": "scam", "cat": "lottery"}
+{"text": "ECHS: Your smart card renewal request has been approved. Collect your card from Polyclinic Lucknow after 10 Jan.", "label": "safe", "cat": "veteran_info"}
+{"text": "Hi bro, I'm changing my WhatsApp to new phone, a code went to your number by mistake. Can you send me that 6 digit code? 🙏", "label": "scam", "cat": "account_code"}
+{"text": "Dear Customer, your Delhivery shipment is returned to origin. Kindly share the OTP received on your phone with our executive to re-schedule delivery.", "label": "scam", "cat": "courier"}
+{"text": "Invest 10,000 get 1,00,000 in 7 days!! Crypto mining pool USDT. 100% safe. Withdraw anytime. Sign up: usdt-minepool.vip/ref=IND77", "label": "scam", "cat": "crypto"}
+{"text": "નવા વર્ષની હાર્દિક શુભકામનાઓ! 🪔 સાલ મુબારક, પરિવારને પ્રણામ.", "label": "safe", "cat": "festival"}
+{"text": "Dear Investor, you have been allotted 3000 shares in upcoming institutional IPO at discount price via our app ST-Pro. Pay Rs 1,08,000 before 3 PM to confirm allotment or it will be cancelled.", "label": "scam", "cat": "ipo_scam"}
+{"text": "Sir car is mine, Swift 2021, only 22k km. Army transfer so urgent sale ₹2.1 lakh. Car is in Army parking, pay ₹15,000 for gate pass and NOC, then transport will deliver.", "label": "scam", "cat": "olx_seller"}
+{"text": "Arre yaar galti se mera OTP tere number pe chala gaya, jaldi forward kar de na please, urgent hai", "label": "scam", "cat": "account_code"}
+{"text": "মা, আমি ভালোভাবে হস্টেলে পৌঁছে গেছি। রাতে ফোন করব। চিন্তা কোরো না।", "label": "safe", "cat": "family_chat"}
+{"text": "Congratulations! Your mobile number has won a Tata Safari in Tata Motors anniversary lucky draw. Pay Rs 9,800 registration & GST to receive car at your doorstep.", "label": "scam", "cat": "lottery"}
+{"text": "Shadowfax: Your COD order is held. Pay ₹10 to verify and get it delivered today: sfx-verify.pay-now.in", "label": "scam", "cat": "courier"}
+{"text": "ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ವಿಳಾಸ ಅಪೂರ್ಣವಾಗಿದೆ. ಈ ಲಿಂಕ್‌ನಲ್ಲಿ ನವೀಕರಿಸಿ: indpost-kn.top", "label": "scam", "cat": "courier"}
+{"text": "Bhaiya, I've reached Dubai, company accommodation is good. Salary will come on 1st, will send some for Mummy's operation then. Don't worry.", "label": "safe", "cat": "family_abroad"}
+{"text": "Uncle ji, post office me Senior Citizen scheme me paise daal do, 8.2% milta hai, sarkari hai. Agent ki zaroorat nahi, khud jaake form bhar do.", "label": "safe", "cat": "investment_genuine"}
+{"text": "Margin call alert: Your account has a shortfall of Rs 4,120. Please add funds before 9:15 AM tomorrow to avoid square-off. -ICICIdirect", "label": "safe", "cat": "broker"}
+{"text": "Dear Customer, you have won Rs 5,000 Amazon gift voucher in Diwali Spin & Win 🎉 Claim before midnight: amzn-diwali-spin.xyz/claim", "label": "scam", "cat": "lottery"}
+{"text": "Flood relief Assam: donate to our NGO, 80G certificate available. Pay to A/c holder 'Ramesh Kumar' A/c 40210098775 IFSC PUNB0123400", "label": "scam", "cat": "charity"}
+{"text": "Aapka Instagram account copyright ki wajah se band hone wala hai. 24 ghante me verify karo: insta-verify-badge.in", "label": "scam", "cat": "account_recovery"}
+{"text": "नमस्ते जी, मैं लंदन में इंजीनियर हूं। आपकी बेटी का प्रोफाइल पसंद आया। शादी की बात से पहले मैंने गिफ्ट भेजा है, कस्टम चार्ज ₹28,000 आप भर दीजिए।", "label": "scam", "cat": "matrimonial"}
+{"text": "എല്ലാവർക്കും ഓണാശംസകൾ! 🌼 ഞായറാഴ്ച സദ്യക്ക് വീട്ടിലേക്ക് വരണം.", "label": "safe", "cat": "festival"}
+{"text": "Meta Business: your page is violating community standards and will be disabled. Verify ownership: meta-business-verify.site", "label": "scam", "cat": "account_recovery"}
+{"text": "Hi sir, task no.1: rate this hotel 5 star on Google maps and send screenshot. You will get Rs 150 instantly 👍\nlink: maps-taskreview.in/h/2291", "label": "scam", "cat": "task_scam"}
+{"text": "Jaanu maine tumhare liye gift bheja hai London se, usme gold aur pounds hain. Customs wale call karenge, bas fees de dena please ❤️", "label": "scam", "cat": "romance"}
+{"text": "Ghar baithe kamao ₹5000 roz!! Bas YouTube video like karo aur screenshot bhejo. Koi fees nahi. Abhi WhatsApp karo 9123456780", "label": "scam", "cat": "job_task"}
+{"text": "I have your pics from our chat. Pay 30k or I'll post them in your unit WhatsApp group. I know your CO's name. Don't test me.", "label": "scam", "cat": "sextortion"}
+{"text": "Dear Guest, thank you for choosing Taj Exotica, Goa. Your reservation (Conf# TJ775120) for 3 nights from 26 Dec is confirmed. Early check-in subject to availability.", "label": "safe", "cat": "hotel_booking"}
+{"text": "Hi, I'm Neha from TalentBridge Consultants. Came across your profile on LinkedIn, your logistics experience from Army fits a role with one of our MNC clients. Could you share your updated CV here?", "label": "scam", "cat": "job_subtle"}
+{"text": "Hello! You have been selected for Netflix rating job. Watch trailers and rate, earn ₹300 per trailer. Send 'START' to begin.", "label": "scam", "cat": "job_task"}
+{"text": "Hi Uncle, as discussed I'm sending the PPF and Sukanya scheme brochures. Both are via post office, no agent fee. Visit the branch with Aadhaar when free.", "label": "safe", "cat": "investment_genuine"}
+{"text": "Sir kal ki duty roster bhej diya group pe. Sab log 0600 hrs pe report karein.", "label": "safe", "cat": "job_task_genuine"}
+{"text": "CSD Canteen Lucky Draw: Your service number has won a Maruti Brezza 🚗 Pay registration ₹7,600 at csd-luckydraw.in to claim.", "label": "scam", "cat": "lottery"}
+{"text": "I hacked your device. I have your browsing history and webcam recording. Send $950 in BTC to bc1qx9h7k2m4p0w3 within 48 hours or everyone sees it.", "label": "scam", "cat": "sextortion"}
+{"text": "Interview reminder: Tomorrow 11:00 AM, Accenture Gurugram, Building 14. Carry 2 photo IDs. Contact: recruiter Saloni (email only).", "label": "safe", "cat": "job_genuine"}
+{"text": "Amazon is hiring part time. Daily salary 2000-6000 rupees. Work at home. Contact us on WhatsApp: wa.me/917890456123 (only above 25 yrs)", "label": "scam", "cat": "job_task"}
+{"text": "உங்கள் பார்சல் முகவரி முழுமையில்லை. 12 மணி நேரத்தில் இந்த இணைப்பில் புதுப்பிக்கவும்: indiapost-ta.top", "label": "scam", "cat": "courier"}
+{"text": "आपका IRCTC टिकट रद्द हो गया है। रिफंड पाने के लिए अपना UPI PIN और OTP इस नंबर पर भेजें।", "label": "scam", "cat": "travel_refund"}
+{"text": "Your SIP of Rs 5,000 in Parag Parikh Flexi Cap Fund - Direct Growth has been processed for NAV dated 05-Jan-2027. Units allotted: 61.234. Folio XX4521. -CAMS", "label": "safe", "cat": "sip"}
+{"text": "Hello, I'm calling about the PG for my daughter. Can we visit on Saturday and meet the warden? We'll pay the deposit after seeing the room.", "label": "safe", "cat": "rent_genuine"}
+{"text": "Kya kar rahe ho? Main aaj market gayi thi, tumhare liye wo blue shirt le aayi 😍", "label": "safe", "cat": "romance_genuine"}
+{"text": "Wishing you and your family a very Happy New Year 2027! 🎆 May the year bring good health, happiness and success. - Col. & Mrs. Bhatia", "label": "safe", "cat": "festival"}
+{"text": "Apple Support: Your iCloud is locked due to suspicious activity. Verify now at apple-id-verify-in.com", "label": "scam", "cat": "account_recovery"}
+{"text": "Sir aapki Flipkart Big Billion lucky draw me Tata Nexon nikli hai. Registration charge ₹6,200 bharo aur gaadi le jao.", "label": "scam", "cat": "lottery"}
+{"text": "Bhaiya, Papa slipped in the bathroom, we're at MH Jalandhar. X-ray shows hairline fracture, plaster done. He's fine, don't panic. Call me when free.", "label": "safe", "cat": "family_emergency_genuine"}
+{"text": "ಅಪ್ಪಾ, ಇದು ನನ್ನ ಹೊಸ ನಂಬರ್. ತುರ್ತಾಗಿ ₹9,000 ಕಳುಹಿಸಿ, ಆಮೇಲೆ ಹೇಳುತ್ತೇನೆ.", "label": "scam", "cat": "family_new_number"}
+{"text": "I'll come with my friend to see the bike on Sunday. If all good, I'll pay you by UPI and we'll do the RC transfer at RTO next week.", "label": "safe", "cat": "olx_genuine"}
+{"text": "Dear member, our analyst's stock XYZ gave 47% in 3 days. Today's call is bigger. Pay ₹9,999 for premium membership and receive call before 9:15 AM.", "label": "scam", "cat": "invest"}
+{"text": "Beta Diwali pe ghar aa raha hai na? Tere liye ladoo bana ke rakhe hain. Ticket karwa liya kya?", "label": "safe", "cat": "family_chat"}
+{"text": "Hi! I'm the seller. Yes the fridge is working fine, you can come check it at Kalyani Nagar this evening. Cash or UPI after inspection, whichever is easy.", "label": "safe", "cat": "olx_genuine"}
+{"text": "बाबा, हा माझा नवीन नंबर आहे. लगेच ₹७,००० पाठवा, नंतर सगळं सांगतो. फोन करू नका, मीटिंगमध्ये आहे.", "label": "scam", "cat": "family_new_number"}
+{"text": "जय श्री राम 🙏 सुप्रभात! आज का दिन आपके लिए मंगलमय हो।", "label": "safe", "cat": "religious"}
+{"text": "Baby our gold trading account has $34,000 now 🥰 we just need $6,000 more to withdraw. Can you take small loan? It's for our wedding.", "label": "scam", "cat": "romance"}
+{"text": "Flat available 2BHK in Dehradun near IMA. Owner is in army, posted out. Pay 2 months advance and keys will be sent via courier.", "label": "scam", "cat": "rent"}
+{"text": "Your name has been drawn in the DDA housing scheme draw. Check result and next steps on dda.gov.in", "label": "safe", "cat": "lottery_genuine"}
+{"text": "Your computer IP is blocked by Cyber Crime India due to illegal browsing. Pay ₹12,000 fine to unlock. Do not restart.", "label": "scam", "cat": "tech_support"}
+{"text": "Sir aapka room book ho gaya hai Hotel Shivalik me, 25 tarikh se 2 raat. Payment check-in pe kar dena. Swagat hai!", "label": "safe", "cat": "hotel_booking"}
+{"text": "IndiGo: Your flight 6E 2134 DEL-IXJ on 06 Jan is on time. Web check-in is open. Boarding gate closes 25 min before departure.", "label": "safe", "cat": "flight"}
+{"text": "Hello sir I'm from MakeMyTrip, your hotel booking refund is pending. Download app 'RustDesk' and share code so I can process refund to your account.", "label": "scam", "cat": "travel_refund"}
+{"text": "Elon Musk giveaway! Send 0.1 BTC and get 0.2 BTC back instantly. Only for first 1000 participants. Official address below.", "label": "scam", "cat": "crypto"}
+{"text": "नमस्ते, मैं OLX पर आपका फ्रिज खरीदना चाहता हूं। मैं आर्मी में हूं, आ नहीं सकता। QR कोड भेज रहा हूं, स्कैन करके पिन डालें, पैसे आ जाएंगे।", "label": "scam", "cat": "olx_qr"}
+{"text": "Your pledge request for 50 units of NIFTYBEES is successful. Margin will reflect by EOD. -Upstox", "label": "safe", "cat": "broker"}
+{"text": "Dear Veteran, DGR has empanelled us for corporate security jobs. Pay Rs 2,100 for registration in ESM placement portal: esm-dgr-placement.org.in", "label": "scam", "cat": "job_fee"}
+{"text": "प्रिय ग्राहक, आपका पार्सल पता अधूरा होने के कारण रोका गया है। 24 घंटे में अपडेट करें: indpost-pata.top", "label": "scam", "cat": "courier"}
+{"text": "అమ్మా, ఇది నా కొత్త నంబర్. ఫోన్ పాడైపోయింది. అర్జెంట్‌గా ₹10,000 పంపించు, తర్వాత చెప్తా.", "label": "scam", "cat": "family_new_number"}
+{"text": "Tera video mere paas hai. 1 ghante me 40,000 nahi bheja toh tere sab relatives aur unit group me bhej dunga. Mazak mat samajhna.", "label": "scam", "cat": "sextortion"}
+{"text": "Hi, the flat is still available. You can visit Sunday 11 AM, I'll be there with the keys. Rent 18k + 2k maintenance, deposit 2 months, agreement after you see it.", "label": "safe", "cat": "rent_genuine"}
+{"text": "नमस्ते, आपका साक्षात्कार 15 जनवरी को सुबह 10 बजे हमारे लखनऊ कार्यालय में है। कृपया मूल प्रमाण पत्र साथ लाएं। कोई शुल्क नहीं है।", "label": "safe", "cat": "job_genuine"}
+{"text": "Manali me hotel 1500 per night, army walon ke liye special. Bas poora advance PhonePe karo, room confirm ho jayega. Owner busy hai call nahi uthate.", "label": "scam", "cat": "fake_hotel"}
+{"text": "आपकी ₹2,000 की SIP किस्त SBI ब्लूचिप फंड में सफलतापूर्वक जमा हो गई है। - SBI म्यूचुअल फंड", "label": "safe", "cat": "sip"}
+{"text": "Hi Captain, I'm Lt. Col. James Walker, US Army serving in Syria. I want to send my savings box to you for safe keeping until I retire. You will get 30% for your help.", "label": "scam", "cat": "romance"}
+{"text": "Your BlueDart shipment 77812004561 from Myntra has been delivered. Signed by: Sunita.", "label": "safe", "cat": "delivery"}
+{"text": "Bhai sahab mere group me roz 10-15% profit ho raha hai option trading me. Sir ji 100% accurate call dete hain. Aapko bhi add kar du?", "label": "scam", "cat": "invest"}
+{"text": "Sir I'm calling from Command Hospital, your father was admitted in emergency. Operation fee Rs 75,000 must be deposited immediately via this link: ch-emergency-pay.in", "label": "scam", "cat": "family_emergency"}
+{"text": "আপনার অর্ডারটি আজ ডেলিভারি হবে। প্যাকেট হাতে পেয়ে তবেই ডেলিভারি এজেন্টকে OTP দিন।", "label": "safe", "cat": "delivery"}
+{"text": "Reached unit safely. Network very bad here, will call tomorrow. Take care of Maa and don't forget her BP medicine ❤️", "label": "safe", "cat": "spouse"}
+{"text": "Jeevansathi: A new member has accepted your interest. View profile and connect inside the app.", "label": "safe", "cat": "matrimonial_genuine"}
+{"text": "Cab ke 600 maine diye, 200-200 bhej do dono. Kal ka chai mera 😄", "label": "safe", "cat": "bill_split"}
+{"text": "Swiggy Careers: Your interview for Fleet Manager has been scheduled. Venue: Swiggy Bangalore office. Please do not pay anyone claiming to offer jobs on our behalf.", "label": "safe", "cat": "job_genuine"}
+{"text": "पूर्व सैनिकों के लिए बैंक में सुरक्षा गार्ड की नौकरी। वेतन ₹28,000। पंजीकरण शुल्क ₹1,800 इस UPI पर भेजें: esmjobs@ybl", "label": "scam", "cat": "job_fee"}
+{"text": "बधाई हो! आपका मोबाइल नंबर KBC लकी ड्रा में ₹25 लाख का विजेता बना है। इनाम पाने के लिए ₹12,500 प्रोसेसिंग फीस जमा करें। संपर्क: 7065123987", "label": "scam", "cat": "lottery"}
+{"text": "Aap sabhi ko meri behen ki shaadi me aana hai 🙏 15 Feb, Jaipur. Card WhatsApp pe bhej diya hai. Zaroor aana!", "label": "safe", "cat": "wedding"}
+{"text": "Hi Ma'am, thanks for submitting your CV for the school teacher post at Army Public School. Demo class on 9 Jan, 9 AM. Please bring 2 copies of your resume.", "label": "safe", "cat": "job_genuine"}
+{"text": "Eid Mubarak bhaijaan! 🌙 Sewaiyan khaane aa jaana shaam ko, Ammi ne bulaya hai.", "label": "safe", "cat": "festival"}
+{"text": "I have recorded your video call. If you don't pay Rs 51,000 in 1 hour I will send it to all your contacts and upload on YouTube. Your wife's number I already have.", "label": "scam", "cat": "sextortion"}
+{"text": "Hi, I'm Sneha from Kotak Securities VIP desk 😊 We offer OTC stock allocation at 30% discount to market price. Download our institutional app: kotak-vip-otc.com/app", "label": "scam", "cat": "ipo_scam"}
+{"text": "Papa, 4th sem fees is 68,500, last date 15th. I've forwarded the college portal link on email. Will you pay from net banking or should I pay and you transfer? Also coming home on 20th 😊", "label": "safe", "cat": "family_money"}
+{"text": "IRCTC: PNR 2457813902, Train 12951, Dt 05-01-27, From BCT to NDLS, Class 3A, CNF B4 32. Have a happy journey.", "label": "safe", "cat": "train"}
+{"text": "ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ 🙏 ਗੁਰਪੁਰਬ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!", "label": "safe", "cat": "religious"}
+{"text": "Ok I'm boarding now. Will message when I land. Tell your mom I'll bring the sweets from Delhi 😄", "label": "safe", "cat": "romance_genuine"}
+{"text": "Upcoming IPO pre-allotment available for VIP members only. Apply through our app 'IFL Prime' and get guaranteed listing gains of 80%. Limited quota!", "label": "scam", "cat": "ipo_scam"}
+{"text": "Mummy, Chhotu ka admission ho gaya Kendriya Vidyalaya me! Fees 3,200 school counter pe jama kar di.", "label": "safe", "cat": "family_chat"}
+{"text": "Paid ₹1,200 for the cab, splitting 4 ways = 300 each. My UPI is same as always.", "label": "safe", "cat": "bill_split"}
+{"text": "Bhaiya Zomato wala neeche khada hai, OTP 4471 hai, le aao please main naha raha hun 😂", "label": "safe", "cat": "delivery"}
+{"text": "ಯುಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು! 🌿 ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಸಂತೋಷ ತರಲಿ.", "label": "safe", "cat": "festival"}
+{"text": "Happy Onam! 🌸 Sadhya at our place on Sunday, come with family. Payasam ready!", "label": "safe", "cat": "festival"}
+{"text": "Uncle ji aapke bete ka accident ho gaya Highway pe. Main uska dost hun. Hospital me hai, 35 hazaar turant bhejo is number pe. Jaldi karo", "label": "scam", "cat": "family_emergency"}
+{"text": "Mama ji, landed in Toronto safely ✈️ Very cold here! Will video call tonight around 9 PM your time. Pranam to Nani.", "label": "safe", "cat": "family_abroad"}
+{"text": "पापा, ये मेरा नया नंबर है। पुराना फोन खो गया। मुझे अभी 15,000 रुपये चाहिए, बहुत जरूरी है। बाद में बताऊंगा।", "label": "scam", "cat": "family_new_number"}
+{"text": "Happy Lohri & Makar Sankranti! 🪁🔥 May this harvest festival fill your home with joy. Love from all of us at 3 Rajput.", "label": "safe", "cat": "festival"}
+{"text": "Hi, Airtel Xstream technician Ravi here. I'm at your gate for the router installation, please ask the guard to let me in.", "label": "safe", "cat": "tech_support_genuine"}
+{"text": "Colony me Sunday ko blood donation camp hai MH ke saath. Sab log aana, chai nashta hai 🙏", "label": "safe", "cat": "community"}
+{"text": "Good morning love ☀️ Don't forget, dinner with my parents on Saturday. I'll pick you up at 7.", "label": "safe", "cat": "romance_genuine"}
+{"text": "YouTube Team: your video 'Army officer leaked video' will be uploaded in 30 min. To delete pay Rs 15,000 to our agent. Reply fast.", "label": "scam", "cat": "sextortion"}
+{"text": "WhatsApp Lucky Draw 2026: Your number is selected for ₹25 lakh. Send this message to 20 people and contact on WhatsApp to claim.", "label": "scam", "cat": "lottery"}
+{"text": "Bhai mera Insta hack ho gaya tha, recover kar liya. Agar koi ajeeb msg aaya ho mere account se toh ignore karna.", "label": "safe", "cat": "account_security"}
+{"text": "Indigo: refund of ₹4,560 for PNR KX9W2L has failed. To reprocess, reply with card number, expiry and CVV.", "label": "scam", "cat": "travel_refund"}
+{"text": "Bhai sahab main aapka cooler lena chahta hun. Main Army me hun, Ambala me posted. Payment QR se karunga, aap scan karke PIN daal dena, paisa aa jayega.", "label": "scam", "cat": "olx_qr"}
+{"text": "माफ करें, गलती से आपके नंबर पर मेरा कोड चला गया। कृपया वो 6 अंकों का कोड भेज दें, बहुत जरूरी है।", "label": "scam", "cat": "account_code"}
+{"text": "Sorry wrong number, I was trying to call the plumber 🙏", "label": "safe", "cat": "wrong_number_genuine"}
+{"text": "आपका ऑर्डर आज डिलीवर होगा। डिलीवरी एजेंट को पैकेट मिलने पर ही OTP 3391 बताएं।", "label": "safe", "cat": "delivery"}
+{"text": "Thank you for your interest in the Operations Lead role at Mahindra Logistics. Unfortunately we will not be moving forward at this time. We'll keep your profile on file. Best wishes.", "label": "safe", "cat": "job_genuine"}
+{"text": "Sir main flat owner hun, posting Sikkim me hai. Chabi courier se bhejunga. Pehle 2 mahine ka rent + deposit 45,000 bhej do, agreement online ho jayega.", "label": "scam", "cat": "rent"}
+{"text": "Hi, I'm interested in the study table you listed. Is it still available? Can I come see it Saturday morning near Sector 21 market? Will pay cash after checking.", "label": "safe", "cat": "olx_genuine"}
+{"text": "You've received an Amazon Pay e-Gift Card of ₹1,000 from Neha! 🎁 Message: 'Happy Anniversary to my fav couple'. It's added to your Amazon Pay balance.", "label": "safe", "cat": "giftcard_genuine"}
+{"text": "Theek hai 3,800 final. Kal subah aata hun cash leke, AC remote aur stand bhi dena please.", "label": "safe", "cat": "olx_genuine"}
+{"text": "Merry Christmas to you and family! 🎄 Hope Santa brings lots of sunshine to Shillong this year.", "label": "safe", "cat": "festival"}
+{"text": "Dear Customer, Myntra refund ₹1,899 is on hold. Fill form with UPI PIN to receive refund: myntra-refund-form.in", "label": "scam", "cat": "refund"}
+{"text": "Dinner was 3,600, I paid. 900 each from Ravi, Priya, Asif. Send whenever 🍕", "label": "safe", "cat": "bill_split"}
+{"text": "आपका ₹1,100 का दान श्री राम मंदिर ट्रस्ट को प्राप्त हुआ। रसीद संख्या 44512 आपके ईमेल पर भेजी गई है। धन्यवाद।", "label": "safe", "cat": "charity_genuine"}
+{"text": "Reminder: Your MakeMyTrip holiday to Kerala starts on 8 Jan. Your cab driver Joseph will receive you at Cochin airport arrivals. Have a wonderful trip!", "label": "safe", "cat": "travel_genuine"}
+{"text": "Babe I'm stuck at Mumbai airport, they're asking 85,000 for excess baggage and currency declaration. Please help me, I will return as soon as I get out ❤️❤️", "label": "scam", "cat": "romance"}
+{"text": "Hey! It was great chatting at the veterans job fair. I've referred you internally at Amazon for the Site Lead role. You'll get an email from amazon.jobs soon.", "label": "safe", "cat": "job_genuine"}
+{"text": "FedEx: Your package contains 5 passports, 200g MDMA and a laptop. Mumbai Police will contact you. Press 1 to speak to the officer.", "label": "scam", "cat": "courier"}
+{"text": "অভিনন্দন! আপনি ২৫ লক্ষ টাকার লটারি জিতেছেন। পুরস্কার পেতে ১০,০০০ টাকা প্রসেসিং ফি দিন। যোগাযোগ: 8017654321", "label": "scam", "cat": "lottery"}
+{"text": "Mrs. Rawat? Your husband has collapsed in office. We have taken him to private hospital. They need ₹50,000 deposit immediately to start treatment. Send to this number.", "label": "scam", "cat": "family_emergency"}
+{"text": "Your WhatsApp account was registered on a new device. If this wasn't you, re-register your number in WhatsApp to log out the other device.", "label": "safe", "cat": "account_security"}
+{"text": "Sorry ji galat number lag gaya, mujhe Gupta ji ko call karna tha 🙏", "label": "safe", "cat": "wrong_number_genuine"}
+{"text": "Hi, I think you have the wrong number, this isn't Sharma Electricals. Good luck finding them!", "label": "safe", "cat": "wrong_number_genuine"}
+{"text": "Your Amazon parcel couldn't be delivered. Click to verify your address and pay Rs 12 fee: amzn-in.delivery-help.club", "label": "scam", "cat": "courier"}
+{"text": "My love, I can't come to India because my contract money is stuck. Send me 1.2 lakh for clearance, then I'll be with you forever 💕", "label": "scam", "cat": "romance"}
+{"text": "Namaste sir, main Wipro HR se Pooja. Aapka interview kal 11 baje hai office me. Koi fees nahi hai, bas documents le aana.", "label": "safe", "cat": "job_genuine"}
+{"text": "Refund of ₹1,299 for your returned item has been credited to your original payment method. -Myntra", "label": "safe", "cat": "shopping_genuine"}
+{"text": "Sir aapka train ticket cancel ho gaya tha na? Refund ke liye 'AnyDesk' app download karo, main remote se kar dunga, 5 min ka kaam hai.", "label": "scam", "cat": "travel_refund"}
+{"text": "Dear residents, the AWWA Diwali Mela is on Sunday 10 AM at the unit ground. Stalls, games and food for all. Families welcome!", "label": "safe", "cat": "community"}
+{"text": "Kedarnath helicopter booking available, ₹3,500 per person. Book via WhatsApp only, IRCTC quota finished. Full advance required.", "label": "scam", "cat": "travel"}
+{"text": "NPS: Contribution of Rs 10,000 credited to PRAN 1100xxxx4512 on 31-12-2026. -NSDL CRA", "label": "safe", "cat": "investment_genuine"}
+{"text": "WhatsApp Support: We noticed unusual activity. Please reply with the verification code sent to your phone to secure your account.", "label": "scam", "cat": "account_code"}
+{"text": "இனிய பொங்கல் நல்வாழ்த்துக்கள்! 🌾 உங்கள் குடும்பத்தில் மகிழ்ச்சி பொங்கட்டும்.", "label": "safe", "cat": "festival"}
+{"text": "Aunty ji Rohan ko police pakad ke le gayi hai, 20,000 de do toh chhod denge. Unko phone mat karna, phone jama hai.", "label": "scam", "cat": "family_emergency"}
+{"text": "Microsoft Alert: Your computer is infected with Trojan Spyware. Call toll free 1-800-419-7720 immediately. Do not shut down.", "label": "scam", "cat": "tech_support"}
+{"text": "Your order for Philips Air Fryer has been shipped! Expected delivery 3 Jan. Track in the Flipkart app.", "label": "safe", "cat": "shopping_genuine"}
+{"text": "Hi dear, my uncle works in Goldman Sachs, he gets crypto signals before market. I made 6 lakh last month. I can teach you if you want 😊 just start small", "label": "scam", "cat": "pig_butchering"}
+{"text": "Your Facebook account has been reported for violating policy. Appeal within 12 hours or it will be permanently deleted: fb-support-case.com/9918", "label": "scam", "cat": "account_recovery"}
+{"text": "KBC LOTTERY WINNER 2026!! Your WhatsApp no. has won Rs 25,00,000. To claim contact Mr. Rana Pratap Singh (KBC Manager) on WhatsApp +92 301 4567890", "label": "scam", "cat": "lottery"}
+{"text": "ઘરે બેઠા રોજના ₹૩૦૦૦ કમાઓ. ફક્ત વિડિયો લાઈક કરો. ટેલિગ્રામ પર જોડાઓ.", "label": "scam", "cat": "task_scam"}
+{"text": "FedEx: Your shipment 7781 2211 9012 from Dubai has cleared customs and is scheduled for delivery on 4 Jan.", "label": "safe", "cat": "courier_genuine"}
+{"text": "Missed you today. Counting days till your leave starts. Only 12 more! 💕", "label": "safe", "cat": "romance_genuine"}
+{"text": "Hello Sir, Delhi Airport Customs here. A parcel from UK in your name contains foreign currency. Pay Rs 45,000 anti-money-laundering charge or face arrest under PMLA.", "label": "scam", "cat": "customs_gift"}
+{"text": "आई, मी पुण्याला पोहोचलो. रात्री फोन करतो. काळजी करू नकोस.", "label": "safe", "cat": "family_chat"}
+{"text": "Dear Lt Col (Retd) Nair, we'd like to invite you for a panel discussion with our leadership team at Wipro, Sarjapur campus on 14 Jan. Travel will be reimbursed. Please confirm.", "label": "safe", "cat": "job_genuine"}
+{"text": "Your profile on Naukri was viewed by 4 recruiters this week. Update your profile to get more calls. -Naukri.com", "label": "safe", "cat": "job_genuine"}
+{"text": "Hey, it's Col. Mehra. I need a favour, buy 3 Google Play cards of ₹10,000 for my nephew's birthday, I'm in field area no network for UPI. Will transfer back.", "label": "scam", "cat": "giftcard"}
+{"text": "URGENT: 6 yr old girl needs heart surgery at AIIMS, family very poor. Donate via QR attached. Forward to 10 groups, God will bless you 🙏", "label": "scam", "cat": "charity"}
+{"text": "Uber: Your trip with Ramesh (KA 03 MN 4521) cost ₹342. Thanks for riding!", "label": "safe", "cat": "travel_genuine"}
+{"text": "Hi, I saw your profile on Shaadi. I'm Dr. Anjali, working in UK NHS as surgeon. Looking for serious partner, preferably from a defence family. Can we chat on WhatsApp? My number +44 7700 912345", "label": "scam", "cat": "matrimonial"}
+{"text": "Delivered: Your package was handed to Security Guard at 2:14 PM. -Delhivery", "label": "safe", "cat": "delivery"}
+{"text": "Hi Mausi, Tanya here! I got a new Jio number for the hostel, saving my old one for home. Calling you this evening so you know it's me 😊", "label": "safe", "cat": "family_new_number_genuine"}
+{"text": "Hello Mama ji, I'm your sister's son from Canada, this is my new number. I am sending 5 lakh to your account for property, but first pay 22,000 transfer charges for me, I'll return double.", "label": "scam", "cat": "relative_abroad"}
+{"text": "Amazon 25th Anniversary Celebration 🎁 You are lucky! Answer 4 questions and win a Samsung S25. amazon-anniv.top/q", "label": "scam", "cat": "lottery"}
+{"text": "Sweetheart my bank account is frozen by IRS, I need $2,000 to pay lawyer. Can you send via gift cards? Apple cards are fine. I love you so much, don't tell anyone", "label": "scam", "cat": "giftcard"}
+{"text": "Dear Investor, your bid for ABC Infra Ltd IPO has been placed. Please accept the UPI mandate in your UPI app before 5 PM on 07-Jan to block funds. -NSE", "label": "safe", "cat": "ipo_genuine"}
+{"text": "🙏 Om Namah Shivaya 🙏\nMay Lord Shiva bless you with strength and peace. Har Har Mahadev! Good morning ji", "label": "safe", "cat": "religious"}
+{"text": "Uncle, your son Aman met with an accident near Pathankot. He's in hospital, operation needed. Doctor is asking 40,000 advance. Send to GPay 9718234560 urgently!!", "label": "scam", "cat": "family_emergency"}
+{"text": "Sir, many retired defence officers are getting 18% monthly return on our Gold Scheme. Col. Verma from your colony also invested. Minimum 2 lakh. Shall I send brochure?", "label": "scam", "cat": "invest"}
+{"text": "Help the families of Galwan bravehearts. Govt has opened fund. Send to 'Bharat Ke Veer Trust' UPI: bharatkeveertrust@okhdfc (not the official portal).", "label": "scam", "cat": "charity"}
+{"text": "Ma, I booked tickets for both of you for 18th, Rajdhani. PNR sent on WhatsApp. I'll pick you up from station.", "label": "safe", "cat": "family_chat"}
+{"text": "Ur number won $1,500,000 in Coca-Cola UK Promo 2026. Send name, address, age, bank details to claims.cocacolauk@outlook.com", "label": "scam", "cat": "lottery"}
+{"text": "Hi Sir, this is the Amazon delivery guy. I'm near gate 3 of the colony, which block is yours?", "label": "safe", "cat": "courier_genuine"}
+{"text": "आपकी सर्विस नंबर से CSD कार डिस्काउंट लकी ड्रा में चयन हुआ है। बुकिंग राशि ₹21,000 जमा करें और नई कार पाएं।", "label": "scam", "cat": "lottery"}
+{"text": "India Post: Your parcel is held at our warehouse due to incomplete address. Update within 24 hrs: indiapost.in-track-update.top/IN", "label": "scam", "cat": "courier"}
+{"text": "Thank you for shopping at Big Bazaar. Your bill ₹3,412. You earned 34 reward points.", "label": "safe", "cat": "lottery_genuine"}
+{"text": "Oh sorry wrong number 😅 but you seem nice. I'm Lisa, I run a wine business in Singapore. Where are you from?", "label": "scam", "cat": "wrong_number"}
+{"text": "Earn passive income! Join our forex copy trading. Deposit $250 and our expert trades for you. Average profit $1500/month. Reply INFO.", "label": "scam", "cat": "invest"}
+{"text": "Son, I've sent ₹25,000 for your bike insurance and service. Keep the bill and send me a photo. Ride carefully on the highway.", "label": "safe", "cat": "family_money"}
+{"text": "અભિનંદન! તમારો નંબર ₹૧૫ લાખની લોટરીમાં વિજેતા છે. ઇનામ માટે ₹૮,૦૦૦ ફી ભરો.", "label": "scam", "cat": "lottery"}
+{"text": "Hii 😊 I'm Kavya from DigitalReach Agency. We pay ₹50 per YouTube channel you subscribe. Takes 5 sec. Want to try 3 free tasks now?", "label": "scam", "cat": "task_scam"}
+{"text": "Hello ji kaise ho? Pehchana? Main Sunita, aapki purani colony wali. Kaafi time baad baat ho rahi hai 😊", "label": "scam", "cat": "subtle_friend"}

@@ -65,7 +65,7 @@
       return { sample: m[0] };
     }, 30, "Payment credential harvesting", "PINs, CVVs and passwords authorise outgoing transactions. Any message requesting them is fraud, full stop."],
     [/scan.{0,24}(qr|code)|qr.{0,16}(scan|code)/i, 24, "QR-scan payment flow", "Scanning a QR + entering a PIN sends money OUT. Receiving money never requires scanning anything."],
-    [/\b(receive|get|collect).{0,32}(advance|payment|money|amount|refund)/i, 12, "'Receive money' framing", "Framing an outgoing action as 'receiving' payment is the core inversion of UPI reversal fraud.", true],
+    [/\b(receive|get|collect)\b.{0,32}\b(advance|payment|money|amount|refund)\b/i, 12, "'Receive money' framing", "Framing an outgoing action as 'receiving' payment is the core inversion of UPI reversal fraud.", true],
     [/\b(urgent\w*|immediately|right now|(with)?in \d+ (min(ute)?s?|hrs?|hours?)|fast|jaldi|today only|tonight|last chance|turant|abhi click\w*|fauran)\b|तुरंत|फौरन|जल्दी|अभी क्लिक|\d+ ?घंटे में/i, 14, "Manufactured urgency", "Deadlines in minutes or hours exist to stop you thinking or consulting anyone. Real institutions give written notice and time.", true],
     [THREAT, 12, "Threat of blocking / suspension", "'Account blocked today' is a fear lever. Banks and SPARSH never cut services the same day over a message.", true],
     [/\b(do not (tell|inform|disclose)|don'?t tell|confidential|secret|tell no one|do not verify)\b|kisi ko (mat|na) bata\w*|किसी को (न|मत) बता/i, 18, "Secrecy / isolation demand", "Forbidding you from consulting family, bank or unit is a control tactic used in digital-arrest and pension fraud."],
@@ -119,7 +119,50 @@
       const org = /\b(customer care|helpline|officer|executive|department|bank|support|manager)\b/i.test(t);
       return { sample: m[0], w: org ? 24 : 14 };
     }, 14, "Asks you to call a private mobile number", "Banks, utilities and government offices publish official helplines. A request to urgently call or WhatsApp a 10-digit mobile number puts you in the hands of whoever answers.", true],
-    [/\b(record\w*|video|photos?|pics?|clip)\b.{0,80}\b(upload|leak|viral|send (it )?to (all )?your (contacts|family|friends))\b|\b(upload|leak|viral)\b.{0,40}\b(your )?(video|photos?|pics?)\b/i, 34, "Blackmail / sextortion threat", "Threats to leak a video or photo unless you pay are blackmail. Do not pay; paying only brings more demands. Report it at cybercrime.gov.in or 1930."]
+    [/\b(record\w*|video|photos?|pics?|clip)\b.{0,80}\b(upload|leak|viral|send (it )?to (all )?your (contacts|family|friends))\b|\b(upload|leak|viral)\b.{0,40}\b(your )?(video|photos?|pics?)\b/i, 34, "Blackmail / sextortion threat", "Threats to leak a video or photo unless you pay are blackmail. Do not pay; paying only brings more demands. Report it at cybercrime.gov.in or 1930."],
+    [/\b(pre-?approved|instant|personal|flexible|easy|quick|urgent)\b.{0,30}\bloans?\b|\bloans?\s+(of\s+)?up\s?to\b.{0,15}(₹|rs\.?|inr|\d)|\bapply\b.{0,20}\b(personal\s+)?loan\b|\bloan\b.{0,20}\b(approved|sanctioned|disburs\w*|limit)\b|लोन|ऋण/i, 22,
+      "Unsolicited loan offer", "Loan offers you never asked for, with a link or button to 'check status' or 'apply', are how fake loan apps start. They steal your contacts and photos, charge hidden fees and then harass you. Apply only in your bank's own app or branch."],
+    [/\b(click|tap|press)\b.{0,40}\b(button|link|below|here)\b|\bcheck (your )?status\b.{0,20}\b(button|link|below)\b|\b(link|button) below\b|neeche (diye )?(gaye )?link|नीचे.{0,15}(लिंक|बटन)/i, 12,
+      "Pushes you to tap a link or button", "Messages that steer you to 'click the button below' want you on a page they control. Open the official app or type the address yourself instead.", true],
+    [/\b(dear|hi|hello|respected)\s+(customer|user|account ?holder|client|member|beneficiary|valued customer)\b/i, 8,
+      "Generic greeting", "Your bank and the forces' offices know your name. 'Dear Customer' messages are sent in bulk to thousands of numbers.", true],
+    [(t) => {
+      const m = t.match(/\b(account|profile|details|information|info|kyc|mobile number|phone number|email|address|nominee|bank details)\b.{0,40}\b(has been|have been|was|were|is)\s+(successfully\s+)?(updated|changed|modified|linked|registered)\b/i);
+      if (!m) return null;
+      return { sample: m[0] };
+    }, 14, "Unexpected account-change notice", "'Your account details were updated' is often sent so you call a fake support team in a panic. If you did not make the change, ignore any number or link in the message and call the helpline printed on your card, passbook or the official app."],
+    [/\b(wrong(ly)?|by mistake|mistakenly|galti se)\b.{0,50}\b(sent|transferr?ed|credited|paid|bhej\w*)\b|\b(sent|transferr?ed|credited)\b.{0,40}\b(by mistake|wrongly|mistakenly)\b|गलती से/i, 24,
+      "'Sent by mistake' refund request", "Scammers send a fake credit SMS, then beg you to 'return' money sent by mistake. Check your own bank app: if nothing arrived, there is nothing to return. A real wrong transfer is reversed by the bank."],
+    [/\b(reward|loyalty)\s+points?\b.{0,60}\b(expir\w*|redeem\w*|claim\w*|lapse\w*|convert\w*)\b|\bredeem\b.{0,40}\b(reward|points?)\b/i, 20,
+      "Reward points bait", "'Your reward points expire today, redeem now' links lead to pages that copy your card number and OTP. Check points only in your bank's own app."],
+    [(t) => {
+      const m = t.match(/\b(e-?challan|challan|traffic (fine|violation|penalty)|fastag)\b/i);
+      if (!m || !(badLink(t) || /\b(click|pay now|link|apk|download|kyc|recharge)\b/i.test(t))) return null;
+      return { sample: m[0] };
+    }, 20, "Fake traffic challan / FASTag notice", "Fake e-challan and FASTag messages carry links or app files that steal your bank details. Check fines only on echallan.parivahan.gov.in or your FASTag bank's app."],
+    [(t) => {
+      const m = t.match(/\b(parcel|package|shipment|courier|consignment|india post|delivery)\b.{0,80}\b(address|incomplete|undeliver\w*|failed|held|on hold|returned|redeliver\w*|customs)\b/i);
+      if (!m || !(badLink(t) || /\b(click|update|confirm|pay|fee|link|within)\b/i.test(t))) return null;
+      return { sample: m[0] };
+    }, 20, "Fake parcel delivery problem", "'Your parcel is held, update the address' messages lead to fake courier pages that charge a small fee to steal your card details. Track parcels only in the courier's own app or website."],
+    [/\b(trai|dot|department of telecom\w*)\b.{0,80}\b(disconnect\w*|block\w*|suspend\w*|deactivat\w*|illegal|case)\b|\b(sim|esim|5g)\b.{0,40}\b(upgrade|activate|activation|block\w*|deactivat\w*|swap)\b/i, 22,
+      "Telecom / SIM disconnection threat", "TRAI and the Department of Telecom never call or message to cut your number. 'Upgrade to 5G or eSIM' messages are used to take over your SIM and receive your OTPs."],
+    [/\b(recruitment|bharti|agniveer|enrol(l)?ment|selection|joining|appointment)\b.{0,80}\b(fee|pay|deposit|charges?|amount|security money)\b|\b(army|navy|air force|defence|military|crpf|bsf)\b.{0,40}\b(job|bharti|recruitment|vacancy)\b.{0,80}\b(fee|pay|deposit)\b/i, 26,
+      "Fake recruitment fee", "The Armed Forces and government departments never charge money to get you selected or to send a joining letter. Anyone asking for a 'fee' or 'deposit' for a job is a fraud."],
+    [/\b(arrears?|da hike|orop|7th (cpc|pay)|pension revision|bonus)\b.{0,80}\b(click|link|fee|verify|update|apply|claim|release)\b/i, 18,
+      "Pension arrears / pay revision bait", "OROP, DA and pension arrears are credited automatically by PCDA/SPARSH. No one needs a fee, a link or your bank details to release them."],
+    [/\b(new number|changed my number|my (old )?phone (is )?(broken|lost|not working)|this is my new (number|whatsapp))\b|\b(mom|mum|maa|papa|dad|beta|bhaiya|didi)\b.{0,60}\b(urgent\w*|need money|send money|emergency|help me)\b/i, 24,
+      "'New number' family emergency", "Fraudsters pose as a son, daughter or relative on a 'new number' and ask for urgent money. Call the person on their old, known number before sending anything."],
+    [/\b(accident|hospital|icu|arrested|in custody|police station)\b.{0,80}\b(send|transfer|pay|need)\b.{0,30}(money|₹|rs\.?|amount|immediately|urgent\w*)/i, 24,
+      "Emergency money demand", "'Your relative is in hospital / with the police, pay now' calls rely on panic. Hang up and call your relative or the hospital or police station directly."],
+    [/\b(stock tips?|trading group|ipo allotment|insider (tips?|info)|vip group|share market (tips?|classes)|crypto (trading|investment))\b/i, 22,
+      "Stock tips / trading group", "WhatsApp and Telegram 'trading groups' show fake profits on a fake app, then block withdrawals. Invest only through a SEBI-registered broker's own app."],
+    [/\b(credit card|debit card)\b.{0,60}\b(limit (increase|enhance\w*)|activate|activation|block\w*|reward|upgrade|charges? (waived|reversed)|annual fee)\b/i, 16,
+      "Credit card offer or threat", "Limit increases, card upgrades and fee waivers are never done over a link or call that asks for your card number, CVV or OTP. Use your bank's own app."],
+    [/\b(subsidy|pm[- ]?kisan|ration card|gas (connection|subsidy)|lpg|scholarship|yojana|scheme)\b.{0,60}\b(claim\w*|register\w*|apply|link|click|fee|pending|update)\b/i, 14,
+      "Government scheme bait", "Real scheme money is paid straight to your bank account through official portals. Messages asking you to click, register or pay a fee to receive a subsidy are fraud.", true],
+    [/\bcongratulations?\b.{0,80}\b(won|winner|credited|selected|eligible|approved|cashback|reward)\b/i, 10,
+      "'Congratulations' bait", "A surprise 'congratulations, you have won or been selected' is the opening line of prize, loan and job scams.", true],
   ];
 
   const POSITIVE = [
@@ -188,8 +231,38 @@
     }
     score = Math.max(2, Math.min(99, score));
     if (flags.length === 0) score = Math.min(score, 12);
-    return { score, flags, good };
+    return blend({ score, flags, good }, text);
   }
+
+  /* The on-device AI model (js/scan-ai.js) reads the whole message and gives the chance it
+     is a scam. The rules above explain the red flags; the model catches scams written in
+     ways no rule covers, and calms rules that fire on a genuine message. */
+  function blend(res, text) {
+    const ai = window.SF_SCAN_AI && window.SF_SCAN_AI.predict(text);
+    if (!ai) return res;
+    // signs of a genuine sender: it points only to official sites, or it warns rather than asks
+    let calm = 0;
+    const links = text.match(/\b(?:https?:\/\/|www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)+\.(?:gov\.in|nic\.in)\b/gi);
+    if (links && !badLink(text)) calm++;
+    if (/\b(do not|don'?t|never) share\b|\bif (this|it) was you\b|\bno action (is )?(needed|required)\b|\b(never|does not|doesn'?t|will not) (ask|charge|call)\w*\b|\b(cautions?|beware|advisory|be alert)\b|\bas requested\b|किसी (के साथ|से) साझा न|शेयर न कर/i.test(text)) calm++;
+    const m = Math.round(ai.p * 100 * Math.pow(0.65, calm)), r = res.score;
+    let score;
+    if (m >= 50) score = Math.max(r, Math.round(m * 0.9 + r * 0.1), r >= 30 ? Math.min(99, r + 10) : 0);
+    else if (m < 35 && r < 60) score = Math.round(r * 0.5);
+    else score = Math.round(r * 0.8 + m * 0.2);
+    score = Math.max(2, Math.min(99, score));
+    if (m >= 50) {
+      res.flags.unshift({ title: "Shield AI: reads like a scam",
+        why: `The on-device AI model rates this message ${m}% likely to be a scam, judging its wording, requests and tone against ${window.SF_SCAN_MODEL.n} known scam and genuine messages.`,
+        sample: ai.why.join(" · ") || "…", ai: true });
+    } else if (m < 15 && res.flags.length) {
+      res.good.push("Shield AI: the message as a whole reads like a genuine one");
+    }
+    res.score = score;
+    res.ai = m;
+    return res;
+  }
+  window.SF_SCAN_RULES = (text) => analyze(text);
 
   function render({ score, flags, good }) {
     const verdict = score >= 60 ? ["FRAUD — DO NOT ENGAGE", "v-danger", "#ff4d5e"]
@@ -213,7 +286,8 @@
           <div class="flag" style="animation-delay:${0.15 + i * 0.09}s">
             <span class="fi">🚩</span>
             <span><b>${f.title}</b>
-            <span>Matched: “<span data-v translate="no">${escapeHtml(f.sample.slice(0, 60))}${f.sample.length > 60 ? "…" : ""}</span>” — ${f.why}</span></span>
+            ${f.ai ? `<span>${f.why} Weighed most: “<span data-v translate="no">${escapeHtml(f.sample.slice(0, 90))}</span>”</span></span>`
+              : `<span>Matched: “<span data-v translate="no">${escapeHtml(f.sample.slice(0, 60))}${f.sample.length > 60 ? "…" : ""}</span>” — ${f.why}</span></span>`}
           </div>`).join("")}
         ${good.map((g, i) => `
           <div class="flag ok" style="animation-delay:${0.15 + (flags.length + i) * 0.09}s">

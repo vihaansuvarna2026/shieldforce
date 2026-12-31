@@ -33,7 +33,23 @@ const SCAN = {
   positive: "Family welfare meeting on Saturday through the exchange. No payment is required. Never share your OTP with anyone.",
   otp: "482910 is your OTP for login to SBI YONO. Do not share it with anyone. -SBI",
   mid: "Dear customer, your KYC is pending. Update immediately via your bank's app.",
-  benign: "Hi Didi, reached the station safely. Will call you after dinner tonight."
+  benign: "Hi Didi, reached the station safely. Will call you after dinner tonight.",
+  loan: "Hi Customer, apply your personal loan up to Rs 5,00,000, click on the check status button below.",
+  account: "Your account information has been successfully updated. Please contact our support team.",
+  wrong: "Sir I sent Rs 5000 by mistake, please return it.",
+  points: "Your reward points will expire today, redeem now.",
+  challan: "Pending e-challan, pay now: http://echallan-pay.xyz",
+  parcel: "India Post: your package is held due to incomplete address, update now.",
+  trai: "TRAI: your number will be disconnected due to illegal activity.",
+  agniveer: "Agniveer bharti: deposit Rs 15,000 security money to get the joining letter.",
+  orop: "OROP arrears approved, click to verify and release.",
+  family: "Hi Papa, this is my new number, I need money urgently.",
+  hospital: "Your son is in hospital ICU after an accident, send money immediately.",
+  stock: "Join our VIP group for stock tips.",
+  card: "Your credit card limit increase is approved, activate now.",
+  scheme: "PM Kisan subsidy pending, register and claim now.",
+  congrats: "Congratulations, you have won a cashback reward.",
+  genuine: "Your UPI PIN has been set. Do not share it with anyone. If this was you, no action is needed. Visit incometax.gov.in.",
 };
 
 const UAS = {

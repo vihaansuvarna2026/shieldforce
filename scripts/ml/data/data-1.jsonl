@@ -1,0 +1,420 @@
+{"text": "Your credit card payment of ₹18,234 has been received. Thank you! Available limit: ₹1,98,000. -HDFC Bank", "label": "safe", "cat": "payment_received"}
+{"text": "<#> 284156 is your Paytm verification code. Paytm will never call you to ask for this code. dBZpq7nM", "label": "safe", "cat": "otp_real"}
+{"text": "OTP 813204 for SPARSH login. Do not disclose to anyone. -DAD", "label": "safe", "cat": "otp_real"}
+{"text": "Sir urgent, your pension credit got returned from bank. Please call me today itself to resolve.", "label": "scam", "cat": "subtle"}
+{"text": "Bhaiya EMI kat gayi hai bike ki, 3,150. Ab next month 5 tareekh ko", "label": "safe", "cat": "family_chat"}
+{"text": "माँ, कैंटीन का बिल ₹3,200 आया है, कार्ड से दे दिया।", "label": "safe", "cat": "family_chat"}
+{"text": "नई होम लोन ब्याज दरें 8.40% से शुरू। अधिक जानकारी के लिए अपनी नज़दीकी शाखा पर जाएँ।", "label": "safe", "cat": "bank_marketing"}
+{"text": "Canara Bank: e-KYC reqd. Click http://canara-ekyc.xyz and enter Customer ID, password & OTP to continue banking.", "label": "scam", "cat": "kyc"}
+{"text": "International usage on your SBI Debit Card XX7712 has been disabled as per your request on YONO.", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Bajaj Finance: EMI of Rs 2,499 for your consumer durable loan (fridge) will be presented on 02-Jan. Kindly keep balance. Ignore if paid.", "label": "safe", "cat": "loan_reminder"}
+{"text": "Your bank will never ask for your PIN, OTP, CVV or password. Report suspicious calls to 1930 or cybercrime.gov.in. -RBI Kehta Hai", "label": "safe", "cat": "bank_marketing"}
+{"text": "Jo SMS aaya hai 'Rs 2,450 debited' wo Swiggy ka hai, maine order kiya tha 😂", "label": "safe", "cat": "family_chat"}
+{"text": "Bhai tera number mere account se link ho gaya galti se, ek OTP aayega usko bata dena please", "label": "scam", "cat": "otp"}
+{"text": "Your SBI pension slip for Dec is ready. Open link to view & confirm bank details: sbi-pensionslip.in", "label": "scam", "cat": "phishing_link"}
+{"text": "Pls keep 20k ready for Riya's school fees, due 10th Jan", "label": "safe", "cat": "family_chat"}
+{"text": "Dear customer, your registered email ID has been changed successfully. If you didn't request, call support 8800913472 immediately.", "label": "scam", "cat": "account_change"}
+{"text": "Bhai tere account me 1 rupee bheja check karne ke liye, aa gaya to bata, phir poore bhejta hu", "label": "safe", "cat": "family_chat"}
+{"text": "Your electricity & bank KYC linked. Install 'Customer Support.apk' sent on WhatsApp to avoid disconnection tonight.", "label": "scam", "cat": "apk"}
+{"text": "Hello sir this is from SBI head office KYC department. Your account showing old Aadhaar. Kindly share 12 digit Aadhaar and OTP received for update. Thank you", "label": "scam", "cat": "bank_official"}
+{"text": "Madam aapke pati ki pension band ho gayi hai, document update karna hai. Aadhaar aur bank passbook ki photo WhatsApp kariye.", "label": "scam", "cat": "bank_official"}
+{"text": "Dear Customer, Rs.2,450.00 debited from A/c XX4521 on 12-Dec-26 to VPA swiggy@icici (UPI Ref 634512987104). Not you? Call 1800111109 -SBI", "label": "safe", "cat": "debit_alert"}
+{"text": "ICICI: New device login detected from Delhi. Not you? Secure your account: icicibank.verify-device.info", "label": "scam", "cat": "phishing_link"}
+{"text": "Dear Sir, greetings from Customer Relations. A small issue with your recent transaction needs your confirmation. Please call back at 080-41296507 between 10am-6pm.", "label": "scam", "cat": "subtle"}
+{"text": "Hi sir, I am calling from IRDA grievance cell regarding your lapsed policies. Your money is stuck. Please call back 011-49871236 urgently.", "label": "scam", "cat": "insurance"}
+{"text": "ALERT!! Ur Indian Bank A/C will be suspended in 2 hours. Verify identity: indianbank-secure-login.com", "label": "scam", "cat": "account_block"}
+{"text": "UPI PIN changed for A/c XX8812 on BHIM. Not you? SMS BLOCKUPI to 7308080808. -HDFC Bank", "label": "safe", "cat": "upi_pin"}
+{"text": "Rs.15,000.00 withdrawn at ATM S1NC000123 MHOW CANTT from A/c XX3345 on 09DEC26. Avl Bal Rs 42,118.50. If not you, call 1800 1234 -SBI", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear Bank of Baroda user, minimum KYC not updated. Your debit card & UPI services stopped from 12:00 midnight. Complete: bob-world-update.in", "label": "scam", "cat": "kyc"}
+{"text": "Dear Sir, your personal loan of ₹2,75,000 is SANCTIONED. To disburse, pay insurance & GST charges ₹4,850 via UPI to loan.disburse@okaxis", "label": "scam", "cat": "loan"}
+{"text": "Dear Customer, your Positive Pay details for cheque 012345 of Rs 75,000 are confirmed. -Axis Bank", "label": "safe", "cat": "account_update"}
+{"text": "₹1,250 received from Anil Verma on Google Pay. Credited to your SBI account XX4521.", "label": "safe", "cat": "payment_received"}
+{"text": "Ek banda bol raha tha QR scan karo paisa milega, maine bola QR se paisa sirf jaata hai 😂 block kar diya", "label": "safe", "cat": "family_chat"}
+{"text": "You are lucky winner of KBC + SBI joint lottery ₹25,00,000. Contact Rana Pratap on WhatsApp 8016372949 with bank details.", "label": "scam", "cat": "cashback"}
+{"text": "Hello sir, hope you are doing well. Please call me back when free on 9870023415 regarding your bank account. Regards, Priya", "label": "scam", "cat": "subtle"}
+{"text": "नमस्ते जी, मैं बैंक से बोल रहा हूँ। आपके खाते की जानकारी अधूरी है। कृपया समय मिलने पर इस नंबर पर कॉल करें।", "label": "scam", "cat": "subtle"}
+{"text": "మీ ఫోన్‌కి వచ్చిన OTP చెప్పండి, మీ క్యాష్‌బ్యాక్ ₹1,000 జమ చేస్తాము.", "label": "scam", "cat": "otp"}
+{"text": "Aapke reward points ₹6,780 ke aaj expire ho rahe hai. Abhi redeem karein 👉 sbicard-points.in", "label": "scam", "cat": "reward_points"}
+{"text": "Re: your complaint 44871. Sir please download 'Quick Support' and read me the number on screen so I can reverse the deduction.", "label": "scam", "cat": "remote_access"}
+{"text": "INR 9,999.00 debited on IndusInd Credit Card XX7720 at MAKEMYTRIP on 07-Dec-26. Avl Lmt: INR 1,90,001.00", "label": "safe", "cat": "debit_alert"}
+{"text": "Hey my ICICI app is asking to re-login after update, is it same for you?", "label": "safe", "cat": "family_chat"}
+{"text": "The ATM PIN for Card XX9012 was changed successfully at ATM. If not done by you, call 1800 180 2222. -PNB", "label": "safe", "cat": "upi_pin"}
+{"text": "Sir customer care se bol rahe hai, aapki complaint resolve karni hai, ek baar Quick Support app install karke ID bata do", "label": "scam", "cat": "remote_access"}
+{"text": "आपका मोबाइल नंबर शाखा में आपके अनुरोध पर अपडेट किया गया। यदि आपने नहीं किया तो अपने कार्ड के पीछे दिए नंबर पर कॉल करें।", "label": "safe", "cat": "account_update"}
+{"text": "Axis Bank alert: Aadhaar seeding failed for A/c XX9087. Pls send photo of Aadhaar front & back + PAN on this WhatsApp to reactivate.", "label": "scam", "cat": "kyc"}
+{"text": "Hello, I'm Riya. I invest in bank FDs that give 18% for defence families through a special scheme. Many officers' wives have joined. Can I share?", "label": "scam", "cat": "subtle"}
+{"text": "🎉 Congratulations! You've won ₹2,999 cashback on your last UPI transaction. Claim before midnight: upi-cashback-claim.in", "label": "scam", "cat": "cashback"}
+{"text": "Your loan A/c XXX7734 has been closed successfully. NOC will be sent to your registered address within 15 working days. -Axis Bank", "label": "safe", "cat": "loan_reminder"}
+{"text": "Money transferred! ₹500 sent to Priya Sharma from your HDFC account. UPI Ref: 634509871234 – Google Pay", "label": "safe", "cat": "debit_alert"}
+{"text": "Your mobile number has been updated in A/c XX4521 as per your request at branch on 12-Dec. If not you, call the number on the back of your debit card. -SBI", "label": "safe", "cat": "account_update"}
+{"text": "Bhabhi EMI cut hone ka message aaya na? Haan 14,236 ka, home loan ka hai", "label": "safe", "cat": "family_chat"}
+{"text": "Get a FREE Rupay Select card on your Defence Salary account. Apply through the official SBI YONO app > Cards. T&C apply.", "label": "safe", "cat": "bank_marketing"}
+{"text": "Your SBI NetBanking has been blocked due to suspicious activity. Unblock now: https://onlinesbi.sbi-unblock.co.in", "label": "scam", "cat": "account_block"}
+{"text": "Your mobile number linked to bank a/c XX6623 has been changed. To revert call our helpdesk 9431027856 within 1 hour.", "label": "scam", "cat": "account_change"}
+{"text": "Hi, this is Neha from your bank's priority desk. You are selected for a special benefit. When can I call you?", "label": "scam", "cat": "subtle"}
+{"text": "Your SIP of Rs 5,000 in HDFC Flexi Cap Fund debited on 05-Dec. Units allotted: 2.731. -HDFC MF", "label": "safe", "cat": "debit_alert"}
+{"text": "உங்களுக்கு ₹2,00,000 கடன் அனுமதிக்கப்பட்டுள்ளது. செயலாக்க கட்டணம் ₹999 செலுத்தவும்.", "label": "scam", "cat": "loan"}
+{"text": "Aapke naam pe ek parcel aaya hai jisme fake passport aur ATM cards hai. Mumbai police se baat karwa rahe hai, line pe rahiye", "label": "scam", "cat": "bank_official"}
+{"text": "Bina CIBIL ke loan chahiye? Instant Loan app download karo, 2 min me ₹50,000 tak 🔥 cashkaro-loan.apk", "label": "scam", "cat": "loan_app"}
+{"text": "Jai Hind Sir 🇮🇳 I am also from 14 RAJRIF, now working in bank. Can help with pension loan at very low rate. Save my number.", "label": "scam", "cat": "subtle"}
+{"text": "Beta ECHS card renew karwana hai, polyclinic pe form milta hai na?", "label": "safe", "cat": "family_chat"}
+{"text": "Aapke reward points se free mobile milega 📱 Bas delivery charge ₹299 bhejo is link se", "label": "scam", "cat": "reward_points"}
+{"text": "123456 is your OTP for txn of INR 3,450.00 at FLIPKART on HDFC Bank card XX5541. Valid for 5 mins. Do not share this OTP with anyone. -HDFC Bank", "label": "safe", "cat": "otp_real"}
+{"text": "Hi, job + loan offer! Earn ₹3000/day by rating bank apps. Pay ₹500 joining. Telegram @earnbankapp", "label": "scam", "cat": "loan"}
+{"text": "ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਪੈਨਸ਼ਨ ₹52,300 ਜਮ੍ਹਾਂ ਹੋ ਗਈ ਹੈ। -PNB", "label": "safe", "cat": "credit_alert"}
+{"text": "Mom the EMI for the scooty got cut today, so don't panic seeing the SMS 😅", "label": "safe", "cat": "family_chat"}
+{"text": "ICICI Bank: Your Amazon Pay ICICI Card statement is ready. Amount due ₹6,410.50, due date 08-Jan. Pay via iMobile Pay or ICICI website.", "label": "safe", "cat": "statement"}
+{"text": "Your Airtel Payments Bank wallet will be closed. Withdraw balance via airtelpb-withdraw.in using your MPIN.", "label": "scam", "cat": "phishing_link"}
+{"text": "Sir aapka loan EMI bounce hua hai, aaj pay nahi kiya to aapke sab contacts ko message jayega aur photo viral karenge", "label": "scam", "cat": "loan_app"}
+{"text": "அன்புள்ள வாடிக்கையாளரே, உங்கள் வங்கி கணக்கு KYC புதுப்பிக்கப்படவில்லை. இன்று முடக்கப்படும். உடனே புதுப்பிக்கவும்: indianbank-kyc.co", "label": "scam", "cat": "kyc"}
+{"text": "Alert: A loan of ₹2,40,000 has been taken on your PAN. If not you, call CIBIL dispute line 9304512786 now.", "label": "scam", "cat": "fake_care"}
+{"text": "Sir credit limit badhani hai? 3 lakh tak free me, bas OTP share karna padega jab hamara executive call kare", "label": "scam", "cat": "credit_limit"}
+{"text": "Dear Customer, you have been chosen for HDFC 'Defence Salary Account' upgrade. Our representative will visit your house to collect cancelled cheque & signed blank form.", "label": "scam", "cat": "bank_official"}
+{"text": "Dear Customer, your FASTag (MH12XX1234) recharged with Rs 1,000. Bal Rs 1,342. -ICICI FASTag", "label": "safe", "cat": "payment_received"}
+{"text": "तुमच्या खात्यात ₹२५,००० पगार जमा झाला आहे. -Bank of Maharashtra", "label": "safe", "cat": "credit_alert"}
+{"text": "Payment failed? Money debited? Call PhonePe customer care toll free 6203987541 for instant refund (24x7)", "label": "scam", "cat": "fake_care"}
+{"text": "Income Tax Refund of Rs 8,270 for AY 2026-27 has been credited to your account XX7781. -ITD CPC", "label": "safe", "cat": "payment_received"}
+{"text": "Credit card band karwana hai, annual fee zyada hai. Customer care card ke peeche wala number pe call kiya", "label": "safe", "cat": "family_chat"}
+{"text": "Dadi ka bank account joint karwa diya hai mere saath, ab koi dikkat nahi", "label": "safe", "cat": "family_chat"}
+{"text": "Aapka mobile number bank se delink ho gaya hai. Dobara link karne ke liye iss APK ko install karein: bank-link.apk", "label": "scam", "cat": "apk"}
+{"text": "Dear Customer, your request for a credit limit increase was declined at this time. You can re-apply after 6 months via the official SBI Card app.", "label": "safe", "cat": "statement"}
+{"text": "Thank you for your interest in SBI Pre-approved Personal Loan. To complete, please share last 3 debit OTPs received on your phone for e-sign.", "label": "scam", "cat": "otp"}
+{"text": "We have hotlisted your ICICI Debit Card ending 2209 as reported lost. No further transactions will be allowed on this card.", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Dear Customer, now pay your utility bills with BBPS on our official app. No convenience fee till 31st Jan. -Bank of Baroda", "label": "safe", "cat": "bank_marketing"}
+{"text": "Jai Hind sir, mai Record Office se Havaldar Yadav bol raha hu. Aapka pension arrear 54,000 pending hai, bank details aur OTP chahiye", "label": "scam", "cat": "bank_official"}
+{"text": "आपके रिवॉर्ड पॉइंट्स ₹5,400 आज समाप्त हो रहे हैं। अभी रिडीम करें: hdfc-reward-points.in", "label": "scam", "cat": "reward_points"}
+{"text": "Sab log chanda 500-500 de do, Subedar sahab ki retirement party ke liye. Havildar Rawat ko GPay karo", "label": "safe", "cat": "family_chat"}
+{"text": "Hi, is this the number linked to SBI account? We have a pending refund for you, need to confirm.", "label": "scam", "cat": "subtle"}
+{"text": "Beta your LIC premium is due next week, I'll pay from my side this time", "label": "safe", "cat": "family_chat"}
+{"text": "Sir for KYC update via video please install TeamViewer QuickSupport and give me the ID. It will take 2 mins only.", "label": "scam", "cat": "remote_access"}
+{"text": "Hi Major sahab, the CO's farewell contribution is ₹1,000 per officer. Please pay to Capt Mehra's UPI by Friday.", "label": "safe", "cat": "family_chat"}
+{"text": "आपके खाते में नामांकित व्यक्ति (नॉमिनी) का विवरण सफलतापूर्वक अपडेट किया गया। -HDFC Bank", "label": "safe", "cat": "account_update"}
+{"text": "Need ₹50,000 today? Defence Loan Express gives same day loan to Army/Navy/IAF staff. Pay ₹999 registration: dle-loan.in", "label": "scam", "cat": "loan"}
+{"text": "भैया, किराया ₹12,000 भेज दिया है, चेक कर लीजिए।", "label": "safe", "cat": "family_chat"}
+{"text": "Yaar HDFC ka credit card bill 18k aaya, is baar zyada kharcha ho gaya 😅", "label": "safe", "cat": "family_chat"}
+{"text": "प्रिय ग्राहक, तुमचे खाते KYC अपूर्ण असल्यामुळे आज बंद होईल. लगेच अपडेट करा: bom-kyc-update.in", "label": "scam", "cat": "kyc"}
+{"text": "Namaste sir, I got your number from your unit WhatsApp group. I help veterans with pension & bank issues free of cost. Any problem, just message me 🙏", "label": "scam", "cat": "subtle"}
+{"text": "आपका डेबिट कार्ड XX8890 आपके अनुरोध पर ब्लॉक कर दिया गया है। नया कार्ड 7 दिन में भेजा जाएगा। -SBI", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Dear Customer\nYour ICICI account has been temporarily restricted as per RBI guideline due to pending KYC.\nUpdate here: icici-kyc-online.com\nIgnore to lose access permanently.", "label": "scam", "cat": "kyc"}
+{"text": "आई, लाईट बिल भरले आहे, पावती पाठवतो.", "label": "safe", "cat": "family_chat"}
+{"text": "आपकी FD ₹2,00,000 परिपक्व हो गई है और राशि आपके बचत खाते में जमा कर दी गई है। -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "Google Pay is giving ₹5000 to every user on completing 5 years. Click and get your reward now!! gpay-5years.online", "label": "scam", "cat": "cashback"}
+{"text": "Your HDFC Bank Credit Card XX5541 statement for Dec-26 is generated. Total due Rs 18,234.00, Min due Rs 920.00, due by 05-Jan-27.", "label": "safe", "cat": "statement"}
+{"text": "Dear Customer, we tried reaching you regarding your account. Kindly reply with your registered name and account number so we can assist.", "label": "scam", "cat": "subtle"}
+{"text": "You have 4,520 reward points on your HDFC Credit Card XX5541 as on 30-Nov. Redeem on the SmartBuy portal via NetBanking.", "label": "safe", "cat": "reward_statement"}
+{"text": "Reminder: Home loan EMI Rs. 32,400 due on 07/01/2027 for loan no. ending 8812. Ignore if already paid. -ICICI Bank", "label": "safe", "cat": "loan_reminder"}
+{"text": "Dear Customer, INR 25,000.00 transferred from A/c XX1123 to A/c XX7789 (NEFT) Ref N3456721890 on 05-12-26. -Bank of Baroda", "label": "safe", "cat": "debit_alert"}
+{"text": "Sending you the CSD canteen list, total around 6,200. Will pay you once salary comes on 1st", "label": "safe", "cat": "family_chat"}
+{"text": "Aapko 'Veer Nari Sahayata' ke tahat ₹50,000 milenge. Form bharne ke liye ₹300 fee aur bank details bhejein", "label": "scam", "cat": "subtle"}
+{"text": "HDFC Bank: Ur a/c XX4421 KYC has expired. To avoid suspension complete re-KYC within 24 hrs at hdfc-rekyc.co/verify", "label": "scam", "cat": "kyc"}
+{"text": "ICICI Bank Defence Salary Account – exclusive benefits for veterans and their families. Speak to your RM at the branch.", "label": "safe", "cat": "bank_marketing"}
+{"text": "IOB: Your account has been put on hold as your mobile number is not verified. Reply YES with your Customer ID to verify.", "label": "scam", "cat": "account_block"}
+{"text": "Dear Sir, your Two-Wheeler Loan instalment No. 18 of 36 (Rs 3,150) received. Thank you. -Hero FinCorp", "label": "safe", "cat": "emi"}
+{"text": "Your motor insurance for MP09 AB 1234 is due for renewal on 12-Jan-27. Renew via the ICICI Lombard app or your agent. Ignore if renewed.", "label": "safe", "cat": "insurance_receipt"}
+{"text": "Sir mai Axis Bank Credit Card dept se. Aapka card lifetime free ho raha hai, bas card ke peeche wale 3 number confirm kar dijiye", "label": "scam", "cat": "card_block"}
+{"text": "మీ ఖాతా XX6612 నుండి EMI ₹4,500 డెబిట్ చేయబడింది. ధన్యవాదాలు. -Axis Bank", "label": "safe", "cat": "emi"}
+{"text": "PhonePe से ₹2,000 कैशबैक! रिक्वेस्ट स्वीकार करें और UPI पिन डालें, पैसा तुरंत खाते में।", "label": "scam", "cat": "upi_collect"}
+{"text": "Dear Customer, a collect request of Rs 1,200 from electricity@upi is pending. Approving will DEBIT your account. Ignore if unknown. -BHIM", "label": "safe", "cat": "upi_pin"}
+{"text": "Sir payment of ₹18,500 for your CSD car booking is reversed. To receive back, please scan the attached QR from 'CSD Refund Desk'.", "label": "scam", "cat": "qr_code"}
+{"text": "Aunty ji LIC ki premium jama ho gayi, receipt WhatsApp kar di hai", "label": "safe", "cat": "family_chat"}
+{"text": "Your SBI account has been updated with new mobile number. If not you, cancel here: sbi.co.in.secure-cancel.ru", "label": "scam", "cat": "account_change"}
+{"text": "490371 is OTP to add beneficiary RAKESH KUMAR in ICICI NetBanking. OTPs are SECRET. DO NOT share with anyone. Bank NEVER asks for OTP.", "label": "safe", "cat": "otp_real"}
+{"text": "Yes Bank: Your account address has been updated. If not you, reply with your Customer ID and DOB to dispute.", "label": "scam", "cat": "account_change"}
+{"text": "Hi! We noticed you might be eligible for a refund on your insurance premium. Shall I share details? Just reply YES.", "label": "scam", "cat": "subtle"}
+{"text": "Papa I've sent 5000 to your SBI account for the electricity bill. Check & tell", "label": "safe", "cat": "family_chat"}
+{"text": "Dear SBI customer, your cheque book request is on hold. Confirm your debit card PIN via SMS reply.", "label": "scam", "cat": "subtle"}
+{"text": "Your PM Kisan / pension DBT on hold. Install PM_Yojana_Update.apk & fill bank details.", "label": "scam", "cat": "apk"}
+{"text": "నాన్న, మీ ఖాతాలో 2000 రూపాయలు పంపాను, చూసుకోండి.", "label": "safe", "cat": "family_chat"}
+{"text": "Hi Sumit,\nAs discussed in the branch today, your Personal Loan of Rs 3,00,000 is sanctioned at 10.75% p.a.\nThe amount will be credited to your SB A/c XX3390 after you sign the agreement at the branch.\nThere are NO charges payable by phone/UPI.\nRegards\nBranch Manager, SBI Jhansi Cantt", "label": "safe", "cat": "loan_reminder"}
+{"text": "Papa aapka FD mature ho gaya, paisa SB account me aa gaya. Message dekh lo", "label": "safe", "cat": "family_chat"}
+{"text": "Hello sir, by mistake I sent Rs 5,000 to your Google Pay. I am a poor student, please return it to 9812370456 🙏", "label": "scam", "cat": "wrong_transfer"}
+{"text": "Kreditbee alert: your EMI is overdue. Pay now or your contacts will be informed and photos shared. Pay here: kb-repay.in", "label": "scam", "cat": "loan_app"}
+{"text": "Aapka Paytm KYC pending hai, account aaj raat block ho jayega. Hamare agent se baat karein 8302741956", "label": "scam", "cat": "kyc"}
+{"text": "Aapka credit card ka annual charge ₹3,500 lagne wala hai. Band karwane ke liye is number pe call karo 9354018276", "label": "scam", "cat": "fake_care"}
+{"text": "Maine galti se 200 wrong UPI pe bhej diye 😭 app me complaint daal di hai, dekhte hai", "label": "safe", "cat": "family_chat"}
+{"text": "Dear valued customer, your feedback is important. Reply with your card's last 4 digits and expiry for a quick satisfaction survey and get ₹200.", "label": "scam", "cat": "subtle"}
+{"text": "CSD Card Alert: Your CSD Smart Card linked bank card is suspended. Re-activate via csd-smartcard-renew.in before 31st.", "label": "scam", "cat": "card_block"}
+{"text": "आपका जीवन प्रमाण पत्र सफलतापूर्वक जमा हो गया है। पेंशन जारी रहेगी। -स्पर्श", "label": "safe", "cat": "account_update"}
+{"text": "Mama ji ne bola insurance renewal ka message aaya hai, agent se hi karwayenge", "label": "safe", "cat": "family_chat"}
+{"text": "Dear customer, Rs 25,000 credited to your a/c XX8890 by mistake from our side. Kindly refund using link to avoid legal action: refund-npci.in", "label": "scam", "cat": "wrong_transfer"}
+{"text": "Never share OTP! 729045 is your OTP to approve the e-mandate of Rs 2,500/month for LIC. -Canara Bank", "label": "safe", "cat": "otp_real"}
+{"text": "Mera beta Army me hai, ussi ka dost hu. Aapke liye ek sasta home loan offer hai sirf faujiyon ke liye. Interested ho to batao", "label": "scam", "cat": "subtle"}
+{"text": "Sir, we have reviewed your account and found an amount refundable to you. Please confirm a good time to call for verification.", "label": "scam", "cat": "subtle"}
+{"text": "पापा, कोई फोन करके OTP मांगे तो मत बताना। बैंक वाले कभी नहीं मांगते।", "label": "safe", "cat": "family_chat"}
+{"text": "HDFCBK: Rs 1,200.00 debited from a/c **8812 on 03-11-26 to VPA rameshkirana@okhdfcbank. Not you? Call 18002586161 / SMS BLOCK 8812 to 7308080808", "label": "safe", "cat": "debit_alert"}
+{"text": "Namaste aunty ji, mai aapke bete ki unit se hu. Usne bola aapse baat karne ko, ek zaroori kaam hai. Free ho to call kijiye", "label": "scam", "cat": "subtle"}
+{"text": "Dear Customer, your request to block card XX0091 via SMS has been processed. Ref No 88123. For a new card visit branch or use Kotak app. -Kotak", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Canteen ka bill 4,800 aaya, card se pay kar diya. Message aaya hai SBI ka", "label": "safe", "cat": "family_chat"}
+{"text": "Your A/c XX7781 is credited with INR 58,430.00 on 01-12-2026 by PCDA(P) ALLAHABAD PENSION. Avl Bal INR 1,12,876.40 -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "તમને ₹3 લાખની લોન મંજૂર થઈ છે. પ્રોસેસિંગ ફી ₹1,999 ભરો અને પૈસા મેળવો.", "label": "scam", "cat": "loan"}
+{"text": "Did you get the money? I sent 2k on GPay around 7", "label": "safe", "cat": "family_chat"}
+{"text": "Scan this QR code to receive your refund of Rs 2,340 from Flipkart. Enter UPI PIN after scanning to get amount credited.", "label": "scam", "cat": "qr_code"}
+{"text": "HDFC Bank: FD rates revised! Senior citizens earn up to 7.75% p.a. Open FD in 2 clicks on NetBanking or MobileBanking app.", "label": "safe", "cat": "bank_marketing"}
+{"text": "Aapke Google Pay pe ₹7,000 ka refund atka hua hai. Customer care no. 6297041583 pe turant call karein", "label": "scam", "cat": "fake_care"}
+{"text": "WhatsApp 'SBI Help Bot': Hi! 👋 To serve you better, please type your full card number, expiry and ATM PIN below.", "label": "scam", "cat": "fake_care"}
+{"text": "Diwali bonanza 🪔 NPCI is rewarding loyal BHIM users with ₹1,100. Tap: bhim-reward.club", "label": "scam", "cat": "cashback"}
+{"text": "SBI: Aapke khate XX4521 se Rs 1,000 nikale gaye ATM se. Yadi aapne nahi kiya to 1800 1234 par call karein.", "label": "safe", "cat": "debit_alert"}
+{"text": "Bhai paise mil gaye, thanks yaar. Next month lauta dunga", "label": "safe", "cat": "family_chat"}
+{"text": "This is RBI Ombudsman office. Your account is under investigation for money laundering. Do not tell anyone. Call 022-61937402 at once.", "label": "scam", "cat": "bank_official"}
+{"text": "आपका UPI पिन सफलतापूर्वक बदला गया। यदि आपने नहीं किया तो तुरंत 1800 1234 पर कॉल करें। -SBI", "label": "safe", "cat": "upi_pin"}
+{"text": "அம்மா, OTP யாரிடமும் சொல்லாதீர்கள். வங்கி ஒருபோதும் கேட்காது.", "label": "safe", "cat": "family_chat"}
+{"text": "CSD Canteen purchase of Rs.4,312.00 via Debit Card XX8890 at URC 1 BN DOGRA on 11-Dec-26. Avl Bal Rs.29,770.00 -SBI", "label": "safe", "cat": "debit_alert"}
+{"text": "LIC: पॉलिसी 41239876 की प्रीमियम ₹12,345 प्राप्त हुई। अगली देय तिथि 15-03-2027। धन्यवाद।", "label": "safe", "cat": "insurance_receipt"}
+{"text": "ನಿಮ್ಮ OTP 550912. ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. -Canara Bank", "label": "safe", "cat": "otp_real"}
+{"text": "SBI Life: Bonus of ₹1,12,000 declared on your policy. To receive, share policy number, bank details and Aadhaar photo here.", "label": "scam", "cat": "insurance"}
+{"text": "SBI REWARDS: Rs 9,980 reward points expiring today. Install SBI Reward.apk to redeem 👇\n[File: SBI_REWARD_POINTS.apk]", "label": "scam", "cat": "apk"}
+{"text": "Gold loan maaf ho gaya hai sarkar ki yojana me. Apna naam check karne ke liye ₹199 registration fee bhejiye", "label": "scam", "cat": "loan"}
+{"text": "Your Paytm wallet KYC is expiring tonight. Your balance Rs 3,240 will be lost. Call KYC executive 7381946025 for video KYC.", "label": "scam", "cat": "kyc"}
+{"text": "Dear Veteran, DA arrears of ₹14,860 credited to your pension A/c XX3345 on 18-Dec-26. Pension slip available on SPARSH portal. -DAD", "label": "safe", "cat": "payment_received"}
+{"text": "Dear Customer, your Standing Instruction for RD of Rs 5,000 monthly set up successfully on A/c XX1123. -Bank of Baroda", "label": "safe", "cat": "account_update"}
+{"text": "AnyDesk ऐप डाउनलोड करें और 9 अंकों का कोड बताएं, आपका रिफंड 5 मिनट में आ जाएगा।", "label": "scam", "cat": "remote_access"}
+{"text": "PhonePe: You have won ₹1,500 scratch card. Accept the request in your app and enter PIN to add money to bank.", "label": "scam", "cat": "upi_collect"}
+{"text": "LIC: Your policy No. 41239876 has LAPSED. Pay revival fee now to restore bonus of Rs 1,85,000 or it will be forfeited. Call 7290034561", "label": "scam", "cat": "insurance"}
+{"text": "ECHS: Reimbursement of Rs 6,432 for claim no. 2026/EC/88123 credited to your A/c ending 3345.", "label": "safe", "cat": "payment_received"}
+{"text": "Congratulations, you are eligible for maturity bonus of ₹2,40,000 under PMJJBY. Share account no. & IFSC with our agent.", "label": "scam", "cat": "insurance"}
+{"text": "Nani ko pension ka paisa nikalna hai, kal ATM le chalna", "label": "safe", "cat": "family_chat"}
+{"text": "Aapke account me suspicious transaction mila hai, Cyber Cell se bol rahe hai. Paise 'safe account' me transfer karein jab tak jaanch chal rahi hai", "label": "scam", "cat": "bank_official"}
+{"text": "आपकी LIC पॉलिसी लैप्स हो गई है। बोनस ₹1,50,000 पाने के लिए आज ही कॉल करें 7015392846", "label": "scam", "cat": "insurance"}
+{"text": "Rs 499.00 auto-debited from A/c XX4421 for NETFLIX via e-mandate. -HDFC Bank", "label": "safe", "cat": "debit_alert"}
+{"text": "Hi, this is a reminder that your locker rent of ₹2,950 + GST will be debited on 01-Jan-27 from A/c XX7781. -SBI Cantt Branch", "label": "safe", "cat": "debit_alert"}
+{"text": "YONO SBI: Dear user, your YONO app has been deactivated. Reactivate by updating your details here: yonosbi.reactivate-now.com", "label": "scam", "cat": "phishing_link"}
+{"text": "Bank wala visit karna hai kal, passbook update karwani hai. Coming with me?", "label": "safe", "cat": "family_chat"}
+{"text": "Sir aapke card pe 25,000 ka transaction hua hai, agar aapne nahi kiya to OTP bataiye hum cancel kar denge", "label": "scam", "cat": "otp"}
+{"text": "Your Amazon Pay cashback of ₹999 has been held. Verify your UPI PIN at amazonpay-verify.co to release.", "label": "scam", "cat": "cashback"}
+{"text": "Dear SBI user, login to your Internet Banking to accept the new Terms & Conditions: https://retail-onlinesbi.co/login", "label": "scam", "cat": "netbanking"}
+{"text": "PhonePe: ₹2,000 received from Sunil (98xxxx4410) in your Kotak a/c. Txn ID T26121518304412", "label": "safe", "cat": "payment_received"}
+{"text": "PMJJBY renewal premium Rs.436 debited from your A/c XX7781. Your life cover of Rs.2 lakh continues. -PNB", "label": "safe", "cat": "insurance_receipt"}
+{"text": "പ്രിയ ഉപഭോക്താവേ, നിങ്ങളുടെ റിവാർഡ് പോയിന്റുകൾ ₹3,500 ഇന്ന് കാലഹരണപ്പെടും. ഉടൻ റിഡീം ചെയ്യുക: sbicard-points-kl.in", "label": "scam", "cat": "reward_points"}
+{"text": "Can you scan the shop QR and pay 320? My phone battery dead", "label": "safe", "cat": "family_chat"}
+{"text": "बधाई हो! आपको ₹3,00,000 का प्री-अप्रूव्ड लोन मिला है। प्रोसेसिंग फीस ₹1,500 भेजें और तुरंत पैसा पाएं।", "label": "scam", "cat": "loan"}
+{"text": "Account statement chahiye tha visa ke liye, branch se print karwa liya", "label": "safe", "cat": "family_chat"}
+{"text": "Aapne jo complaint ki thi failed transaction ki, uska refund ready hai. Bas jo OTP aaya hai wo reply kar dijiye", "label": "scam", "cat": "otp"}
+{"text": "HDFC: Dear Customer, your PAN details are pending. Your net banking will be blocked. Update at: hdfcbanк.com-verify.top", "label": "scam", "cat": "phishing_link"}
+{"text": "પ્રિય ગ્રાહક, તમારું ખાતું KYC અપડેટ ન હોવાથી બ્લોક થશે. તરત અપડેટ કરો: bob-kyc-gujarat.in", "label": "scam", "cat": "kyc"}
+{"text": "Dear Customer, 776120 is your one-time password for registering UPI on PhonePe. Do not share this OTP with anyone. -Axis Bank", "label": "safe", "cat": "otp_real"}
+{"text": "Aapko ₹5,00,000 ka loan pre-approved hua hai. Sirf ₹1,999 processing fee bhejiye aur paisa 10 minute me account me 💰", "label": "scam", "cat": "loan"}
+{"text": "प्रिय ग्राहक, आपका SBI खाता KYC अपडेट न होने के कारण आज बंद कर दिया जाएगा। तुरंत अपडेट करें: sbi-kyc-online.in", "label": "scam", "cat": "kyc"}
+{"text": "Sorry, last pay slip was wrong, attaching corrected one. Net pay credited 1 Dec ₹86,540.", "label": "safe", "cat": "family_chat"}
+{"text": "Beta maine tumhare account me 3000 daal diye hai, books le lena", "label": "safe", "cat": "family_chat"}
+{"text": "Aapka SBI account aaj band ho jayega. KYC update karne ke liye turant is link pe click karein: sbi-kyc-update.in", "label": "scam", "cat": "kyc"}
+{"text": "Sunita ki fees bhar di online, school ki receipt aa gayi email pe", "label": "safe", "cat": "family_chat"}
+{"text": "DEAR PENSIONER YOUR SPARSH PENSION ACCOUNT KYC PENDING. PENSION WILL BE STOPPED FROM NEXT MONTH. UPDATE NOW www.sparsh-pension-kyc.in", "label": "scam", "cat": "kyc"}
+{"text": "Dear customer Rs.49,999 debited from a/c XX2214 for iPhone order. If not done by you call 9117834026 to cancel immediately.", "label": "scam", "cat": "fake_care"}
+{"text": "Dear Customer, your EMI for Loan A/c ending 3390 has bounced due to insufficient funds. Please pay via the bank's app or visit branch. Charges may apply.", "label": "safe", "cat": "loan_reminder"}
+{"text": "Don't share OTP with anyone ok? Some fellow called Dad today pretending to be from bank. Dad cut the call 👍", "label": "safe", "cat": "family_chat"}
+{"text": "PNB Rakshak Plus scheme for defence personnel: zero balance a/c, free accident insurance. Visit any PNB branch with your ID card.", "label": "safe", "cat": "bank_marketing"}
+{"text": "Your complaint about failed transaction of ₹2,000 has been registered. Our refund team will call. Please install 'Refund Assist' app to receive money.", "label": "scam", "cat": "remote_access"}
+{"text": "UPI transaction of ₹2,000 to merchant failed. Amount, if debited, will be auto-reversed within 3 working days. -HDFC Bank", "label": "safe", "cat": "payment_received"}
+{"text": "Chachu thanks for the 1100 shagun 🙏 got it in my account", "label": "safe", "cat": "family_chat"}
+{"text": "আপনার রিওয়ার্ড পয়েন্ট ₹৪,২০০ আজ মেয়াদ শেষ হবে। লিঙ্কে ক্লিক করে রিডিম করুন।", "label": "scam", "cat": "reward_points"}
+{"text": "Your car loan EMI of ₹11,850 is due on 10-Jan-27. Please maintain sufficient balance in A/c XX4432 to avoid bounce charges. -SBI", "label": "safe", "cat": "loan_reminder"}
+{"text": "Bajaj Finserv: You have a pre-approved loan offer of Rs 3,20,000. Click to accept & get money in 10 mins: bajaj-finsrv-offer.in", "label": "scam", "cat": "loan"}
+{"text": "Your RuPay card has been temporarily blocked. Share card number, expiry & CVV on this number to reactivate. -Card Services", "label": "scam", "cat": "card_block"}
+{"text": "Axis Bank: Beneficiary 'RAJESH K' added to your account. If not you, click to block: axisbank-help.click", "label": "scam", "cat": "account_change"}
+{"text": "Yaar mera card block karwaya maine khud app se, kho gaya tha. Naya aayega 7 din me", "label": "safe", "cat": "family_chat"}
+{"text": "FINAL REMINDER: Pending electricity bill + bank auto-debit failed. Call officer 8240917365 tonight or supply cut.", "label": "scam", "cat": "fake_care"}
+{"text": "Dear Customer, UPI services on your account are successfully de-registered from device as per request. -Canara Bank", "label": "safe", "cat": "upi_pin"}
+{"text": "Sir your quarters electricity recovery ₹1,180 deducted from Dec pay. -Unit Accts", "label": "safe", "cat": "family_chat"}
+{"text": "તમારા ખાતા XX3390 માં ₹5,000 જમા થયા છે. -Bank of Baroda", "label": "safe", "cat": "credit_alert"}
+{"text": "Thank you for calling SBI Contact Centre. Your service request SR1234567 for duplicate passbook is registered.", "label": "safe", "cat": "account_update"}
+{"text": "Dear Sir, as a goodwill gesture for Armed Forces Flag Day, bank is giving ₹10,000 credit. Click: afd-bank-gift.in", "label": "scam", "cat": "cashback"}
+{"text": "Your new RuPay Platinum Debit Card XX3300 has been dispatched via Speed Post (EM123456789IN). Activate at any of our ATMs using PIN. -Union Bank", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Didi maine aapko ₹1 bheja hai check karne ke liye, request accept kar lo phir 15,000 advance bhej dunga flat ka", "label": "scam", "cat": "upi_collect"}
+{"text": "Good morning sir. I am Mr. Sharma, Relationship Manager SBI Pension branch. Your annual life certificate is pending. I can do it online, please share your account no and OTP.", "label": "scam", "cat": "bank_official"}
+{"text": "Defence Salary Package: Personal accident cover up to ₹1 Cr for Armed Forces personnel. To know more visit your nearest branch. -SBI", "label": "safe", "cat": "bank_marketing"}
+{"text": "Monthly account summary: Opening Bal ₹54,310 | Credits ₹78,200 | Debits ₹61,442 | Closing Bal ₹71,068. -IDFC FIRST Bank", "label": "safe", "cat": "statement"}
+{"text": "Bhabhi pension came today, 58k. I'll withdraw 10k for the house work tomorrow", "label": "safe", "cat": "family_chat"}
+{"text": "Phone pe ki galat transaction thi, bank ne paisa wapas daal diya 3 din me", "label": "safe", "cat": "family_chat"}
+{"text": "Didi GPay pe 750 bhej rahi hu, kal ki sabzi ke", "label": "safe", "cat": "family_chat"}
+{"text": "Your credit card EMI conversion of Rs 24,000 for 6 months processed. Monthly EMI Rs 4,180 will be added to statement. -SBI Card", "label": "safe", "cat": "emi"}
+{"text": "Dear SBI User, your A/c X8823-credited by Rs.12,345.00 on 15Dec26 transfer from DEFENCE PENSION DA ARREARS Ref No 634901823412 -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "Your SBI Credit Card ending 7712 has been blocked due to unusual activity. To unblock call our 24x7 helpline 8459012376 immediately.", "label": "scam", "cat": "card_block"}
+{"text": "You've successfully linked your Axis Bank a/c XX6612 to PhonePe. UPI ID: 98xxxxxx21@ybl", "label": "safe", "cat": "upi_pin"}
+{"text": "Chacha ji bank se call aaya tha FD renew karne ka, maine bola branch aake karunga", "label": "safe", "cat": "family_chat"}
+{"text": "Hi beta, the bank man came to update Aadhaar at the branch only. I gave it there, not on phone. Don't worry", "label": "safe", "cat": "family_chat"}
+{"text": "Wo PhonePe se paisa aaya 2000, Sunil bhaiya ne bheja hai cylinder ke liye", "label": "safe", "cat": "family_chat"}
+{"text": "Namaste ji, mai bank se bol raha hu. Aapka ATM card block hone wala hai, card number aur CVV bataiye", "label": "scam", "cat": "card_block"}
+{"text": "Your loan application No. LN78432 is approved. Disbursal amount ₹1,50,000. Pay refundable security deposit ₹3,500 to get funds today.", "label": "scam", "cat": "loan"}
+{"text": "Arey I sent 500 to wrong number by mistake. Called bank, they said raise dispute in app. Doing that now.", "label": "safe", "cat": "family_chat"}
+{"text": "Dear SBI Customer, your YONO account will be BLOCKED today due to incomplete KYC. Update PAN immediately: http://sbi-yono-kyc.in/update", "label": "scam", "cat": "kyc"}
+{"text": "Successfully paid ₹2,349 for Airtel Postpaid using Amazon Pay UPI. Ref 634112347890", "label": "safe", "cat": "debit_alert"}
+{"text": "Kotak811: Dear user your account is FROZEN by Cyber Cell due to a complaint. To unfreeze pay verification fee Rs 1,999 to UPI ID kotakunfreeze@ybl", "label": "scam", "cat": "account_block"}
+{"text": "Rs 50,000 credited to A/c XX3390 by NEFT from ARMY WELFARE FUND BATTLE CASUALTIES. Ref AWF26129981. -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "Your parcel delivery is on hold. Reply with the OTP sent to you to confirm address. -India Post", "label": "scam", "cat": "otp"}
+{"text": "Your Kotak credit card points 18,500 pts = ₹4,625 will be forfeited. Reply REDEEM and our team will call you for verification.", "label": "scam", "cat": "reward_points"}
+{"text": "Reminder: 2,000 of your ICICI reward points will expire on 31-Mar-27. Redeem through iMobile Pay > Cards > Rewards. ICICI never sends redemption links via SMS.", "label": "safe", "cat": "reward_statement"}
+{"text": "Dear customer, your account is selected for an RBI digital rupee wallet credit of ₹2,000. Activate with your debit card PIN: erupee-rbi.in", "label": "scam", "cat": "phishing_link"}
+{"text": "Paytm Cashback: Rs 750 waiting for you. Approve collect request from paytmcashback@paytm to claim.", "label": "scam", "cat": "upi_collect"}
+{"text": "Your Union Bank a/c ending 3390 is debit freezed due to non-updation of nominee details. Update at unionbank-nominee.in", "label": "scam", "cat": "account_block"}
+{"text": "നിങ്ങളുടെ അക്കൗണ്ടിൽ ₹12,000 ക്രെഡിറ്റ് ചെയ്തു. -Federal Bank", "label": "safe", "cat": "credit_alert"}
+{"text": "Dear Customer, multiple failed login attempts detected on your HDFC NetBanking. Your access is locked. Reset via hdfcbank-reset.net within 30 min.", "label": "scam", "cat": "netbanking"}
+{"text": "Sir, as discussed, kindly send the details. We will process today itself.", "label": "scam", "cat": "subtle"}
+{"text": "Sir ji aapke purane PF/pension ka ₹1,80,000 nikal sakta hai. Mere paas contact hai. Bas 5% advance dena hoga", "label": "scam", "cat": "subtle"}
+{"text": "প্রিয় গ্রাহক, আপনার অ্যাকাউন্ট XX4521 থেকে ₹১,২০০ ডেবিট হয়েছে। আপনি না করলে ১৮০০ ১২৩৪ নম্বরে কল করুন। -SBI", "label": "safe", "cat": "debit_alert"}
+{"text": "ICICI: Your 9,300 reward pts are about to lapse. Download iMobile Rewards app from icici-rewards.apk.link to claim cashback.", "label": "scam", "cat": "apk"}
+{"text": "Hello aunty, I am Capt Arjun's friend from his unit. He asked me to contact you, his phone not working. Can you call me on this number?", "label": "scam", "cat": "subtle"}
+{"text": "आपके खाते में नया मोबाइल नंबर जोड़ा गया है। अगर आपने नहीं किया तो तुरंत कॉल करें 9650312874", "label": "scam", "cat": "account_change"}
+{"text": "Your NPS contribution of Rs 3,000 has been credited. PRAN XXXX4512. Visit official CRA website for details.", "label": "safe", "cat": "credit_alert"}
+{"text": "Aapka UPI PIN safaltapoorvak set ho gaya hai. Kisi ke saath share na karein. -PNB", "label": "safe", "cat": "upi_pin"}
+{"text": "Dear Customer, cheque no. 004512 for Rs 18,000 presented in your A/c XX7781 has been cleared. -Indian Bank", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear SBI YONO user, you have earned 6,250 YONO points redeemable for ₹6,250. Last date today. Link: yono-sbi-points.online", "label": "scam", "cat": "reward_points"}
+{"text": "Group insurance (AGIF) maturity amount for retiring JCOs being released online. Verify bank details at agif-maturity.in to avoid delay.", "label": "scam", "cat": "insurance"}
+{"text": "Aapka SBI YONO band ho gaya hai 😟 Neeche diye link par PAN number update karein warna account freeze: yono-pan.co", "label": "scam", "cat": "kyc"}
+{"text": "सैनिक भाइयों के लिए विशेष ऋण योजना - 0% ब्याज। रजिस्ट्रेशन के लिए यह ऐप इंस्टॉल करें: sainik-loan.apk", "label": "scam", "cat": "apk"}
+{"text": "दादी, बैंक वाले घर नहीं आते, जो भी काम हो शाखा में चलकर कराएँगे।", "label": "safe", "cat": "family_chat"}
+{"text": "RTO challan pending ₹1,000. Pay via 'mParivahan.apk' attached. Payment through bank card only.", "label": "scam", "cat": "apk"}
+{"text": "*URGENT* 🚨 Your PAN is not linked with your bank account. Account will be frozen by 6 PM. Click to link now 👉 bit.ly/pan-link-sbi", "label": "scam", "cat": "kyc"}
+{"text": "Bas ek app download kar lijiye 'AnyDesk', usme jo number aayega wo bata dijiye, hum aapka refund process kar denge", "label": "scam", "cat": "remote_access"}
+{"text": "Sir your daughter's education loan subsidy of ₹45,000 under KSB scheme is pending. Share your account and OTP to receive.", "label": "scam", "cat": "bank_official"}
+{"text": "PNB ONE: Complete your profile to continue using net banking. Enter user ID, login and transaction password here: pnb-one-update.in", "label": "scam", "cat": "netbanking"}
+{"text": "Your SBI A/c XX7781 e-statement for Nov 2026 has been sent to your registered email ab***@gmail.com. Password is your DOB in DDMMYYYY.", "label": "safe", "cat": "statement"}
+{"text": "PNB: Your account KYC verification is due. Download PNB KYC app from link to avoid deactivation: pnb-kyc.app/download.apk", "label": "scam", "cat": "apk"}
+{"text": "Credit card bill of ₹0 due. Your card will be charged annual fee ₹4,999 unless you call to waive: 7065284913", "label": "scam", "cat": "fake_care"}
+{"text": "Your refund of ₹1,540 for failed UPI txn 634001298712 on 10-Dec has been credited to A/c XX1123. -Bank of Baroda", "label": "safe", "cat": "payment_received"}
+{"text": "Papa ne puchha 'pension slip kahan dikhega', maine SPARSH app pe dikha diya", "label": "safe", "cat": "family_chat"}
+{"text": "Respected Sir, from Defence Accounts (PCDA) pension cell. Your arrears ₹68,400 under OROP-3 are ready. Confirm bank a/c & OTP to release.", "label": "scam", "cat": "bank_official"}
+{"text": "Gold Loan Waiver 2026: Govt has waived gold loans up to 2 lakh. Check eligibility & claim refund: goldloan-maafi.in", "label": "scam", "cat": "loan"}
+{"text": "Your loan application ref 7782 is under review. Our branch will contact you for documents. You do not need to make any payment for processing at this stage. -SBI", "label": "safe", "cat": "loan_reminder"}
+{"text": "We are from Cyber Crime Cell. Your Aadhaar is used in illegal bank account. Stay on video call and transfer funds to RBI safe account for verification.", "label": "scam", "cat": "bank_official"}
+{"text": "ప్రియమైన కస్టమర్, మీ డెబిట్ కార్డ్ బ్లాక్ చేయబడింది. అన్‌బ్లాక్ చేయడానికి 9182736450 కి కాల్ చేయండి.", "label": "scam", "cat": "card_block"}
+{"text": "आपका नेट बैंकिंग पासवर्ड आज समाप्त हो रहा है। बदलने के लिए लॉगिन करें: pnb-netbanking-login.co", "label": "scam", "cat": "netbanking"}
+{"text": "ICICI Bank Acct XX903 debited for Rs 599.00 on 21-Nov-26; JIOFIBER credited. UPI:631298745612. Call 18002662 for dispute. SMS BLOCK 903 to 9215676766.", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear SBI Customer, you have opted for SMS alerts on all transactions. Charges as applicable. To opt out, visit branch.", "label": "safe", "cat": "account_update"}
+{"text": "Bhai loan ke liye bank gaya tha, unhone bola 3 din me sanction hoga, koi fees nahi li", "label": "safe", "cat": "family_chat"}
+{"text": "IMPS of Rs 10,000 from your A/c XX5532 to NEERAJ SHARMA (A/c XX2201) successful. Ref 634812094561. -Canara Bank", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear customer, to process your refund our executive will connect to your phone. Install RustDesk & share code. Do not disconnect call.", "label": "scam", "cat": "remote_access"}
+{"text": "Sir aapne OLX pe almari daali thi na? Mai fauji hu, Jammu posting hai. Mai aapko QR bhej raha hu, scan karke PIN daalo, paise aa jayenge", "label": "scam", "cat": "qr_code"}
+{"text": "Thank you! Your HDFC ERGO Health policy 2856/12345678/00 renewed. Premium ₹18,430 paid. Policy copy emailed. Customer care: number on policy document.", "label": "safe", "cat": "insurance_receipt"}
+{"text": "नमस्ते मैडम, मैं आपके पति की यूनिट से हूँ। उनका एक ज़रूरी बैंक काम है, कृपया मुझे वापस कॉल करें।", "label": "scam", "cat": "subtle"}
+{"text": "Your new HDFC Credit Card has been dispatched. Activate it on the MyCards app. HDFC Bank will never ask for your card PIN or CVV.", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Dear customer, to receive your cashback of ₹500, kindly share the 6-digit OTP sent to your mobile number.", "label": "scam", "cat": "otp"}
+{"text": "Bill payment of ₹645 for Tata Play DTH successful via Paytm UPI. Order #23419987", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear Customer, your cheque book (25 leaves) has been dispatched to your registered address. -Canara Bank", "label": "safe", "cat": "account_update"}
+{"text": "ಪ್ರಿಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ ಖಾತೆಯ KYC ಬಾಕಿ ಇದೆ. ಇಂದು ಖಾತೆ ಸ್ಥಗಿತಗೊಳ್ಳುತ್ತದೆ. ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ: canara-kyc-kn.in", "label": "scam", "cat": "kyc"}
+{"text": "प्रिय ग्राहक, आपके खाते XX7781 में PCDA(P) से पेंशन ₹58,430 जमा की गई है। उपलब्ध शेष ₹1,12,876। -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "Hello, this is Federal Bank verification desk. Your account shows suspicious inward transfer. Please confirm by installing our secure app link below.", "label": "scam", "cat": "apk"}
+{"text": "Thank you for contacting SBI. For your complaint ref CMP2234 our senior manager will help you. Kindly call on 9065231478 (WhatsApp also).", "label": "scam", "cat": "fake_care"}
+{"text": "Your Atal Pension Yojana contribution of Rs 210 debited from A/c XX4521. -SBI", "label": "safe", "cat": "debit_alert"}
+{"text": "💳 Your FASTag balance is low and linked bank KYC failed. Recharge & verify: fastag-kyc-update.in", "label": "scam", "cat": "kyc"}
+{"text": "Rent ke 12,000 bhej diye bhaiya, check kar lo", "label": "safe", "cat": "family_chat"}
+{"text": "Your Form 16A / TDS certificate for FD interest Q2 FY26-27 is available. Login to Internet Banking to download. -Indian Bank", "label": "safe", "cat": "statement"}
+{"text": "IRDAI Notice: Your old insurance policy bonus Rs 3,48,200 is unclaimed. Pay TDS of Rs 8,400 to release funds to your account.", "label": "scam", "cat": "insurance"}
+{"text": "Hi uncle, I sent an OTP to your number by mistake, can you forward it to me please? It's urgent", "label": "scam", "cat": "otp"}
+{"text": "आदरणीय पेंशनभोगी, आपकी पेंशन रुक गई है। जीवन प्रमाण पत्र ऑनलाइन करने के लिए अपना आधार नंबर और OTP भेजें।", "label": "scam", "cat": "bank_official"}
+{"text": "Dear Customer, OTP for activating your new Debit Card XX9012 is 401928. Do not share. -PNB", "label": "safe", "cat": "otp_real"}
+{"text": "Respected veteran, your ECHS-linked bank account KYC needs re-verification. Our officer will call you. Keep debit card ready.", "label": "scam", "cat": "bank_official"}
+{"text": "आपके डेबिट कार्ड को ब्लॉक कर दिया गया है। दोबारा चालू करने के लिए कॉल करें 8932104765", "label": "scam", "cat": "card_block"}
+{"text": "चुकून तुमच्या खात्यात ₹६,००० पाठवले गेले. कृपया परत पाठवा, मी रिक्वेस्ट पाठवत आहे.", "label": "scam", "cat": "wrong_transfer"}
+{"text": "Aapki LIC policy lapse ho gayi hai, bonus ₹2 lakh ka nuksaan hoga. Abhi call karein 7428103659", "label": "scam", "cat": "insurance"}
+{"text": "OTP for online purchase of Rs 1,999 at AMAZON on your SBI Card ending 7712 is 842019. Never share your OTP with anyone. SBI never asks for OTP.", "label": "safe", "cat": "otp_real"}
+{"text": "बेटा, तुम्हारे खाते में ₹2,000 भेज दिए हैं, देख लेना।", "label": "safe", "cat": "family_chat"}
+{"text": "Bhaiya ek kaam tha, thoda time ho to call back karna 9015283746, bank ka hi matter hai", "label": "scam", "cat": "subtle"}
+{"text": "आपके खाते XX1123 से ऋण की EMI ₹6,780 काटी गई है। धन्यवाद। -बैंक ऑफ बड़ौदा", "label": "safe", "cat": "emi"}
+{"text": "PRE-APPROVED LOAN of Rs 5,00,000 at 0% interest for Defence personnel! No documents. Pay processing fee Rs 2,499 only. WhatsApp 9876012345", "label": "scam", "cat": "loan"}
+{"text": "EMI Rs.6,780 debited from A/c XX1123 towards Personal Loan XX0091. Outstanding Principal Rs.1,38,442. -Bank of Baroda", "label": "safe", "cat": "emi"}
+{"text": "Bhai maine galti se tere account me 10,000 bhej diye, plz wapas bhej de, ye raha mera number 9928374610", "label": "scam", "cat": "wrong_transfer"}
+{"text": "Hi, this is Rakesh. I accidentally transferred Rs 8,500 to your PhonePe. I'm sending a collect request, just approve it please. Thank you so much", "label": "scam", "cat": "upi_collect"}
+{"text": "মা, তোমার অ্যাকাউন্টে ৩০০০ টাকা পাঠিয়েছি, দেখে নিও।", "label": "safe", "cat": "family_chat"}
+{"text": "Your OTP for Aadhaar eKYC authentication is 662501. Valid for 10 min. Do not share with anyone. -UIDAI", "label": "safe", "cat": "otp_real"}
+{"text": "Your address change request for A/c XX6612 has been processed. Updated address will reflect in 2 working days. -Axis Bank", "label": "safe", "cat": "account_update"}
+{"text": "Ek message aaya 'KYC update karo link pe', maine delete kar diya. Branch jaake hi karwaunga", "label": "safe", "cat": "family_chat"}
+{"text": "Got a call saying my card is blocked lol. Ignored it. Called the number on the back of the card – all fine.", "label": "safe", "cat": "family_chat"}
+{"text": "सर, गलती से आपके खाते में ₹4,000 चले गए हैं। कृपया वापस भेज दें, मैं आपको रिक्वेस्ट भेज रहा हूं।", "label": "scam", "cat": "wrong_transfer"}
+{"text": "Sir aapka account number galat link ho gaya pension me, sahi karne ke liye passbook photo aur OTP bhejiye", "label": "scam", "cat": "bank_official"}
+{"text": "Kal bank jana hai life certificate ke liye, papa ko le jaana hai saath", "label": "safe", "cat": "family_chat"}
+{"text": "Dear Customer, your email ID has been updated in our records. If you did not request this, please visit your home branch or call the customer care number printed on your passbook.", "label": "safe", "cat": "account_update"}
+{"text": "Rinku ka birthday hai, sab 200-200 GPay karo cake ke liye", "label": "safe", "cat": "family_chat"}
+{"text": "Get loan against your pension instantly. No branch visit. Share PPO number, bank passbook photo & OTP for approval. - Defence Pension Finance", "label": "scam", "cat": "loan"}
+{"text": "Dear Cardholder, a transaction of Rs 48,999 at AMAZON MKTP is pending on your ICICI card. If not done by you, cancel here: icici-cancel-txn.com", "label": "scam", "cat": "card_block"}
+{"text": "Axis Bank: INR 3,000.00 credited to A/c no. XX6612 on 14-12-26 12:41:09 IST by UPI/P2A/634109823/SUNITA DEVI. Avl Bal INR 14,520.77", "label": "safe", "cat": "credit_alert"}
+{"text": "Dear Customer, your annual interest certificate for FY 2025-26 for Home Loan A/c ending 8812 is available in NetBanking > Loans section.", "label": "safe", "cat": "statement"}
+{"text": "*SECURITY ALERT* 🔒\nDear Customer,\nA new device was registered for SBI YONO on 14-Dec-26 at 21:12.\nIf this was you, no action is needed.\nIf NOT, call 1800 1234 / 1800 2100 (toll-free) or block via YONO Lite. SBI never asks for OTP, PIN or passwords.\n-SBI", "label": "safe", "cat": "account_update"}
+{"text": "Dear Customer, your TDS of Rs 1,240 on FD interest has been deducted for Q3. Submit Form 15H at branch if eligible. -Canara Bank", "label": "safe", "cat": "statement"}
+{"text": "Sir, I am from SBI Card dept. An OTP has come to your mobile for card verification, please tell me that OTP to stop the debit.", "label": "scam", "cat": "otp"}
+{"text": "HDFC se OTP aaya tha, wo maine khud Amazon order ke liye mangwaya tha", "label": "safe", "cat": "family_chat"}
+{"text": "Planning a vacation? Get 10% off on flights with your Axis Bank Credit Card on the Axis Mobile app this weekend. T&C.", "label": "safe", "cat": "bank_marketing"}
+{"text": "Aaj se UPI Lite on kiya, chhote payment bina PIN ke ho rahe", "label": "safe", "cat": "family_chat"}
+{"text": "ਬੇਟਾ, ਮੈਂ ਤੇਰੇ ਖਾਤੇ ਵਿੱਚ 5000 ਭੇਜ ਦਿੱਤੇ ਹਨ।", "label": "safe", "cat": "family_chat"}
+{"text": "Sir, mess bill for Dec ₹3,450 – pay to unit account by 5th. –PMC", "label": "safe", "cat": "family_chat"}
+{"text": "Congratulations! PhonePe ne aapko ₹2,500 cashback diya hai. Request accept karke PIN daaliye, paisa turant aa jayega", "label": "scam", "cat": "upi_collect"}
+{"text": "Your OTP to login to YONO SBI is 551209. Do not share it with anyone, including bank officials. -SBI", "label": "safe", "cat": "otp_real"}
+{"text": "Aaj hi apply karein Fauji Personal Loan - 1% byaaj, koi guarantor nahi. Pehle ₹2,100 insurance fee jama karni hogi", "label": "scam", "cat": "loan"}
+{"text": "As requested, your Debit Card ending 8890 has been permanently blocked. A replacement card will be dispatched in 7 working days. -SBI", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Your UPI PIN for A/c XX4521 has been set successfully on Google Pay. If not done by you, call 1800 1234 immediately. -SBI", "label": "safe", "cat": "upi_pin"}
+{"text": "Oye mess ka paisa transfer kar dena aaj, 2,800 hai is mahine", "label": "safe", "cat": "family_chat"}
+{"text": "Beneficiary SUNITA DEVI (A/c XX2210) added in your NetBanking. It will be active after 30 minutes. If not done by you, call 18002586161.", "label": "safe", "cat": "account_update"}
+{"text": "Hi! You've been selected for a Mudra loan of 4 lakh. Just pay file charge 1,200 and stamp duty 2,100. Reply INTERESTED", "label": "scam", "cat": "loan"}
+{"text": "Your HDFC credit card is eligible for lifetime free upgrade to Regalia. Just share card no. & OTP for activation.", "label": "scam", "cat": "credit_limit"}
+{"text": "Wife ne puchha CSD card ka limit kitna hai, maine bola unit me puchho", "label": "safe", "cat": "family_chat"}
+{"text": "Dear customer, Rs 1 has been debited for account verification. To get Rs 1 back and avoid block, login: verify-a1c.in", "label": "scam", "cat": "phishing_link"}
+{"text": "Aapka HDFC net banking lock ho gaya hai. Unlock karne ke liye login karein: hdfc-unlock.co.in", "label": "scam", "cat": "netbanking"}
+{"text": "आपके फोन पर आया OTP हमारे अधिकारी को बताएं ताकि आपका कैशबैक ₹999 जमा किया जा सके।", "label": "scam", "cat": "otp"}
+{"text": "Use OTP 309871 to reset your Kotak Net Banking password. Kotak Bank never calls to ask for OTP. If you didn't request this, call 1860 266 2666.", "label": "safe", "cat": "otp_real"}
+{"text": "आपका OTP 493021 है। किसी के साथ साझा न करें। बैंक कभी OTP नहीं मांगता। -PNB", "label": "safe", "cat": "otp_real"}
+{"text": "Dear Customer, EMI of Rs 14,236 for Loan A/c XXXX5521 is debited on 05-Dec-26. Thank you. -HDFC Bank", "label": "safe", "cat": "emi"}
+{"text": "Sir aapka insurance bonus nikalwana hai to bas apna account number aur IFSC bhej dijiye, baaki hum dekh lenge", "label": "scam", "cat": "insurance"}
+{"text": "Your SBI Credit Card ending 4410 has been used for Rs.3,276.00 at RELIANCE SMART on 22/12/26. If not done by you, call the number on the back of your card.", "label": "safe", "cat": "debit_alert"}
+{"text": "UPI Lite activated on your BHIM app with ₹2,000 load. Payments up to ₹500 without PIN. -NPCI BHIM", "label": "safe", "cat": "upi_pin"}
+{"text": "Papa pension aa gayi kya? SBI se message aaya hoga 1 tareekh ko", "label": "safe", "cat": "family_chat"}
+{"text": "Your HDFC Bank Credit Card XX5541 is temporarily blocked as per your request on MyCards. You can unblock it anytime from the app.", "label": "safe", "cat": "card_block_confirm"}
+{"text": "Hello Sir! I am from Army Welfare Housing Org finance wing. Your refund is processed, need bank confirmation. Reply when free.", "label": "scam", "cat": "subtle"}
+{"text": "Your FD No. XX4410 of Rs 2,00,000 matured on 20-Dec-26 and maturity amount Rs 2,15,436 credited to A/c XX4521. -SBI", "label": "safe", "cat": "credit_alert"}
+{"text": "आपके क्रेडिट कार्ड का विवरण तैयार है। कुल देय ₹8,450, अंतिम तिथि 05-01-2027। -SBI Card", "label": "safe", "cat": "statement"}
+{"text": "SBI Card: 1,250 reward points credited for Nov spends. Total points: 9,870. Redeem via SBI Card app or sbicard.com.", "label": "safe", "cat": "reward_statement"}
+{"text": "Increase your credit card limit instantly without documents! Fill details: limit-increase-india.com/apply", "label": "scam", "cat": "credit_limit"}
+{"text": "LIC: Premium of Rs 12,345.00 received for Policy 41239876 on 15-12-2026. Next due date 15-03-2027. Thank you.", "label": "safe", "cat": "insurance_receipt"}
+{"text": "Sir I am Army officer posted at Pathankot, I want to buy your sofa from OLX. I am sending QR code, scan and enter PIN to receive advance ₹15,000.", "label": "scam", "cat": "qr_code"}
+{"text": "প্রিয় গ্রাহক, আপনার ব্যাংক অ্যাকাউন্ট KYC আপডেট না করায় আজ বন্ধ হয়ে যাবে। এখনই আপডেট করুন: sbi-kyc-bangla.in", "label": "scam", "cat": "kyc"}
+{"text": "Good evening sir. Your pension revision file is with me. Few details are missing. Please WhatsApp me at your convenience. - Sgt (Retd) Kulkarni, Record Office", "label": "scam", "cat": "subtle"}
+{"text": "Your Sukanya Samriddhi deposit of ₹12,500 credited to A/c XX5501 on 07-Dec. -India Post Payments Bank", "label": "safe", "cat": "credit_alert"}
+{"text": "Mere card ka reward points dekh raha tha app pe, 4000 points hai, voucher le lunga", "label": "safe", "cat": "family_chat"}
+{"text": "Dear Pensioner, your Life Certificate (Jeevan Pramaan) submitted successfully on 10-Nov-26. Pension will continue. -SPARSH", "label": "safe", "cat": "account_update"}
+{"text": "Hello madam, I am from CRPF camp, want to rent your flat. For token money I sent request of 1 rupee, approve it so I can send 20,000 after verification.", "label": "scam", "cat": "upi_collect"}
+{"text": "Your HDFC NetBanking password expires today. Change now to avoid lock: hdfc-netbanking-pwd.com", "label": "scam", "cat": "netbanking"}
+{"text": "Mummy koi bhi call kare OTP mangne ke liye, mat batana. Bank kabhi nahi maangta", "label": "safe", "cat": "family_chat"}
+{"text": "AGIF: Your subscription of Rs 5,000 for Dec-26 has been recovered through pay. -Army Group Insurance Fund", "label": "safe", "cat": "insurance_receipt"}
+{"text": "Aapke CSD card par ₹3,000 ka bonus mila hai! Claim karne ke liye link kholiye: csd-bonus-claim.in", "label": "scam", "cat": "cashback"}
+{"text": "Nominee details updated successfully for your A/c XX8812. -HDFC Bank", "label": "safe", "cat": "account_update"}
+{"text": "Dear policyholder, your ECHS health cover has expired. Renew online in 2 min: echs-renewal-online.in", "label": "scam", "cat": "insurance"}
+{"text": "Refund of Rs 899.00 for your Myntra order has been credited to your ICICI card XX9031. It may take 2-3 days to reflect in statement.", "label": "safe", "cat": "payment_received"}
+{"text": "📄 ICICI_Statement_Dec.apk\nDear customer, open attachment to view your blocked transaction details.", "label": "scam", "cat": "apk"}
+{"text": "உங்கள் கணக்கில் ஓய்வூதியம் ₹45,200 வரவு வைக்கப்பட்டது. -இந்தியன் வங்கி", "label": "safe", "cat": "credit_alert"}
+{"text": "Uncle ji maine aapke number pe ek OTP bheja galti se, wo forward kar do please, mera account login nahi ho raha", "label": "scam", "cat": "otp"}
+{"text": "To resolve your UPI issue, please download AnyDesk from Play Store and share the 9 digit code with our technical team.", "label": "scam", "cat": "remote_access"}
+{"text": "SBI Life: Premium of ₹25,000 received for policy ending 4421. Receipt available at My Policies section of SBI Life app.", "label": "safe", "cat": "insurance_receipt"}
+{"text": "Dear Customer, your SBI Card reward points worth Rs 7,850 expire TODAY! Redeem now: sbicard-rewardz.in", "label": "scam", "cat": "reward_points"}
+{"text": "Hello Sir, I saw your ad on OLX for the bike. I'm Major Vikram, posted at Bhuj. Will pay full amount through army payment system. Pls send your UPI and accept request I send.", "label": "scam", "cat": "upi_collect"}
+{"text": "🎁 *Congratulations!* Your Axis EDGE reward points have been converted to cash ₹5,620. Click to credit in your account 👉 axis-edge-cash.co", "label": "scam", "cat": "reward_points"}
+{"text": "ਸਾਬਕਾ ਫੌਜੀਆਂ ਲਈ ਖਾਸ ਲੋਨ ₹5 ਲੱਖ, ਸਿਰਫ ₹2,000 ਫੀਸ ਭਰੋ। ਵਟਸਐਪ ਕਰੋ 9781203465", "label": "scam", "cat": "loan"}
+{"text": "Account XX3390 converted to Defence Salary Package (Gold) w.e.f. 01-Dec-26. Details on YONO. -SBI", "label": "safe", "cat": "account_update"}
+{"text": "Your re-KYC has been completed successfully. Thank you for updating your details at the branch. -Bank of Baroda", "label": "safe", "cat": "account_update"}
+{"text": "Dear customer your Axis card limit will be upgraded to 5 lakh with lifetime free. Call 9123847650 to confirm before 6pm", "label": "scam", "cat": "credit_limit"}
+{"text": "ભાઈ, ભાડાના પૈસા GPay કર્યા છે, ચેક કરી લેજે.", "label": "safe", "cat": "family_chat"}
+{"text": "Auto-pay for electricity bill ₹1,284 to MPEB scheduled on 28-Dec from A/c XX1123. To cancel, use the app. -Bank of Baroda", "label": "safe", "cat": "debit_alert"}
+{"text": "Your PPF A/c XX0912 has been credited with annual interest Rs 11,210 for FY 2025-26. -Post Office", "label": "safe", "cat": "credit_alert"}
+{"text": "NOTICE: Your bank account will be linked with new UPI 3.0 as per NPCI. Users not upgraded will be deactivated. Upgrade: npci-upi3.in", "label": "scam", "cat": "phishing_link"}
+{"text": "Your Star Health policy claim of ₹45,000 is approved. Click to receive in bank: starhealth-claimpay.in", "label": "scam", "cat": "insurance"}
+{"text": "Your Axis EDGE Reward balance is 3,210 points. Points earned this month: 410. Check the Axis Mobile app for redemption options.", "label": "safe", "cat": "reward_statement"}
+{"text": "SBI Card: Your limit enhancement request is approved. To activate share OTP received with our executive when he calls.", "label": "scam", "cat": "credit_limit"}
+{"text": "Kotak Bank: Rs 849 spent on Card XX0091 at AMAZON on 19-Dec-26. Avl limit Rs 1,48,232. Not you? Call 18602662666", "label": "safe", "cat": "debit_alert"}
+{"text": "Dear Customer, PMSBY premium of Rs 20 auto-debited from A/c XX4521 for cover period Jun-26 to May-27. -SBI", "label": "safe", "cat": "insurance_receipt"}
+{"text": "Bhai galti se tere number pe 3000 chala gaya, wapas kar de please, abhi request bhej raha hu accept kar dena", "label": "scam", "cat": "wrong_transfer"}
+{"text": "hi sir i am sending you 2000 for the cylinder, scan this qr and put pin, money will come", "label": "scam", "cat": "qr_code"}
+{"text": "Need urgent cash? 💰 Instant loan ₹10,000 to ₹5 lakh in 5 min. No CIBIL check. Download app 👉 rupeeflash-loan.apk", "label": "scam", "cat": "loan_app"}
+{"text": "A/c *2290 Credited INR 72,650.00 on 30-11-26 Info: SALARY NOV 2026 -CDA(O). Avl Bal INR 81,204.18 - PNB", "label": "safe", "cat": "credit_alert"}
+{"text": "Union Bank: A/c *4401 debited by Rs.1,500.00 towards ECHS polyclinic contribution. Txn date 02-12-26. Bal Rs.33,410.60", "label": "safe", "cat": "debit_alert"}
+{"text": "Sir I sent you ₹12,000 by mistake instead of my brother. Please check your account and send back. I will send you screenshot.", "label": "scam", "cat": "wrong_transfer"}
+{"text": "HDFC: Your Debit Card XX5541 will be blocked today as it is not EMV upgraded. Upgrade free: hdfc-card-upgrade.in", "label": "scam", "cat": "card_block"}
+{"text": "Your request has been received. To complete verification, reply with the code you just received.", "label": "scam", "cat": "otp"}
+{"text": "Celebrate the New Year with SBI Home Loans at 8.40% p.a.* Visit your nearest SBI branch or YONO app to know more. T&C apply.", "label": "safe", "cat": "bank_marketing"}
+{"text": "Congratulations! You are eligible for credit limit increase up to Rs 3,50,000 on your HDFC Credit Card. Activate: hdfc-limitup.in", "label": "scam", "cat": "credit_limit"}
+{"text": "Your PAN has been successfully linked with your SBI account XX7781.", "label": "safe", "cat": "account_update"}
+{"text": "प्रिय ग्राहक, आपके कार्ड की लिमिट ₹4 लाख तक बढ़ाई जा सकती है। सक्रिय करने के लिए कार्ड नंबर और CVV भेजें।", "label": "scam", "cat": "credit_limit"}
+{"text": "You have received a payment request of ₹4,999 from 'GPay Rewards' for CASHBACK CREDIT. Enter UPI PIN to receive money.", "label": "scam", "cat": "upi_collect"}
+{"text": "Paytm: Received ₹350 from KAVITA ✅ in your Paytm Payments Bank account. Ref 412398760123", "label": "safe", "cat": "payment_received"}
+{"text": "Dear veteran, special Ex-Servicemen loan scheme from Govt @ 2% interest. Limited seats. Register with Aadhaar & bank details: esm-loan-yojana.in", "label": "scam", "cat": "loan"}
+{"text": "HDFC Bank: 12,460 Reward Points (Rs 4,984) in your a/c will expire on 31-Dec. Redeem in cash: hdfc-points-redeem.com", "label": "scam", "cat": "reward_points"}
+{"text": "Your Defence Pension PPO 2019/XXXX/123 has been mapped to SBI Ambala Cantt. Pension will credit monthly. -DAD SPARSH", "label": "safe", "cat": "account_update"}
+{"text": "ਪਿਆਰੇ ਗਾਹਕ, ਤੁਹਾਡਾ ਬੈਂਕ ਖਾਤਾ KYC ਅੱਪਡੇਟ ਨਾ ਹੋਣ ਕਰਕੇ ਅੱਜ ਬੰਦ ਹੋ ਜਾਵੇਗਾ। ਤੁਰੰਤ ਅੱਪਡੇਟ ਕਰੋ: pnb-kyc-punjab.in", "label": "scam", "cat": "kyc"}
+{"text": "Login to confirm your income tax refund of ₹15,490 credited to your account: incometax-gov.refund-in.com", "label": "scam", "cat": "phishing_link"}
+{"text": "ECHS card renewal ho raha hai online, ₹500 fee bhejiye is UPI pe echsrenew@ybl, card ghar pe aa jayega", "label": "scam", "cat": "phishing_link"}

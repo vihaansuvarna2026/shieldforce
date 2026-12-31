@@ -1,0 +1,420 @@
+{"text": "Hi, this is Neha from the station AWWA committee. Could you help with the kids' painting competition on Saturday? We need 2 volunteers at the auditorium from 10.", "label": "safe", "cat": "awwa-notice"}
+{"text": "Jio: Your plan of Rs 349 expires on 05-Jan. Recharge on MyJio app or jio.com to continue enjoying services.", "label": "safe", "cat": "telecom-bill"}
+{"text": "Your Airtel bill of Rs 699 for Dec is generated. Due date 18-Jan. Pay via Airtel Thanks app. Ignore if paid.", "label": "safe", "cat": "telecom-bill"}
+{"text": "Hello I am Subedar Major Balwant. We are selling unit's old furniture at Rs 5000 bulk. Good condition. Payment first, loading from MES store. Army rules, cannot show items before payment.", "label": "scam", "cat": "olx-army"}
+{"text": "Chachu bijli ka bill aaya 1840 ka, due date 15 tareekh. Main app se bhar dunga, tension mat lo", "label": "safe", "cat": "family-chat"}
+{"text": "साइबर पुलिस चेतावनी: 'डिजिटल अरेस्ट' जैसा कोई कानून नहीं है। पुलिस या सीबीआई वीडियो कॉल पर गिरफ्तारी नहीं करती। तुरंत 1930 पर शिकायत करें।", "label": "safe", "cat": "police-advisory"}
+{"text": "पूर्व सैनिक संघ की मासिक बैठक रविवार 11 बजे सैनिक विश्राम गृह में होगी। सभी सदस्य समय पर पधारें।", "label": "safe", "cat": "veteran-meet"}
+{"text": "e-Challan: Vehicle No. MH12XX4821 has a pending challan of Rs.500 for overspeeding. Pay within 24 hrs to avoid court action: https://echallan-parivahan.info/pay", "label": "scam", "cat": "fake-challan"}
+{"text": "Dear Pensioner, your PPO has been migrated to SPARSH. Login on sparsh.defencepension.gov.in using your PPO number. Your SPARSH helpline is 1800-214-214.", "label": "safe", "cat": "sparsh-real"}
+{"text": "Sir, Army Day celebrations at the parade ground on 15 Jan, 0800 hrs. All veterans of the station invited. Dress: Blazer with medals. Transport from ECHS polyclinic at 0715.", "label": "safe", "cat": "unit-notice"}
+{"text": "Your Passport application ARN 26-0012345 has been granted. Passport will be dispatched by Speed Post shortly. - Passport Seva", "label": "safe", "cat": "govt-real"}
+{"text": "Uncle ji Veer Nari camp ZSB office mein 18 tareekh ko hai, PCDA ke officers aayenge. Aunty ko le chalna, PPO ki copy le lena", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Navy mein direct bharti, bina exam. 1.2 lakh lagega. Pehle 30k advance. Joining letter 15 din mein. WhatsApp karein 9567012384", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Dear Agniveer candidate, your admit card is blocked due to fee non-payment. Pay Rs 250 at joinindianarmy-admitcard.in to download.", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Your electricity bill (KNo 2140) has been generated: Units 312, Amount Rs 2,904, Due 12-Jan. Pay at counter or official BSES app. - BSES Rajdhani", "label": "safe", "cat": "electricity-bill"}
+{"text": "Sir, this is Brig. Menon. Need a small favour - can you buy Google Play cards worth Rs 10k for my niece's birthday? My cards are not working at the moment. Will return by evening.", "label": "scam", "cat": "co-impersonation"}
+{"text": "Gas cylinder book ho gaya, kal tak aa jayega. Delivery wale ko cash memo dekh ke paise dena", "label": "safe", "cat": "family-chat"}
+{"text": "Indian Army Mega Sale: Army surplus Gypsy & Bullet auction at throwaway prices. Registration Rs 5,000. WhatsApp Lt Col Kapoor 7290045617", "label": "scam", "cat": "csd-fraud"}
+{"text": "Traffic Police Notice: Your vehicle has 2 unpaid violations. Fine Rs 1,000. Download the challan app and pay now: vahan-challan-apk.in/RTO_Challan.apk", "label": "scam", "cat": "fake-challan"}
+{"text": "Bhaiyya main army mein hu, Jammu posted. Meri Activa bechni hai 25k mein. Main nahi aa sakta, army courier se bhej dunga, bas 1500 courier charge pehle bhejna padega", "label": "scam", "cat": "olx-army"}
+{"text": "Dear Pensioner, your pension for the month of Nov-2026 amounting to Rs 38,412 has been credited to your account XX4471 on 30-11-2026. - SPARSH, DAD", "label": "safe", "cat": "sparsh-credit"}
+{"text": "Major General Saxena wants to speak with you personally regarding a confidential matter. Please save this number and send a hi on WhatsApp. -- PA to GOC", "label": "scam", "cat": "co-impersonation"}
+{"text": "Dear SPARSH user, your profile is incomplete. Last date 5 Jan. Update bank details via the secure link or pension will be put on hold: sparsh-gov.in.update-kyc.com", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Dear Customer, your Electricity bill is not update. Pay Rs 13 through this link to update and avoid disconnection tonight. bescom-update.in/pay", "label": "scam", "cat": "electricity-cut"}
+{"text": "PM Kisan 22nd installment of Rs 6000 pending due to eKYC. Complete eKYC now: pmkisan-ekyc-gov.in.net. Link valid today only.", "label": "scam", "cat": "pm-scheme"}
+{"text": "Gentle reminder: Advance tax third instalment due on 15th December. Pay on the official e-filing portal. Ignore if paid. - Income Tax Department", "label": "safe", "cat": "it-real"}
+{"text": "Your ITR for AY 2026-27 has been processed. Refund of Rs 7,830 has been determined and sent to your bank account ending 2219. - CPC, Income Tax Department", "label": "safe", "cat": "it-refund-real"}
+{"text": "MSEDCL: Dear customer your light connection will be cut today night. Last month bill not update. Contact officer Mr. Devesh Joshi 8337912405 urgently.", "label": "scam", "cat": "electricity-cut"}
+{"text": "This is Col. R.K. Bhatia, your CO. I am in a conference and cannot talk. I need you to buy 4 Amazon gift cards of Rs 5000 each for a farewell. Send codes on this number. Will reimburse today.", "label": "scam", "cat": "co-impersonation"}
+{"text": "Bhaiya, Army canteen mein aaj new stock aaya hai - mixer grinder & pressure cooker. Lines lambi hai so early jaana 😅", "label": "safe", "cat": "family-chat"}
+{"text": "CSD Liquor issue for Jan will be on 5th and 6th only. Carry liquor card and ID. Quota as per rank. - URC", "label": "safe", "cat": "csd-notice"}
+{"text": "Sir kal MI room mein flu vaccine lagegi families ke liye 10 baje se. Bacchon ko pehle", "label": "safe", "cat": "unit-notice"}
+{"text": "Dear sir I am army officer. My mother died. I am at Siachen and my salary card is blocked. Pls help Rs 5000 and I will return 10,000 tomorrow. Trust me sir, Jai Hind", "label": "scam", "cat": "fake-donation"}
+{"text": "Hi Sir, AWWA is collecting donation for winter clothing of jawans in Siachen. Kindly send to treasurer Mrs. Bisht personal UPI awwa.bisht@oksbi. Jai Hind", "label": "scam", "cat": "fake-donation"}
+{"text": "आपका ई-चालान ₹500 बकाया है। 24 घंटे में भुगतान न करने पर कोर्ट केस होगा। भुगतान करें: echallan-parivahan.top", "label": "scam", "cat": "fake-challan"}
+{"text": "మీ సిమ్ కార్డు 2 గంటల్లో బ్లాక్ అవుతుంది. TRAI అధికారితో మాట్లాడటానికి 9 నొక్కండి.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "Hello ji, CSD se gaadi chahiye? Creta pe 3.5 lakh discount, sirf 10 gaadi bachi hai. 20 hazaar booking amount abhi bhejo, baaki delivery pe. Sub Maj Retd Randhawa", "label": "scam", "cat": "csd-fraud"}
+{"text": "Your gas cylinder booking is cancelled due to e-KYC pending. Update via WhatsApp: send Aadhaar photo to 7903318826 (HP Gas Official)", "label": "scam", "cat": "gas-subsidy"}
+{"text": "Rs.42,560.00 credited to A/c XX8812 on 31-12-26 by PCDA PENSION. Avl Bal Rs 1,18,300.11 - SBI", "label": "safe", "cat": "pension-credit"}
+{"text": "Vijay Diwas 16 Dec: Wreath laying at War Memorial at 0900 hrs. Veterans and Veer Naris invited. Transport available from ZSB office at 0800.", "label": "safe", "cat": "veteran-meet"}
+{"text": "PM Surya Ghar: Your application No. PMSG/2026/112233 is approved by DISCOM. Vendor installation to follow. Subsidy will be released after inspection.", "label": "safe", "cat": "pm-scheme-real"}
+{"text": "Record office se message: apna service number, PPO aur bank account number reply mein bhejiye taaki pension revision ho sake. Ye zaroori hai.", "label": "scam", "cat": "subtle-record-office"}
+{"text": "आपका ई-चालान ₹500 का भुगतान सफलतापूर्वक हो गया है। लेनदेन संख्या PRV77120034। - परिवहन", "label": "safe", "cat": "challan-receipt"}
+{"text": "DoT ALERT: 17 complaints registered against your SIM. All numbers on your Aadhaar will be deactivated today 6PM. Call Telecom Dept Legal Cell 08045632219 immediately.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "Sir urgent, CO sahab ne bola hai aapko call karne. Please don't call back, he is in meeting. He needs Rs 20k transferred to his friend account for hospital emergency. I am sending details.", "label": "scam", "cat": "co-impersonation"}
+{"text": "Hi Sir, I am Havildar Mohan from 14 Sikh. We need 20 kg sweets delivered to cantonment, payment from unit account. Our accounts officer will call you to process, just accept the request on PhonePe.", "label": "scam", "cat": "olx-army"}
+{"text": "Bhai Holi pe ghar aa raha hai kya? I got leave from 10th to 25th. Let's plan a trip to Shimla with the kids.", "label": "safe", "cat": "family-chat"}
+{"text": "Dear Pensioner, OROP revision has been implemented as per MoD letter. Revised pension with arrears will be credited by your PDA. For queries, contact SPARSH helpline 1800-214-214 or your Record Office. Never pay any fee.", "label": "safe", "cat": "orop-real"}
+{"text": "Bharat Ke Veer: To contribute to families of martyrs of CAPF, use only the official portal bharatkeveer.gov.in. No individual collects funds personally.", "label": "safe", "cat": "welfare-real"}
+{"text": "Records wale kabhi phone pe PPO ya bank details nahi maangte. Koi maange to number block karo aur group mein bata do", "label": "safe", "cat": "unit-advisory"}
+{"text": "Speed Post article EK123456789IN booked on 28-Dec has been delivered. - India Post", "label": "safe", "cat": "post-real"}
+{"text": "Income Tax Dept: You are eligible for a tax refund of Rs. 18,450. Please verify your account details to receive the amount: incometax-refund-efiling.org/claim", "label": "scam", "cat": "it-refund"}
+{"text": "Hi, good evening. I am Wing Commander Aditi Rao, recently posted near your city. Found your profile on the fauji families group. Would love to be friends 🌸", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Hello Madam, I am Capt. Sharma from your late husband's unit. Unit has collected Rs 2 lakh for the family. To transfer we need your UPI PIN for verification.", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "Dear Customer, your Electricity Smart Meter balance is Rs 120. Please recharge through the official discom app to avoid automatic disconnection. - JVVNL", "label": "safe", "cat": "electricity-bill"}
+{"text": "அன்புள்ள வாடிக்கையாளர், உங்கள் மின் இணைப்பு இன்று இரவு துண்டிக்கப்படும். உடனடியாக மின்வாரிய அதிகாரியை அழைக்கவும் 9566102874", "label": "scam", "cat": "electricity-cut"}
+{"text": "Sir main airforce se hu, aapki shop se 200 packet ration order karna hai. Payment hamare accounts officer karenge, aap bas PhonePe pe request accept karo.", "label": "scam", "cat": "olx-army"}
+{"text": "PM Kisan ki 2000 ki kisht ruki hui hai. eKYC karne ke liye apna Aadhaar number aur OTP is number pe WhatsApp karo 9142208813", "label": "scam", "cat": "pm-scheme"}
+{"text": "Good news for Veterans! New Ex-Servicemen Health Card with Rs 10 lakh insurance launched by MoD. Register here before 31st: esm-healthcard.in. Share with all fauji groups 🇮🇳", "label": "scam", "cat": "echs-fake"}
+{"text": "Sir kal parade 0800 baje hai, sab veterans medals ke saath aaye. Transport polyclinic se 0715 pe niklega", "label": "safe", "cat": "unit-notice"}
+{"text": "Hi madam, main Wing Commander Vivek hu, UN mission pe hu Congo mein. Aapki profile achhi lagi. Dosti karogi? 🙂", "label": "scam", "cat": "subtle-befriend"}
+{"text": "DA hike of 4% effective 1 July for pensioners has been notified. Arrears will be paid along with the pension for Dec. No application is required.", "label": "safe", "cat": "da-real"}
+{"text": "1930 Cyber Helpline: We have recovered your lost money Rs 46,000. To transfer back, share your account no. and the OTP. - Cyber Crime Refund Desk", "label": "scam", "cat": "refund-recovery"}
+{"text": "ਪਲਟਨ ਦਾ ਰੀਯੂਨੀਅਨ ਮਾਰਚ ਵਿੱਚ ਫਿਰੋਜ਼ਪੁਰ ਵਿਖੇ ਹੈ 🎖️ ਸਾਰੇ ਸਾਬਕਾ ਫੌਜੀ ਪਰਿਵਾਰ ਸਮੇਤ ਸੱਦੇ ਗਏ ਹਨ।", "label": "safe", "cat": "veteran-meet"}
+{"text": "Uncle ji, PCDA wali file ka status maine SPARSH pe check kiya — 'under process at PDA'. 2 hafte mein ho jayega. Don't give documents to anyone who calls.", "label": "safe", "cat": "family-chat"}
+{"text": "Alert from Delhi Police: Fraudsters are sending fake e-challan links via SMS. Genuine challans can be checked only on echallan.parivahan.gov.in. Do not install any APK.", "label": "safe", "cat": "police-advisory"}
+{"text": "Hi, this is Commanding Officer of 21 Mahar. My son is studying in your daughter's school. Please save my number. I need help regarding admission, will text in detail.", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Gas subsidy ka paisa nahi aa raha? Ye form bharo aur 3 mahine ka subsidy ek saath pao 👉 lpg-subsidy-form.xyz", "label": "scam", "cat": "gas-subsidy"}
+{"text": "প্রিয় অবসরপ্রাপ্ত সৈনিক, আপনার SPARSH পেনশন বন্ধ হতে চলেছে। লাইফ সার্টিফিকেট আপডেট করতে এই লিঙ্কে ক্লিক করুন: sparsh-update.co", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Dear Sir, Army Placement Cell: Retired JCOs required for security officer post in Dubai, salary 2.5 lakh. Visa processing fee Rs 35,000. Send CV and payment.", "label": "scam", "cat": "job-scam"}
+{"text": "Hello sir, ECHS card ka renewal online ho raha hai. Agar 31 tak nahi karaya to card block. 499 rupay bhejo is UPI pe echs.renew@ibl, card ghar aa jayega", "label": "scam", "cat": "echs-fake"}
+{"text": "नमस्ते, मैं कर्नल राठौर (से.नि.) हूँ। फौजी परिवार ग्रुप में आपका नंबर मिला। आप कहाँ रहते हैं आजकल? एक छोटा सा काम था आपसे 🙂", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Dear Customer, your FASTag KYC is complete and the tag is active. No further action required. - Paytm Payments Bank / NHAI", "label": "safe", "cat": "fastag-real"}
+{"text": "प्रिय ग्राहक, तुमचे डिसेंबरचे वीज बिल ₹1,640 आहे. देय तारीख 15 जानेवारी. अधिकृत ॲपवरून किंवा केंद्रावर भरा. - महावितरण", "label": "safe", "cat": "electricity-bill"}
+{"text": "NHAI: FASTag balance low and wallet frozen. Complete Re-KYC with Aadhaar OTP by calling 8240093117 to unblock.", "label": "scam", "cat": "fastag"}
+{"text": "MES notice: Water supply to Officers' Enclave will be interrupted on Tuesday from 8 AM to 4 PM due to pipeline repair. Kindly store water.", "label": "safe", "cat": "water-maintenance"}
+{"text": "Sir aapka ESM ID card ban gaya hai, ZSB office se collect kar lijiye 10 se 5 ke beech. Purana card saath laaye.", "label": "safe", "cat": "welfare-real"}
+{"text": "Bhai sun, Brig Kohli sahab ne rally ki photos bheji hai group mein, dekh lena. Tu bhi dikh raha hai 😂", "label": "safe", "cat": "veteran-chat"}
+{"text": "Income tax refund 15,300 rupay aapke liye approve ho gaya hai. Bank detail galat hai, is link pe sahi karo: itr-refund-update.in", "label": "scam", "cat": "it-refund"}
+{"text": "Your Digital Life Certificate (Jeevan Pramaan ID 30028XXXX) has been successfully generated and sent to the Pension Disbursing Agency.", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "रिकॉर्ड ऑफिस: पेंशन संशोधन हेतु अपना सर्विस नंबर, PPO नंबर, जन्मतिथि और बैंक खाता संख्या इसी संदेश के उत्तर में भेजें।", "label": "scam", "cat": "subtle-record-office"}
+{"text": "Your electricity bill payment of Rs 1,212 for CA No. 152200984 received. Thank you. - TPDDL", "label": "safe", "cat": "electricity-bill"}
+{"text": "Hello Sharma ji, this is Brig (Retd) Kohli, we met at the ESM rally last week. Sending the photos from the event as promised. Regards to bhabhi ji.", "label": "safe", "cat": "veteran-chat"}
+{"text": "Sir main Delhi Police Crime Branch se bol raha hu. Aapke bete ko drugs ke saath pakda hai. 50 hazaar de do abhi to FIR nahi likhenge. Usse baat nahi kar sakte.", "label": "scam", "cat": "police-threat"}
+{"text": "मैं सीबीआई अधिकारी बोल रहा हूँ। आपके आधार से जुड़े खाते में मनी लॉन्ड्रिंग हुई है। आप डिजिटल अरेस्ट में हैं। वीडियो कॉल न काटें और किसी को न बताएं।", "label": "scam", "cat": "digital-arrest"}
+{"text": "Bhai ITR refund aa gaya account mein, 6200. Pichli baar 3 mahine laga tha, is baar jaldi aaya", "label": "safe", "cat": "family-chat"}
+{"text": "Customs Dept: Your Amazon gift parcel has illegal items. Case transferred to CBI. Officer will call on Skype. Keep Aadhaar handy. Ref: CUS/DEL/88417", "label": "scam", "cat": "parcel-drugs"}
+{"text": "Dear Viewer, your Tata Play subscription will expire on 4 Jan. Recharge using Tata Play app. Ignore if done.", "label": "safe", "cat": "telecom-bill"}
+{"text": "Ex-Servicemen DA hike arrears: Click below to check arrear amount and get it credited instantly in your account. 👉 da-arrear-check.web.app", "label": "scam", "cat": "da-arrears"}
+{"text": "Income Tax: Your refund of Rs 3,452 for AY 2025-26 has been credited to SBI a/c XX2210 on 27-12-2026. Refund Banker.", "label": "safe", "cat": "it-refund-real"}
+{"text": "ध्यान दें: कोई भी व्यक्ति CO साहब के नाम से गिफ्ट कार्ड या पैसे मांगे तो वह धोखाधड़ी है। तुरंत एडजुटेंट को सूचित करें।", "label": "safe", "cat": "unit-advisory"}
+{"text": "Bank Alert: Your pension account KYC expired. Account frozen. Click to complete video KYC: pnb-pension-vkyc.in", "label": "scam", "cat": "bank-kyc"}
+{"text": "वीर नारियों के लिए शिकायत निवारण शिविर 18 जनवरी को जिला सैनिक बोर्ड कार्यालय में। PPO की प्रति और पहचान पत्र साथ लाएं।", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Unit ka message: CO sahab ke naam se koi WhatsApp pe gift card maang raha hai. Ye fraud hai, koi paisa na bheje. Adjt", "label": "safe", "cat": "unit-advisory"}
+{"text": "ప్రియమైన మాజీ సైనికులారా, OROP బకాయిలు విడుదల అయ్యాయి. మీ PPO మరియు బ్యాంక్ వివరాలు ఈ లింక్‌లో నమోదు చేయండి: orop-telangana.in", "label": "scam", "cat": "orop-fake"}
+{"text": "ATTENTION: Army Postal Service has a parcel for you with insufficient postage. Pay Rs 25 at aps-parcel-track.in to release. Otherwise returned.", "label": "scam", "cat": "parcel-scam"}
+{"text": "सूचना: सेक्टर 14 में 5 जनवरी को सुबह 10 बजे से दोपहर 2 बजे तक रखरखाव कार्य के कारण बिजली आपूर्ति बंद रहेगी। असुविधा के लिए खेद है।", "label": "safe", "cat": "power-maintenance"}
+{"text": "Dear Customer, your mobile number will be BLOCKED within 2 hours by TRAI due to illegal advertising complaint registered at Andheri police station. Press 9 to talk to TRAI officer.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "आई, बाबांचे जीवन प्रमाणपत्र बँकेत जमा केले. काही पैसे लागले नाहीत. 👍", "label": "safe", "cat": "family-chat"}
+{"text": "ابو جی کی پنشن اس مہینے آ گئی ہے۔ میں نے بینک ایپ میں دیکھ لیا۔", "label": "safe", "cat": "family-chat"}
+{"text": "I am army man transferred suddenly, selling my household items: double door fridge, washing machine, AC all for Rs 35,000. Items at cantonment, delivery by army van after you pay gate pass fee Rs 2,000.", "label": "scam", "cat": "olx-army"}
+{"text": "Your Aadhaar was used for authentication with SBI on 30-12-2026 11:42. If not done by you, contact UIDAI on 1947. - UIDAI", "label": "safe", "cat": "aadhaar-real"}
+{"text": "BEWARE OF FAKE CALLS... but this is genuine: Army Group Insurance bonus distribution for veterans. Call 9810077342 to claim your Rs 85,000 bonus. Ref No AGIF/BON/2026", "label": "scam", "cat": "dsop-agif"}
+{"text": "Sir, your bike's insurance is due next week. I'll come by on Saturday to collect the renewal form. – Ravi (agent, LIC Cantt branch)", "label": "safe", "cat": "personal"}
+{"text": "PM-KISAN: Rs 2000 has been credited to your account under 21st installment. Check status on pmkisan.gov.in. Beware of fraud calls asking for OTP.", "label": "safe", "cat": "pm-scheme-real"}
+{"text": "Agniveer Rally Notification: Army Recruiting Office Jaipur will conduct recruitment rally from 10-20 Feb. Selection is free and fair. NO FEE is charged at any stage. Beware of touts. Details only on joinindianarmy.nic.in", "label": "safe", "cat": "agniveer-notice"}
+{"text": "Bro you remember Capt Singh from our YO course? He's now Col and CO of the Leh unit. Sent you his number on WhatsApp, give him a call.", "label": "safe", "cat": "veteran-chat"}
+{"text": "Aapke naam pe Supreme Court ka notice hai. Online hearing join karo abhi warna non-bailable warrant. Link bhej raha hu, kisi ko batana mat.", "label": "scam", "cat": "court-threat"}
+{"text": "CBI NOTICE\nCase No. CBI/ML/2026/4471\nYour bank a/c is linked to money laundering by Naresh Goyal. Arrest warrant issued. Call Sr. Officer DCP Anand 9178244310 within 2 hrs to avoid arrest.", "label": "scam", "cat": "digital-arrest"}
+{"text": "Dear Parents, Army Public School will remain closed on 26 Jan. Republic Day function will be held on 25 Jan at 9 AM in school ground. - Principal", "label": "safe", "cat": "school-notice"}
+{"text": "Ujjwala Gas Subsidy Rs 1,200 credited to your wallet. Click to withdraw to bank: lpg-subsidy-claim.xyz/ujjwala", "label": "scam", "cat": "gas-subsidy"}
+{"text": "Navy Wives Welfare Association (NWWA) – Christmas Bazaar at Navy Nagar on 22 Dec, 4 PM onwards. Stalls by families. Entry free. 🎄", "label": "safe", "cat": "awwa-notice"}
+{"text": "SBI: Your Jeevan Pramaan has been accepted for pension account XX4419. Next due Nov 2027.", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "Madam aapka parcel India Post mein ruka hai address galat hai. 25 rupay dekar address update karo: indpost-update.cc", "label": "scam", "cat": "parcel-scam"}
+{"text": "అగ్నివీర్ ర్యాలీ సికింద్రాబాద్‌లో ఫిబ్రవరిలో జరుగుతుంది. ఎటువంటి ఫీజు లేదు. దళారులను నమ్మవద్దు.", "label": "safe", "cat": "agniveer-notice"}
+{"text": "आयकर विभाग: आपका ₹16,820 का रिफंड स्वीकृत है। बैंक खाता सत्यापित करें: incometax-refund-in.net", "label": "scam", "cat": "it-refund"}
+{"text": "Indian Air Force: Agniveervayu Intake 01/2027 Phase-II test schedule has been uploaded on agnipathvayu.cdac.in. Candidates must report with original documents.", "label": "safe", "cat": "agniveer-notice"}
+{"text": "दिल्ली पुलिस साइबर सेल: आपके नंबर से अश्लील वीडियो की शिकायत है। ₹30,000 जमा करें वरना 2 घंटे में गिरफ्तारी होगी।", "label": "scam", "cat": "police-threat"}
+{"text": "Didi meri posting Udhampur ho gayi 🎉 March mein join karna hai. Bacchon ka school change karna padega", "label": "safe", "cat": "family-chat"}
+{"text": "ECHS Polyclinic: Your referral approval is pending. To get approval sanctioned send Rs 2,000 to the clerk via GPay 9417820053. Otherwise hospital will not admit.", "label": "scam", "cat": "echs-fake"}
+{"text": "Your CSD grocery card monthly limit has been reset. New limit available from 1 Jan. Visit your URC with card. - Station Canteen", "label": "safe", "cat": "csd-notice"}
+{"text": "Hi dear, it's Lt Col Sameer again 🙂 Hope you're well. I have a parcel from UK for my mother but I'm on a classified mission. Could I send it to your address? Just a small customs fee to pay.", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Kotak: Rs 49,999 debited for CSD online order #CSD88213. If not done by you, call 9073218894 to cancel immediately.", "label": "scam", "cat": "csd-fraud"}
+{"text": "Delhi Traffic Police: Challan of Rs 2,000 issued to vehicle DL8CAF1234 on 29-12-2026 for red light violation. Pay on echallan.parivahan.gov.in or Virtual Courts.", "label": "safe", "cat": "challan-real"}
+{"text": "SBI YONO: Dear pensioner, your account will be blocked today. Please update PAN card. Click: sbi-yono-pensioner.cc", "label": "scam", "cat": "bank-kyc"}
+{"text": "Air Force Station Hindan: We are ordering 150 meals from your restaurant for airmen. Our officer will send payment through official account. Please accept the collect request of Rs 49,850.", "label": "scam", "cat": "olx-army"}
+{"text": "నాన్న, పెన్షన్ ఈ నెల వచ్చిందా? SBI నుంచి మెసేజ్ వచ్చిందా చూడండి.", "label": "safe", "cat": "family-chat"}
+{"text": "पानी की आपूर्ति मंगलवार को सुबह 8 से शाम 4 बजे तक पाइपलाइन मरम्मत के कारण बंद रहेगी। - एमईएस", "label": "safe", "cat": "water-maintenance"}
+{"text": "Mummy main Leh pahunch gaya. Network kam hai, roz call nahi kar paunga. Tension mat lena", "label": "safe", "cat": "family-chat"}
+{"text": "Dear customer, your BSNL KYC is suspended. Your SIM card will be blocked in 24 hours. Call BSNL office 9832104456 for KYC update.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "ED summons: Enforcement Directorate has frozen your account under PMLA. To unfreeze transfer funds to RBI safe account for verification. Funds will be returned in 48 hrs. Officer ID ED/7731", "label": "scam", "cat": "digital-arrest"}
+{"text": "Pension rukne wali hai uncle ji! SPARSH mein life certificate update nahi hua. Ye app download karo aur photo daalo: sparsh-lifecert.apk. Jaldi karo warna Jan se pension band", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Sir pani ka bill bacha hai 1850 ka, kal subah supply band kar denge. Jaldi pay karo is link se: jal-nigam-bill.in", "label": "scam", "cat": "water-bill"}
+{"text": "Mera challan bhar diya parivahan site se, 500 ka tha signal todne ka 😅 receipt bhi aa gayi", "label": "safe", "cat": "family-chat"}
+{"text": "Dear Customer, your BSES electricity meter is found faulty. Technician visit charge Rs 10 must be paid online to avoid Rs 15,000 penalty. Pay: bses-meter.help/pay", "label": "scam", "cat": "electricity-cut"}
+{"text": "AGIF maturity amount Rs 2,75,000 pending. Fill claim form at agif-maturity-claim.in and pay Rs 1,250 verification charge.", "label": "scam", "cat": "dsop-agif"}
+{"text": "बेटा, तुम्हारे पापा का ईसीएचएस अपॉइंटमेंट सोमवार 11 बजे है। मैं उनके साथ जाऊँगी, तुम चिंता मत करना।", "label": "safe", "cat": "family-chat"}
+{"text": "Ji haan, PM Kisan ki 2000 ki kisht aa gayi kal. Mobile pe SMS aaya. Abba ko bata dena", "label": "safe", "cat": "family-chat"}
+{"text": "Water Board: Your water bill of Rs 2,340 is overdue. Supply will be stopped tomorrow 7 AM. Pay now through link: jalboard-bill.pay-in.cc", "label": "scam", "cat": "water-bill"}
+{"text": "LPG subsidy of Rs 200.00 credited to your bank account XX1173 on 22-12-2026 for cylinder delivered on 18-12-2026. - PAHAL (DBTL)", "label": "safe", "cat": "gas-subsidy-real"}
+{"text": "Hello sir, aapki DA arrear ki 42,000 ki file pending hai. 999 processing fee do aur paisa 2 din mein account mein.", "label": "scam", "cat": "da-arrears"}
+{"text": "Your Airtel number has been selected for Republic Day Army Tribute recharge offer - 3 months free. Click: airtel-jaihind-offer.club", "label": "scam", "cat": "telecom-offer"}
+{"text": "जीवन प्रमाण पत्र किसी भी बैंक शाखा, कॉमन सर्विस सेंटर या जीवन प्रमाण फेस ऐप से जमा करें। किसी को OTP न बताएं। - PCDA (पेंशन)", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "SPARSH: Annual identification (Life Certificate) due in your birth month. You may complete it via Jeevan Pramaan face app, your bank branch, CSC or DPDO. No action is needed by SMS. Never share OTP.", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "Veer nari behno ke liye nayi yojana - har mahine 5000 extra. Registration fee sirf 500. Form ke liye Capt Retd Negi ko call karein 9917320014", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "Rs 6,250 debited from A/c XX0912 to BSES YAMUNA (bill payment) via UPI Ref 431122876543. - HDFC Bank", "label": "safe", "cat": "electricity-bill"}
+{"text": "Bhabhi ji AWWA ki meeting Friday ko 3 baje hai community hall mein. Aap aa rahi ho na? Main pick kar lungi", "label": "safe", "cat": "awwa-notice"}
+{"text": "Dear Customer, your electricity bill for Nov 2026 is Rs 2,184.00. Due date 15-12-2026. Pay via the official app or at any collection centre. Ignore if already paid. - MSEDCL", "label": "safe", "cat": "electricity-bill"}
+{"text": "તમારું ઈ-ચલણ ₹1,000 બાકી છે. આજે ચૂકવણી નહીં કરો તો લાઇસન્સ રદ થશે. અહીં ચૂકવો: gujarat-echallan.cc", "label": "scam", "cat": "fake-challan"}
+{"text": "Dear sir, your Amazon Pay balance top-up of Rs 500 is successful. Ref 112233. - Amazon", "label": "safe", "cat": "ecom"}
+{"text": "Respected Madam, as wife of martyr you are entitled to new petrol pump allotment under Shaheed Quota. Registration fee Rs 12,000. Limited seats. Call 9711203398", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "WARNING to all veterans: fraudsters are posing as CSD dealers offering car discounts. CSD never takes advance by UPI. Book only through AFD portal. - Veteran Welfare Cell", "label": "safe", "cat": "police-advisory"}
+{"text": "Bhabhi ji, main aapke unit ka adjutant. Shaheed welfare fund se aapko 3 lakh milenge, bas ek form bharna hai aur net banking password chahiye verification ke liye.", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "आपका FASTag ब्लैकलिस्ट हो जाएगा। आज ही KYC अपडेट करें: fastag-kyc-nhai.in", "label": "scam", "cat": "fastag"}
+{"text": "Delhi Police Cyber Cell: Obscene video complaint registered against your mobile number. You will be arrested within 2 hours. Pay Rs 25,000 settlement to close case. Inspector Mehta 9354002871", "label": "scam", "cat": "police-threat"}
+{"text": "Sir DSOP final payment aa gaya account mein. Pay office ko receipt confirm kar dijiye. Badhai ho retirement ki!", "label": "safe", "cat": "dsop-real"}
+{"text": "Beta mera ECHS polyclinic mein appointment hai Monday 11 baje, tu le ja sakta hai kya? Card mere paas hai", "label": "safe", "cat": "family-chat"}
+{"text": "Income Tax Notice u/s 148: Undisclosed income detected on your PAN. Call our officer to settle case immediately else property attachment. 011-40223118 / 9310044762", "label": "scam", "cat": "it-refund"}
+{"text": "अग्निवीर भर्ती रैली 10 से 20 फरवरी तक। भर्ती प्रक्रिया पूरी तरह निःशुल्क है। किसी दलाल को पैसे न दें। जानकारी केवल joinindianarmy.nic.in पर।", "label": "safe", "cat": "agniveer-notice"}
+{"text": "மின் பராமரிப்பு காரணமாக நாளை காலை 9 முதல் மதியம் 2 வரை கன்டோன்மென்ட் பகுதியில் மின்சாரம் இருக்காது.", "label": "safe", "cat": "power-maintenance"}
+{"text": "Good morning all 🙏 FWO Notice: Pay slip for Nov is now available on the unit portal. Any discrepancy, contact the pay clerk in office hours. Do not share your login with anyone.", "label": "safe", "cat": "unit-notice"}
+{"text": "सीएसडी कैंटीन 26 जनवरी को बंद रहेगी। 27 जनवरी से सामान्य समय सुबह 9 से शाम 5 बजे तक खुलेगी।", "label": "safe", "cat": "csd-notice"}
+{"text": "ECHS പോളിക്ലിനിക്കിൽ നിങ്ങളുടെ അപ്പോയിൻ്റ്മെൻ്റ് ജനുവരി 12-ന് രാവിലെ 10:30-ന് സ്ഥിരീകരിച്ചു. ECHS കാർഡ് കൊണ്ടുവരിക.", "label": "safe", "cat": "echs-appointment"}
+{"text": "URGENT from Unit Run Canteen: your URC card will be cancelled due to non-use. Reactivate by paying Rs 200 at link: urc-card-reactivate.in", "label": "scam", "cat": "csd-fraud"}
+{"text": "CSD Liquor quota home delivery available. Old Monk, Blenders Pride at canteen rate. Pay via UPI and send your Army canteen card number. Delivery in all cantts. 📦", "label": "scam", "cat": "csd-fraud"}
+{"text": "Sir aapke ECHS referral ka approval atka hua hai. 1500 rupay clerk ko bhejo GPay pe, kal tak approve ho jayega.", "label": "scam", "cat": "echs-fake"}
+{"text": "Dear Consumer, your electricity power will be disconnected tonight at 9:30 PM from electricity office because your previous month bill was not updated. Please immediately contact our electricity officer 7439812056. Thank you", "label": "scam", "cat": "electricity-cut"}
+{"text": "Hi all, reminder that the AWWA bazaar stall fee goes to the AWWA account via the unit office ONLY. Please don't pay anyone on personal UPI claiming to collect. 🙏", "label": "safe", "cat": "awwa-notice"}
+{"text": "Hey, Major Sinha's farewell dinner is on Saturday 8 PM at the Officers' Mess. Dress smart casuals. Families welcome! RSVP to Capt Iyer.", "label": "safe", "cat": "unit-notice"}
+{"text": "आदरणीय वीर नारी जी, आपके लिए ₹2 लाख की विशेष सहायता राशि स्वीकृत हुई है। प्रोसेसिंग शुल्क ₹1,000 भेजें। संपर्क करें मेजर (से.नि.) वर्मा 9810445590", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "KSB Scholarship 2026-27 released for wards of ex-servicemen. Apply quickly at ksb-scholarship-portal.org and pay Rs 300 portal fee.", "label": "scam", "cat": "welfare-fake"}
+{"text": "Supreme Court of India - Online Hearing Notice. You are accused in case CR-2219/2026. Attend virtual court hearing now or non-bailable warrant will be issued. Link: sci-virtual-hearing.live", "label": "scam", "cat": "court-threat"}
+{"text": "Dear sir, the Station Cell has received your ESM pension certificate. Please collect the attested copy on Monday 10 AM.", "label": "safe", "cat": "unit-notice"}
+{"text": "JIO NOTICE: Your eSIM profile expired. Scan this QR code to reactivate eSIM or your number will be lost permanently.", "label": "scam", "cat": "sim-upgrade"}
+{"text": "Pension Adalat 25 Jan ko Regimental Centre mein hai. Jinka pension mein galti hai woh documents leke khud jaaye. Koi agent nahi.", "label": "safe", "cat": "pension-adalat"}
+{"text": "DSOP fund ka paisa release ho gaya hai bhai, bas OTP batana hai CDA wale officer ko. Unka number 9718830042 hai. Jaldi karna", "label": "scam", "cat": "dsop-agif"}
+{"text": "शहीद जवान के परिवार की मदद करें 🙏 नायक राजेश जी की पत्नी और दो बच्चे बेसहारा हैं। सहयोग राशि भेजें: UPI rajesh.parivar@ybl जय हिंद", "label": "scam", "cat": "fake-donation"}
+{"text": "⚠️ ADVISORY from Cyber Cell: Police/CBI/ED never conduct 'digital arrest' on video call. Never pay money to 'settle' a case. Report on 1930 or cybercrime.gov.in.", "label": "safe", "cat": "police-advisory"}
+{"text": "Kind attention: Tomorrow's MES water tanker schedule for Married Quarters Block A-D will be 7:30 AM and 5 PM.", "label": "safe", "cat": "water-maintenance"}
+{"text": "Hey 👋 I'm Major Rohan, saw you in the Pathankot cantt alumni group. You look familiar, were you at KV Pathankot in 2008? Let's catch up", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Dear Grandpa ❤️ Happy 80th birthday! Thank you for your service to the nation. We are all coming to Dehradun this weekend to celebrate 🎂", "label": "safe", "cat": "family-chat"}
+{"text": "Namaste sir, main CBI se Inspector Sharma bol raha hu. Aapke Aadhaar pe Mumbai mein bank account khula hai jisme 2 crore ka hawala paisa aaya hai. Abhi video call pe aaiye warna arrest warrant nikal jayega.", "label": "scam", "cat": "digital-arrest"}
+{"text": "Mumbai Police: Your Aadhaar is being misused for human trafficking. To prove innocence join video call with DCP. Keep yourself in a closed room. Do not inform anyone.", "label": "scam", "cat": "digital-arrest"}
+{"text": "Ayushman Card update: Your card will be blocked. Click to download new card with Rs 5 lakh cover: ayushman-card-download.in/new", "label": "scam", "cat": "pm-scheme"}
+{"text": "Your vehicle HR26AB1234 PUC certificate expires on 10-Jan-2027. Renew at any authorised PUC centre. - Parivahan", "label": "safe", "cat": "vahan-real"}
+{"text": "Congratulations on your promotion to Naib Subedar! 🎉 Sweets pending, bhai. Party kab hai?", "label": "safe", "cat": "family-chat"}
+{"text": "പ്രിയ പെൻഷണർ, നിങ്ങളുടെ പെൻഷൻ നിർത്തലാക്കും. ലൈഫ് സർട്ടിഫിക്കറ്റ് അപ്ഡേറ്റ് ചെയ്യാൻ OTP ഞങ്ങളുടെ ഓഫീസറുമായി പങ്കിടുക 9447120365", "label": "scam", "cat": "sparsh-pension"}
+{"text": "BSNL: Your bill Rs 399 for landline 0172-2654321 due on 15-01-2027. Pay via BSNL Selfcare app.", "label": "safe", "cat": "telecom-bill"}
+{"text": "प्रिय उपभोक्ता, आपकी बिजली आज रात 9:30 बजे काट दी जाएगी क्योंकि पिछले महीने का बिल अपडेट नहीं हुआ है। तुरंत बिजली अधिकारी से संपर्क करें 9123408877", "label": "scam", "cat": "electricity-cut"}
+{"text": "Navy Nagar mein Christmas bazaar hai 22 ko, NWWA wale stall laga rahe. Chalo bacchon ko le chalte hai 🎄", "label": "safe", "cat": "awwa-notice"}
+{"text": "Hum Kendriya Sainik Board se bol rahe hai. Aapke bacche ki scholarship 36,000 approve hai. AnyDesk app install karo, hum process kar denge.", "label": "scam", "cat": "welfare-fake"}
+{"text": "Indian Air Force Agniveervayu: Online exam result declared. You are selected. Pay Rs 2,750 training kit fee to confirm joining letter. iaf-agniveer-joining.co.in", "label": "scam", "cat": "recruitment-fee"}
+{"text": "आर्मी कॅन्टीन ऑनलाइन सेल: फ्रिज, टीव्ही ४०% सवलतीत. आधी UPI ने पैसे भरा, घरपोच डिलिव्हरी. संपर्क 9850127734", "label": "scam", "cat": "csd-fraud"}
+{"text": "Kendriya Sainik Board: PM Scholarship Scheme 2026-27 applications are open on the official KSB website only. No fee is charged. Contact your Zila Sainik Board for help.", "label": "safe", "cat": "welfare-real"}
+{"text": "Madam main aapke pati ke unit se Subedar bol raha hu. Unit ne aapke liye 1.5 lakh ki madad ikatthi ki hai. Bas ek OTP aayega woh bata dena, paisa seedha account mein.", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "Sir AGIF ka bonus mil raha hai sabko 60-70 hazaar. Ye form bharo aur 1100 verification charge do. Mere bhai ko mil gaya kal 👍", "label": "scam", "cat": "dsop-agif"}
+{"text": "Hey! Saw your post in the fauji wives group about the Pune move. We're in the same lane at Khadki! Message me if you need help settling in 🙂 - Ritu (Maj Sood's wife)", "label": "safe", "cat": "family-chat"}
+{"text": "Nana ji, the AGIF certificate you asked about is in the steel almirah, top shelf, in the brown file. Shall I scan and send?", "label": "safe", "cat": "family-chat"}
+{"text": "Court Notice: Your cheque bounce case listed today in Saket Court. Settle now by paying Rs 18,000 to avoid warrant. Advocate Malhotra 8510093264", "label": "scam", "cat": "court-threat"}
+{"text": "Dadaji ka ECHS card ka dependent addition approve ho gaya. Polyclinic se purana card leke naya le lena", "label": "safe", "cat": "echs-real"}
+{"text": "Dear Jio user, upgrade your SIM to 5G eSIM free of cost. Reply with ESIM and your registered email ID. Share the 6 digit code you receive with our executive to activate.", "label": "scam", "cat": "sim-upgrade"}
+{"text": "Congrats! Your son is selected for Sainik School admission under management quota. Pay donation Rs 2 lakh to Principal's PA. Seat confirmed.", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Sir, the Station HQ Ex-Servicemen Cell will function on all working days 0900-1300 for ECHS, CSD and pension queries. No query will be entertained on phone for personal details.", "label": "safe", "cat": "unit-notice"}
+{"text": "Ludhiana Police: Beware of callers claiming to be CBI or customs officers. They may show fake ID cards on video call. Hang up and dial 112.", "label": "safe", "cat": "police-advisory"}
+{"text": "Mom, I'm at Jammu now, reached safely. Network is bad in the area so may not call daily. Will WhatsApp when I can. Love you ❤️", "label": "safe", "cat": "family-chat"}
+{"text": "Dear Veteran, Jeevan Pramaan video verification due. Our PCDA officer will do video call on WhatsApp. Keep your Aadhaar and debit card ready.", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Army Recruiting Office: Admit cards for Agniveer CEE are available for download from the official joinindianarmy website using your login. Exam centre and timings are mentioned.", "label": "safe", "cat": "agniveer-notice"}
+{"text": "TDS of Rs 4,100 deducted on your pension by SBI CPPC for Q3. View Form 26AS on the e-filing portal.", "label": "safe", "cat": "it-real"}
+{"text": "রাজ্য বিদ্যুৎ পর্ষদ: আপনার বিদ্যুৎ সংযোগ আজ রাতে বিচ্ছিন্ন করা হবে। গত মাসের বিল আপডেট হয়নি। অবিলম্বে অফিসারকে কল করুন 7003218845", "label": "scam", "cat": "electricity-cut"}
+{"text": "Your water bill for Oct-Dec quarter is Rs 640. Last date 20 Jan. Pay at Jal Board office or official portal. - Delhi Jal Board", "label": "safe", "cat": "water-bill-real"}
+{"text": "Hello! Colonel Vikram Singh here, retired from Rajputana Rifles. Found your number in the veterans group. Nice to connect with fellow fauji family 😊 where are you settled now?", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Dear Sir, your DSOP fund final withdrawal is approved. Kindly share the OTP sent to your number to release Rs 4,82,000 to your salary account. - DSOP Cell", "label": "scam", "cat": "dsop-agif"}
+{"text": "Dear Member, your ECHS card is linked to wrong Aadhaar. Update via ECHS official app: echs-cardupdate.apk", "label": "scam", "cat": "echs-fake"}
+{"text": "Ma ki life certificate SBI branch mein jaake de di aaj. Manager ne bola bas biometric lagega, koi paisa nahi. Ho gaya kaam 👍", "label": "safe", "cat": "family-chat"}
+{"text": "Grievance about your pension filed successfully. To track status, share the OTP you receive. — CGDA Helpdesk", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Dear Madam, your Special Family Pension has been revised as per OROP and credited along with arrears of Rs 61,230. For details check your SPARSH account or e-PPO. - PCDA(P)", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Kerala Police: Do not respond to calls about 'parcel with drugs in your name'. Customs, NCB or CBI never ask for money transfer. Call 1930.", "label": "safe", "cat": "police-advisory"}
+{"text": "તમારું ઈ-ચલણ ₹1,000 નું ચુકવણી સફળ થઈ છે. આભાર. - ગુજરાત પોલીસ", "label": "safe", "cat": "challan-receipt"}
+{"text": "To all members: The Veterans group admin will never ask for money or personal bank details. Anyone doing so is a fraud. Please report to admin immediately.", "label": "safe", "cat": "unit-advisory"}
+{"text": "Navy Wives Welfare Association: Raffle draw ticket winner! You won iPhone 17. Pay Rs 1,999 delivery and GST to Lt Cdr Rao 9381102249.", "label": "scam", "cat": "lottery"}
+{"text": "Life Certificate received for PPO ending 4521 through Jeevan Pramaan on 12-Nov-2026. Thank you. - SPARSH", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "Hello beta, main Colonel Sahni, retired. Tumhare papa ke saath kaam kiya tha. Kaise ho? Ek chhota sa kaam tha, baad mein batata hu 😊", "label": "scam", "cat": "subtle-befriend"}
+{"text": "Dear policyholder, your LIC bonus Rs 64,000 is pending due to PAN not updated. Call IRDA officer 8826450931 to release.", "label": "scam", "cat": "it-refund"}
+{"text": "Papa, uncle (Col Mehra) called, said there's a fake message going around about OROP arrears with a link. Don't click anything, okay? Real one comes only through SPARSH.", "label": "safe", "cat": "family-chat"}
+{"text": "Dear customer, your SIM has been successfully swapped at our store on 31-Dec 1:15 PM. If you did not request this, call 198 immediately. - Vi", "label": "safe", "cat": "telecom-alert"}
+{"text": "Sab log dhyan dein 🙏 Ek fraud chal raha hai — log fauji banke OLX pe saaman bech rahe hai 'border pe posted hu' bolke. Koi bhi advance mat dena.", "label": "safe", "cat": "police-advisory"}
+{"text": "Bhai FASTag recharge kar diya 1000 ka bank app se. Ab Delhi trip ke liye ready 🚗", "label": "safe", "cat": "family-chat"}
+{"text": "Sab veterans ko suchit kiya jata hai ki Sunday ko Sainik Rest House mein meeting hai 11 baje. OROP aur ECHS ke masle discuss honge. Chai nashta ka intezaam hai.", "label": "safe", "cat": "veteran-meet"}
+{"text": "Dear Air Warrior family, AFWWA is organising a free health camp at AF Station Hospital on Sunday. Eye, dental and gynaec check-up available. Bring dependent ID card.", "label": "safe", "cat": "awwa-notice"}
+{"text": "Veterans Association Dehradun - Monthly meet on Sunday 5 Jan, 11 AM at Gorkha Officers Mess. Lunch to follow. Kindly confirm attendance with Col (Retd) Thapa.", "label": "safe", "cat": "veteran-meet"}
+{"text": "Dear Pensioner, your SPARSH PPO is suspended due to Aadhaar mismatch. To restore pension call PCDA Helpdesk 9350772618 and keep your bank OTP ready.", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Dear All, Medical camp for Veer Naris at MH Jalandhar Cantt on 9 Jan. Free check-up & medicines. Transport will be arranged from ZSB. Contact Welfare JCO.", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Aaj canteen mein bahut bheed thi, naya stock aaya hai. Pressure cooker le aayi 1400 ka 😄", "label": "safe", "cat": "family-chat"}
+{"text": "Gujarat Police: Fraudsters are posing as Army personnel to buy items on OLX and sending QR codes to 'pay' you. Scanning a QR only sends money, never receives it. Stay alert.", "label": "safe", "cat": "police-advisory"}
+{"text": "Ek baat yaad rakhna - koi bhi fauji ban ke OLX pe sasta saaman beche aur advance maange, woh 100% fraud hai. Mere dost ke saath hua tha", "label": "safe", "cat": "police-advisory"}
+{"text": "Bhai jaldi dekho, OROP ka arrear aa gaya hai sabka 80-90 hazaar. Is link pe PPO number daalo aur bank verify karo 👉 orop-arrear-list.in/check. Kal last date hai", "label": "scam", "cat": "orop-fake"}
+{"text": "Dear Sir/Madam, this is Pension Section, PCDA(P) Prayagraj. We are verifying veer nari records. Kindly reply with your Aadhaar, PAN and a photo of your passbook first page. Regards", "label": "scam", "cat": "subtle-record-office"}
+{"text": "Your Adjutant's office will distribute Jan pay slips tomorrow at 1100 hrs. Personnel on leave can check on the unit portal.", "label": "safe", "cat": "unit-notice"}
+{"text": "This is Inspector Rakesh Verma, Mumbai Cyber Crime. A parcel booked on your Aadhaar contains 5 passports and 200g MDMA. You are under DIGITAL ARREST. Do not disconnect the video call or inform family. Join Skype now: live:.cid.cbi_mumbai_desk", "label": "scam", "cat": "digital-arrest"}
+{"text": "Hi Sir, gentle reminder: Pension Disbursing Agency has updated your bank IFSC as requested. Please check your next pension credit. For any issue, visit your branch.", "label": "safe", "cat": "sparsh-real"}
+{"text": "Dear Taxpayer, refund of INR 24,630.00 approved for AY 2026-27. Your bank a/c number is incorrect. Update here within 24 hrs else refund lapses: bit.ly/itrefnd26", "label": "scam", "cat": "it-refund"}
+{"text": "Thank you for donating Rs 1,000 to the Armed Forces Flag Day Fund. Receipt No. AFFDF/2026/88213. Eligible for 100% exemption u/s 80G. - KSB", "label": "safe", "cat": "welfare-real"}
+{"text": "You have a pending traffic violation. Reply PAY to receive a payment link or your vehicle registration will be cancelled under MV Act. -RTO", "label": "scam", "cat": "fake-challan"}
+{"text": "🇮🇳 Help the family of Naik Shaheed Ramesh Singh who laid down his life in Kupwara yesterday. Wife and 2 small kids. Contribute generously: UPI rameshsingh.family@paytm. Jai Hind 🙏 Forward to all groups", "label": "scam", "cat": "fake-donation"}
+{"text": "Hello Mrs. Kaur, this is Lt Col Arora, CO of your late husband's battalion. We are holding a wreath-laying on his punyatithi on 12 Feb. Unit vehicle will pick you up at 9 AM. Please let me know if you'd like to come.", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Mera Ration Mera Adhikar: Free 5kg extra rations for ex-servicemen families. Register mobile number and Aadhaar at ration-esm.co.in", "label": "scam", "cat": "pm-scheme"}
+{"text": "URGENT: Army HQ CSD Smart Card upgrade. Old grocery cards will stop from 1 Jan. Get new card by sending photo of current card front & back + OTP to 9458301276", "label": "scam", "cat": "csd-fraud"}
+{"text": "SPARSH ALERT: Your Life Certificate for 2026 has not been updated. Pension will be STOPPED from January. Update immediately via link: sparsh-jeevanpramaan.in/update", "label": "scam", "cat": "sparsh-pension"}
+{"text": "ਪਿਤਾ ਜੀ ਦੀ ਪੈਨਸ਼ਨ ਆ ਗਈ ਹੈ SBI ਵਿੱਚ। ਮੈਂ ਚੈੱਕ ਕਰ ਲਿਆ। ਫਿਕਰ ਨਾ ਕਰੋ।", "label": "safe", "cat": "family-chat"}
+{"text": "Ration Card ALERT: Your ration card will be cancelled from next month. Link it to new Digital Ration Card by clicking: rationcard-digital-india.in/apply", "label": "scam", "cat": "pm-scheme"}
+{"text": "Hello, this is from Mahanagar Gas. Your PNG connection is due for safety check, our technician will visit. Pay inspection fee via link sent and share OTP for slot booking.", "label": "scam", "cat": "gas-subsidy"}
+{"text": "Aapka bijli ka smart meter ka recharge khatam. 1 ghante mein supply band. Recharge karne ke liye UPDA app download kare: uppcl-recharge.apk", "label": "scam", "cat": "electricity-cut"}
+{"text": "রেকর্ড অফিস কখনও ফোন বা এসএমএসে আপনার সার্ভিস নম্বর বা ব্যাংকের তথ্য চায় না। এমন বার্তা এলে উত্তর দেবেন না।", "label": "safe", "cat": "unit-advisory"}
+{"text": "Sir I saw your OLX ad for the sofa. I am army officer, will buy at your price. I cannot come, I will send payment from army account. Please scan the QR I am sending to receive money.", "label": "scam", "cat": "olx-army"}
+{"text": "Hello sir, Vodafone Idea here. Your SIM card has been reported as used for fraud. Press 1 to connect to cyber cell or 2 to block SIM.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "ପ୍ରିୟ ଗ୍ରାହକ, ଆପଣଙ୍କ ବିଦ୍ୟୁତ ସଂଯୋଗ ଆଜି ରାତିରେ କାଟି ଦିଆଯିବ। ତୁରନ୍ତ ଅଫିସରଙ୍କୁ କଲ କରନ୍ତୁ 9437108825", "label": "scam", "cat": "electricity-cut"}
+{"text": "FASTag: Recharge of Rs 1,000 successful for tag linked to MH14XX5512. Updated balance Rs 1,322.", "label": "safe", "cat": "fastag-real"}
+{"text": "Station HQ notice: CSD car quota ke naam pe fake messages chal rahe hai. Koi scheme nahi hai. Advance kisi ko mat do.", "label": "safe", "cat": "unit-advisory"}
+{"text": "Dear member, your AGIF maturity claim has been processed and amount is being credited through your Record Office. Status can be viewed on the official AGIF website.", "label": "safe", "cat": "dsop-real"}
+{"text": "Hi, I am from CRPF camp, we need to rent your flat for officer. Advance 6 months. Our accounts section will first send Rs 1 test, you send Rs 1 back, then full amount comes. Pls do quickly", "label": "scam", "cat": "olx-army"}
+{"text": "Last Reminder: Your vehicle challan is pending in Virtual Court. Pay Rs 750 now or licence suspended. https://vcourts-gov-echallan.cc/p/4471", "label": "scam", "cat": "fake-challan"}
+{"text": "Mausi ji aapka ration card cancel hone wala hai. Naya digital card banwane ke liye 200 rupay aur Aadhaar photo bhejo is number pe", "label": "scam", "cat": "pm-scheme"}
+{"text": "ECHS कार्ड नवीनीकरण अनिवार्य है। 31 दिसंबर तक नवीनीकरण न होने पर कार्ड ब्लॉक हो जाएगा। ₹550 भेजें: echs.card@paytm", "label": "scam", "cat": "echs-fake"}
+{"text": "सेना दिवस समारोह 15 जनवरी को सुबह 8 बजे परेड ग्राउंड पर। सभी पूर्व सैनिक पदकों सहित आमंत्रित हैं।", "label": "safe", "cat": "unit-notice"}
+{"text": "Dear sir, I am calling from Army Medical Corps. Your father (Retd Sub) was admitted to MH, emergency surgery needed. Send Rs 30,000 for blood & implant first, details later.", "label": "scam", "cat": "emergency-scam"}
+{"text": "FedEx: Your international parcel to Taiwan has been seized by Customs. Contents: 3 credit cards, 4kg clothes, 140g narcotics. Press 1 to speak to customer care or legal action will start today.", "label": "scam", "cat": "parcel-drugs"}
+{"text": "Shaheed jawan ke parivar ki madad karein 🙏 Lance Naik Sunil ji ki beti ki shaadi hai, ghar mein koi kamane wala nahi. Jo bhi ho sake bheje: GPay 8077214490. Jai Hind 🇮🇳", "label": "scam", "cat": "fake-donation"}
+{"text": "CANTEEN STORES DEPARTMENT: Festival bumper offer. Spin and win CSD voucher up to Rs 10,000. 🎁 csd-spinwin.shop", "label": "scam", "cat": "csd-fraud"}
+{"text": "Shaheed Parivar Sahayata Kosh - New Year Appeal. Donate Rs 1100 and get 80G certificate. Scan QR in image. Organised by Retd. Capt. Amit, Ph 9690042281", "label": "scam", "cat": "fake-donation"}
+{"text": "Traffic advisory: Due to Republic Day rehearsal, Rajpath (Kartavya Path) will be closed for traffic from 9 AM to 12 PM on 17, 18 & 20 Jan. Please plan your journey. - Delhi Traffic Police", "label": "safe", "cat": "traffic-advisory"}
+{"text": "Airtel: Your 4G SIM will stop working after 31st. Upgrade to 5G now. Our executive will call, please share OTP for verification. Ignore if already upgraded.", "label": "scam", "cat": "sim-upgrade"}
+{"text": "Indian Army: You have been randomly selected for Army Day 2027 cash prize of Rs 1,50,000 for veterans. Claim now by filling form: armyday-veteran-gift.in", "label": "scam", "cat": "lottery"}
+{"text": "Bijli ki supply kal subah 9 se 1 baje tak band rahegi maintenance ke liye — Cantt area Block C to F. MES notice. Please store water.", "label": "safe", "cat": "power-maintenance"}
+{"text": "Bhai OROP revision ka paisa aaya kya tera? Mera SPARSH pe dikha raha hai 'revised', arrears next month ki pension ke saath aayenge", "label": "safe", "cat": "family-chat"}
+{"text": "PM Surya Ghar free solar panel scheme: register now, only Rs 1,999 registration and get 300 units free. Last day! solar-pmsuryaghar.co", "label": "scam", "cat": "pm-scheme"}
+{"text": "India Post: Your package is held at warehouse due to incomplete address. Update within 12 hrs: indiapost-redelivery.top/in", "label": "scam", "cat": "parcel-scam"}
+{"text": "Ok mama, I've sent the Jeevan Pramaan face authentication from my phone for papa. Done! It shows 'certificate generated'. 👍", "label": "safe", "cat": "family-chat"}
+{"text": "DGR Placement: Ex-servicemen job in PSU bank as security guard. Interview tomorrow. Pay Rs 1,800 registration to confirm slot at dgr-esm-jobs.in", "label": "scam", "cat": "job-scam"}
+{"text": "உங்கள் பார்சலில் போதைப்பொருள் கண்டுபிடிக்கப்பட்டது. மும்பை போலீஸ் உங்களை டிஜிட்டல் கைது செய்துள்ளது. அழைப்பைத் துண்டிக்க வேண்டாம்.", "label": "scam", "cat": "digital-arrest"}
+{"text": "अग्निवीर भर्ती में आपका चयन हो गया है। मेडिकल और वर्दी शुल्क ₹3,200 जमा करें और जॉइनिंग लेटर प्राप्त करें। संपर्क: 7488012365", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Reminder: Life Certificate for defence pensioners can be submitted at any SBI branch, nearest DPDO, or Common Service Centre. Carry PPO and Aadhaar. PCDA (P) Prayagraj", "label": "safe", "cat": "life-cert-reminder"}
+{"text": "Your Ayushman Bharat card (ABHA) has been generated successfully. You can download it from the official ABHA app. - NHA", "label": "safe", "cat": "pm-scheme-real"}
+{"text": "Bhai Col Mehra ka number save kar le, woh regimental association ke secretary hai. Newsletter ke liye tera article maang rahe the", "label": "safe", "cat": "veteran-chat"}
+{"text": "AWWA meeting for all ladies of the station on Friday 3 PM at the Community Hall. Agenda: winter fete planning and skill centre. Tea will be served. 🌸", "label": "safe", "cat": "awwa-notice"}
+{"text": "Sir, your DSOP account has unclaimed balance of Rs 1,24,000. CDA (O) Pune will transfer after KYC. Send PAN copy, cancelled cheque & ATM PIN for verification.", "label": "scam", "cat": "dsop-agif"}
+{"text": "Sir aapka Jio number 2 ghante mein band ho jayega. TRAI ne complaint li hai. 9 dabaye officer se baat karne ke liye.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "Defence Pension Grievance No. 2026/7743 has been resolved. Please check the reply on the SPARSH portal. - DAD", "label": "safe", "cat": "sparsh-real"}
+{"text": "محترم پنشنر، آپ کی پنشن بند ہونے والی ہے۔ لائف سرٹیفکیٹ اپ ڈیٹ کرنے کے لیے اس نمبر پر OTP بھیجیں 9419023376", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Electricity Dept. Notice: Bill payments received through unofficial links will not be accepted. We never ask consumers to call any 'officer' on mobile to avoid disconnection.", "label": "safe", "cat": "police-advisory"}
+{"text": "Dear Sir, Station HQ is updating pensioner records. Kindly reply YES and share your PPO no. & mobile banking user ID to continue receiving pension.", "label": "scam", "cat": "subtle-record-office"}
+{"text": "Your BSNL FTTH bill payment of Rs 589 has been received. Thank you for choosing BSNL.", "label": "safe", "cat": "telecom-bill"}
+{"text": "Sanchar Saathi: 2 mobile connections are registered on your ID. If any number is not yours, report it on sancharsaathi.gov.in.", "label": "safe", "cat": "telecom-advisory"}
+{"text": "ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ ವಿದ್ಯುತ್ ಸಂಪರ್ಕವನ್ನು ಇಂದು ರಾತ್ರಿ ಕಡಿತಗೊಳಿಸಲಾಗುವುದು. ತಕ್ಷಣ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ 9036418820", "label": "scam", "cat": "electricity-cut"}
+{"text": "KSB scholarship ka form official site pe bhar diya beti ka. ZSB wale ne verify kar diya, koi fees nahi lagi", "label": "safe", "cat": "family-chat"}
+{"text": "Sir/Madam, you are chosen for Army canteen dealership. Earn Rs 2 lakh monthly. Security deposit Rs 50,000. Call Retd Col Thakur 9971284430", "label": "scam", "cat": "csd-fraud"}
+{"text": "Defence Pension: To receive revised pension under 7th CPC, download the SPARSH Pension Update.apk and login with your PPO. Link: tinyurl.com/sparsh-up-apk", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Mumbai Police: If someone claims you are under 'digital arrest', it is a scam. No such thing exists in law. Call 1930 immediately.", "label": "safe", "cat": "police-advisory"}
+{"text": "Your Aadhaar biometric is locked due to suspicious activity. UIDAI: Unlock by verifying details here uidai-unlock-bio.in or all govt benefits including pension will stop.", "label": "scam", "cat": "aadhaar-scam"}
+{"text": "Dekho ye fake message chal raha hai 'OROP arrear link' wala. Mat click karna kisi ko bhi. SPARSH pe hi sab update aata hai", "label": "safe", "cat": "police-advisory"}
+{"text": "Order from CSD Online (AFD): Your order of Honda Activa has been approved. Please visit the authorised dealer with demand slip and ID. - AFD Portal", "label": "safe", "cat": "csd-real"}
+{"text": "Dear Sir, your son has been arrested by police in a rape case. Pay Rs 80,000 now to settle the matter quietly, otherwise FIR and jail. Don't call him, his phone is seized. - SI Yadav", "label": "scam", "cat": "police-threat"}
+{"text": "CUSTOMS AIRPORT: A gift parcel containing gold & 20,000 GBP has arrived for you from a friend abroad. Pay customs clearance Rs 32,000 to collect. Officer Sunita 9026673812", "label": "scam", "cat": "parcel-scam"}
+{"text": "वन रैंक वन पेंशन का एरियर जारी! सभी पूर्व सैनिक अपना PPO नंबर और बैंक विवरण इस लिंक पर भरें: orop-arrear-gov.in. अंतिम तिथि कल।", "label": "scam", "cat": "orop-fake"}
+{"text": "Dear consumer, your LPG cylinder booking (Ref 4471002) is confirmed. Delivery expected within 2 days. Pay to delivery person only against cash memo. - Indane", "label": "safe", "cat": "gas-booking"}
+{"text": "FASTag KYC expired! Your FASTag will be blacklisted at midnight. Update KYC now to avoid double toll: fastag-kyc-npci.co.in/update", "label": "scam", "cat": "fastag"}
+{"text": "Sir CSD smart card naya ban raha hai. Purana card band ho jayega. Card ki photo aur OTP bhejiye is number pe, naya card ghar aa jayega.", "label": "scam", "cat": "csd-fraud"}
+{"text": "प्रिय ग्राहक, तुमचे वीज कनेक्शन आज रात्री कापले जाईल. मागील बिल अपडेट नाही. त्वरित अधिकाऱ्याशी संपर्क साधा 8329104476", "label": "scam", "cat": "electricity-cut"}
+{"text": "Agniveer bharti mein seat pakki karwa denge, sirf 50,000 lagega. Medical aur running sab manage ho jayega. Call karo Havaldar Retd. Jagdish 7056612283", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Hi Sir, your DSOP final payment has been credited on 28 Dec. Kindly check your account and confirm receipt to the unit pay office. Congratulations on your retirement!", "label": "safe", "cat": "dsop-real"}
+{"text": "Shaheed Naik Rajesh ji ki punyatithi pe unit wreath laying kar rahi hai 12 Feb ko. CO sahab ne bhabhi ji ko gaadi bhejne ka bola hai", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Jaldi se FASTag KYC karwa lo varna kal se double toll lagega. Is link pe Aadhaar daalo: fastag-kyc-update.club", "label": "scam", "cat": "fastag"}
+{"text": "प्रिय पेंशनभोगी, नवंबर 2026 की आपकी पेंशन ₹36,250 आपके खाते XX2214 में जमा कर दी गई है। - स्पर्श, रक्षा लेखा विभाग", "label": "safe", "cat": "sparsh-credit"}
+{"text": "Dear ECHS beneficiary your smart card is expired. To avoid cashless treatment stop share card number and OTP with ECHS cell officer on 8178320945", "label": "scam", "cat": "echs-fake"}
+{"text": "Happy New Year from all of us at 5 GR! 🎉 Thank you for being part of the paltan family. Ayo Gorkhali!", "label": "safe", "cat": "greeting"}
+{"text": "Sir aapka bijli connection aaj raat 9 baje kat jayega kyunki pichle mahine ka bill update nahi hua. Turant electricity officer se baat kare 9831024577", "label": "scam", "cat": "electricity-cut"}
+{"text": "Congratulations! Under PM Mudra Yojana you are pre-approved for a loan of Rs 5,00,000 at 0% interest. Pay file charge Rs 2,100 to get disbursal today. WhatsApp 9123480021", "label": "scam", "cat": "pm-scheme"}
+{"text": "মা, আমার পোস্টিং শিলং হয়েছে। মার্চে যোগ দিতে হবে। পরিবার নিয়ে যেতে পারব 😊", "label": "safe", "cat": "family-chat"}
+{"text": "Dear Madam, the Raksha Mantri Ex-Servicemen Welfare Fund grant for your daughter's marriage has been approved. Amount will be credited directly by KSB to your registered account. No payment is required from your side.", "label": "safe", "cat": "welfare-real"}
+{"text": "Indian Navy: Agniveer (SSR) Batch 01/2027 - online application window opens 10 Jan. Apply only on agniveernavy.cdac.in. Exam fee as notified, paid only on the portal.", "label": "safe", "cat": "agniveer-notice"}
+{"text": "Agniveer rally ka notice aaya hai Jaipur mein 10 Feb se. Bhaiya ne bola koi fees nahi hai, jo paisa maange woh dalaal hai. Bas joinindianarmy site pe register karna", "label": "safe", "cat": "agniveer-notice"}
+{"text": "Meeting of the Ex-Servicemen League, Ludhiana branch on 10 Jan at 11 AM at Sainik Rest House. Agenda: OROP anomalies & ECHS issues. All members requested to attend.", "label": "safe", "cat": "veteran-meet"}
+{"text": "स्पर्श अलर्ट: आपका जीवन प्रमाण पत्र अपडेट नहीं हुआ है। पेंशन जनवरी से बंद हो जाएगी। तुरंत लिंक पर अपडेट करें: sparsh-pension-kyc.in", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Aapka mobile number illegal activity mein use hua hai. DoT se notice aaya hai. Cyber cell officer se baat karne ke liye 1 dabaye.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "Light kal subah 10 se 2 tak nahi rahegi, MES ka notice laga hai gate pe. Inverter charge karke rakhna", "label": "safe", "cat": "power-maintenance"}
+{"text": "Bhopal mein quarter allot ho gaya bro! Type IV. Kitchen chhota hai but lawn badhiya. Ma ko bolo fikar mat karo 😄", "label": "safe", "cat": "family-chat"}
+{"text": "Mera Airtel ka bill 699 aaya, Thanks app se pay kar diya. Tumhara Jio kab expire ho raha?", "label": "safe", "cat": "family-chat"}
+{"text": "Your Aadhaar has been used to register a SIM which was used in a terrorist funding case. NIA officer will contact you on WhatsApp video. Do not tell anyone, it is confidential national security matter.", "label": "scam", "cat": "digital-arrest"}
+{"text": "Respected Veteran, DA arrears of Rs 38,640 approved under 7th CPC revision. A processing fee of Rs 499 is required. Pay to UPI: pcda.arrears@ybl", "label": "scam", "cat": "da-arrears"}
+{"text": "Your e-Challan No. DL1234567890 for Rs 500 has been paid successfully. Transaction ID PRV88213456. Thank you. - Parivahan", "label": "safe", "cat": "challan-receipt"}
+{"text": "TRAI never calls to disconnect your number. Disconnection threats are frauds. Report suspected fraud calls using Sanchar Saathi Chakshu. - DoT", "label": "safe", "cat": "telecom-advisory"}
+{"text": "एलपीजी सब्सिडी ₹200 आपके बैंक खाते में जमा कर दी गई है। - पहल", "label": "safe", "cat": "gas-subsidy-real"}
+{"text": "Dear Veteran, your ECHS smart card is ready for collection at Stn HQ ECHS cell. Carry your old card / temporary slip. Collection timings 1000-1300 on weekdays.", "label": "safe", "cat": "echs-real"}
+{"text": "Hello Mrs. Kaur, I am from Directorate of Indian Army Veterans. We are preparing a database of veer naris for a new monthly allowance. Please send your husband's service no. and your bank details by reply.", "label": "scam", "cat": "subtle-record-office"}
+{"text": "Aunty ji Jeevan Pramaan face app se ghar baithe ho gaya. Certificate generated aa gaya screen pe. Bank jaane ki zarurat nahi", "label": "safe", "cat": "family-chat"}
+{"text": "Notice: There is a scam going on in which someone is impersonating our CO on WhatsApp and asking for gift cards. CO sahab will NEVER ask for money. Please report such numbers. - Adjt", "label": "safe", "cat": "unit-advisory"}
+{"text": "Beta passport aa gaya speed post se. Ab visa ka process shuru karte hai", "label": "safe", "cat": "family-chat"}
+{"text": "ବିଦ୍ୟୁତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ରବିବାର ସକାଳ 7ଟାରୁ 11ଟା ପର୍ଯ୍ୟନ୍ତ ବିଦ୍ୟୁତ ଯୋଗାଣ ବନ୍ଦ ରହିବ।", "label": "safe", "cat": "power-maintenance"}
+{"text": "Power shutdown notice: Supply to Cantonment feeder will be off on Sunday 0700-1100 hrs for transformer upgradation. MES B/R regrets inconvenience.", "label": "safe", "cat": "power-maintenance"}
+{"text": "CO sahab ka message hai - unhe turant 4 Amazon gift card chahiye, har ek 5000 ka. Code isi number pe bhejna. Woh meeting mein hai call mat karna.", "label": "scam", "cat": "co-impersonation"}
+{"text": "Hello beta, papa ka ECHS card mil gaya polyclinic se. Kal jaake collect kar lena, timing 9 to 1. Original discharge book le jana", "label": "safe", "cat": "family-chat"}
+{"text": "Army day special lucky draw mein aapka naam aaya hai! 75,000 ka inaam. GST 4500 bhejo aur paisa claim karo.", "label": "scam", "cat": "lottery"}
+{"text": "Good evening sir, this is Hav Ramesh, clerk of the veterans cell. Your ESM ID card is ready, please collect from Zila Sainik Board office with old card. Office timings 10-5.", "label": "safe", "cat": "welfare-real"}
+{"text": "Dear Taxpayer, your ITR-1 for AY 2026-27 has been successfully filed and verified. Acknowledgement No. 4471234567821.", "label": "safe", "cat": "it-real"}
+{"text": "Paltan reunion March mein Ferozepur mein hai 🎖️ Sub Maj sahab registration le rahe hai, cash ya unit account mein hi.", "label": "safe", "cat": "veteran-meet"}
+{"text": "Station HQ Notice: Fake messages regarding 'CSD car quota' are circulating. Station HQ does not run any such scheme. Report to MI room / police if contacted.", "label": "safe", "cat": "unit-advisory"}
+{"text": "NCB Delhi Zone: A parcel from Cambodia in your name contains 2kg ganja. Contact Narcotics officer on 9289304471 before FIR is filed.", "label": "scam", "cat": "parcel-drugs"}
+{"text": "Dear driver, your Driving Licence will be suspended due to 3 pending challans. Clear now at parivahan-dl-challan.top to avoid seizure.", "label": "scam", "cat": "fake-challan"}
+{"text": "Police ka advisory group mein dala hai: 'digital arrest' naam ki koi cheez nahi hoti. Koi video call pe dhamkaye to turant 1930 pe call karo", "label": "safe", "cat": "police-advisory"}
+{"text": "Subject: Martyr Family Fund Audit\nDear Mrs Devi, we noticed Rs 3,40,000 unclaimed in your husband's name. Please confirm your net banking login to receive it. - Army Welfare Section", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "FedEx se bol rahe hai, aapke naam ka parcel Taiwan ja raha tha usme drugs mile hai. Customs officer se connect kar raha hu, call mat kaatna.", "label": "scam", "cat": "parcel-drugs"}
+{"text": "प्रधानमंत्री किसान सम्मान निधि की किस्त रुकी हुई है। eKYC के लिए यह ऐप डाउनलोड करें: PMKisan_KYC.apk", "label": "scam", "cat": "pm-scheme"}
+{"text": "Zila Sainik Board Pune: Veer Nari and widows' grievance redressal camp on 18 Jan at ZSB office, 10 AM-2 PM. Bring PPO copy, ID. Officers from PCDA will be present.", "label": "safe", "cat": "veer-nari-real"}
+{"text": "Bijli vibhag ka official notice: hum kabhi bhi mobile pe 'officer' se baat karne ko nahi bolte. Bill sirf official app ya counter pe bhare.", "label": "safe", "cat": "police-advisory"}
+{"text": "FASTag: Rs 145 debited at Kherki Daula Toll Plaza for vehicle HR26XX0921. Avl bal Rs 812. - ICICI Bank FASTag", "label": "safe", "cat": "fastag-real"}
+{"text": "Bhai army canteen ka saaman sasta mil raha hai online - TV, fridge, AC sab 40% kam. Pehle payment karna padta hai, phir delivery. Number: 8448230917", "label": "scam", "cat": "csd-fraud"}
+{"text": "ECHS Polyclinic Ambala Cantt: Your appointment with Dr. (Ortho) is confirmed for 12-Jan-2027 at 10:30 AM. Please carry ECHS card. To cancel, call polyclinic reception.", "label": "safe", "cat": "echs-appointment"}
+{"text": "Dear Sir, the Regimental Centre is conducting a Pension Adalat on 25 Jan. Veterans with pension discrepancies may attend in person with documents. No middlemen involved.", "label": "safe", "cat": "pension-adalat"}
+{"text": "Papa pension aa gayi kya is mahine? Mere phone pe SBI ka message nahi aaya isliye puch raha hu", "label": "safe", "cat": "family-chat"}
+{"text": "ECHS: Medicines indented for you are now available at Polyclinic dispensary. Collect within 7 days with ECHS card and prescription.", "label": "safe", "cat": "echs-real"}
+{"text": "Dear Sir, I am calling from Defence Accounts (Pension). Your pension was overpaid by Rs 1.8 lakh. To avoid recovery from next month, pay settlement of Rs 45,000 to this account.", "label": "scam", "cat": "sparsh-pension"}
+{"text": "Sir, as discussed on phone, the farewell for Sub Maj sahib is on Friday. Contribution of Rs 500 per JCO to be given to the Head Clerk in office. Cash or unit account only.", "label": "safe", "cat": "unit-notice"}
+{"text": "आपका आयकर रिफंड ₹4,320 आपके बैंक खाते में जमा कर दिया गया है। - आयकर विभाग", "label": "safe", "cat": "it-refund-real"}
+{"text": "The 2nd dose of flu vaccine for families is available at MI Room from Monday. Children below 5 years priority. - RMO", "label": "safe", "cat": "unit-notice"}
+{"text": "ECHS card renewal mandatory before 31 Dec. Cards not renewed will be blocked. Renew online at echs-smartcard-renewal.in, fee Rs 650.", "label": "scam", "cat": "echs-fake"}
+{"text": "Dear Shri Ramesh Singh, your application for ESM dependent identity card has been processed. Card can be collected from ZSB on any working day.", "label": "safe", "cat": "welfare-real"}
+{"text": "Ministry of Defence - Veer Nari Assistance Scheme: Rs 2,50,000 one-time grant sanctioned. Pay Rs 1,500 stamp duty to receive. Contact Dy Director 8800473192", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "CSD से कार पर 30% छूट! केवल सैनिक व पूर्व सैनिकों के लिए। ₹15,000 एडवांस भेजकर बुकिंग करें। सूबेदार मेजर (से.नि.) 9654120087", "label": "scam", "cat": "csd-fraud"}
+{"text": "Dear Veer Nari, your Special Family Pension enhancement of Rs 9,000/month is approved. Please share the OTP received from SBI to activate the enhancement.", "label": "scam", "cat": "veer-nari-scam"}
+{"text": "Hello sir, Col Raghav here from the regimental association. We're compiling the newsletter — could you send a 200-word note about your posting in Nagaland in 1987? No rush.", "label": "safe", "cat": "veteran-chat"}
+{"text": "Pani ki supply Tuesday ko 8 se 4 band rahegi pipeline repair ke liye. MES ka notice. Paani bhar ke rakhna sab", "label": "safe", "cat": "water-maintenance"}
+{"text": "Your ESM registration with DGR has been verified. You can now apply for security agency empanelment through the DGR website.", "label": "safe", "cat": "welfare-real"}
+{"text": "Dear Sir, your Kendriya Sainik Board grant of Rs 50,000 is ready. Please install AnyDesk so our clerk can complete the bank transfer process on your phone.", "label": "scam", "cat": "welfare-fake"}
+{"text": "Govt e-Shram card holders will get Rs 3000 per month. Check your payment status: eshram-bhatta.xyz (only for registered)", "label": "scam", "cat": "pm-scheme"}
+{"text": "Bhai CSD canteen kal band rahega stock taking ke liye. Parso jaana, 9 baje khulega", "label": "safe", "cat": "csd-notice"}
+{"text": "Bank holiday notice: Branches will remain closed on 26 Jan. Pension credit for Jan will be made on 31 Jan as usual.", "label": "safe", "cat": "bank-notice"}
+{"text": "Sir 5G SIM upgrade free mein ho raha hai. Aapko ek SMS aayega, woh code humein bata dijiye, 10 min mein naya SIM activate.", "label": "scam", "cat": "sim-upgrade"}
+{"text": "Parcel delivered: Your Amazon order #405-1122334 has been delivered to your doorstep. Rate your experience in the app.", "label": "safe", "cat": "ecom"}
+{"text": "Sir, mobile number aapka 2 ghante mein band ho jaayega... sorry, English: Your number will be suspended. Press 1 for Telecom Regulatory Authority.", "label": "scam", "cat": "trai-disconnect"}
+{"text": "Your Driving Licence DL-0420110012345 has been renewed. Download from DigiLocker or mParivahan. - Transport Dept", "label": "safe", "cat": "vahan-real"}
+{"text": "Pls help, I am Sepoy Deepak, my mother is in ICU at Command Hospital. Need Rs 12,000 urgently. Will return after salary. GPay 9015523478. Jai Hind bhai", "label": "scam", "cat": "fake-donation"}
+{"text": "அன்புள்ள ஓய்வூதியதாரர், டிசம்பர் மாத ஓய்வூதியம் ₹31,800 உங்கள் கணக்கில் வரவு வைக்கப்பட்டது. - ஸ்பர்ஷ்", "label": "safe", "cat": "sparsh-credit"}
+{"text": "Aapka e-challan pending hai Rs 1000 ka. Aaj pay nahi kiya to court mein case jayega. Yahan click karke bharo: parivahan-echallan.live/pay", "label": "scam", "cat": "fake-challan"}
+{"text": "Breaking: Govt approves Rs 3,000/month extra OROP for Havildar & below. Check your name in list - oroplist2027.blogspot-gov.in", "label": "scam", "cat": "orop-fake"}
+{"text": "Dear customer, gas safety check by authorised IGL personnel is scheduled in your society on 8 Jan. Our staff carry ID cards and collect no money online. - IGL", "label": "safe", "cat": "gas-real"}
+{"text": "CSD CAR QUOTA 2027\nMaruti Brezza at 28% discount for serving & retired personnel. Limited 50 vehicles. Book with Rs 25,000 token. Contact Sub Maj (Retd) Gill 9988012734", "label": "scam", "cat": "csd-fraud"}
+{"text": "PM Kisan Samman Nidhi: Your 3 installments (Rs 6,000) are held. Install PMKisan.apk sent on WhatsApp to release.", "label": "scam", "cat": "pm-scheme"}
+{"text": "Hello sir I am Capt. Arjun Rathore, posted at Leh. Selling my Royal Enfield Classic 350, 2022 model, only 8000 km, Rs 65,000. I cannot come personally as I am at border, army courier will deliver. Pay transport charge first.", "label": "scam", "cat": "olx-army"}
+{"text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮੈਂ ਫੌਜ ਵਿੱਚ ਹਾਂ, ਬਾਰਡਰ ਤੇ ਤਾਇਨਾਤ। ਮੇਰੀ ਬੁਲੇਟ ਵੇਚਣੀ ਹੈ 55 ਹਜ਼ਾਰ ਦੀ। ਆਰਮੀ ਕੋਰੀਅਰ ਨਾਲ ਭੇਜਾਂਗਾ, ਪਹਿਲਾਂ 2000 ਟਰਾਂਸਪੋਰਟ ਚਾਰਜ ਭੇਜੋ।", "label": "scam", "cat": "olx-army"}
+{"text": "Dear Veteran, Ex-Servicemen Contributory Health Scheme: Annual subscription paid ones need NOT renew card yearly. New smart card applications only through official ECHS website and Stn HQ.", "label": "safe", "cat": "echs-real"}
+{"text": "Reminder: Agniveer CEE result will be declared on official website only. ARO Lucknow does not call candidates for money. Report touts to 1930 or the ARO helpline.", "label": "safe", "cat": "agniveer-notice"}
+{"text": "INDIAN NAVY MR/SSR direct entry. 100% selection guarantee through sports quota. Fee Rs 1.5 lakh, half advance. Call Chief (Retd) Pillai 9446718203", "label": "scam", "cat": "recruitment-fee"}
+{"text": "ಮಾಜಿ ಸೈನಿಕರ ಸಂಘದ ಸಭೆ ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ 11 ಗಂಟೆಗೆ ಸೈನಿಕ ವಿಶ್ರಾಂತಿ ಗೃಹದಲ್ಲಿ. ಎಲ್ಲರೂ ಭಾಗವಹಿಸಿ.", "label": "safe", "cat": "veteran-meet"}
+{"text": "Major sahab ki beti ki shaadi ka card aaya hai — 15 Feb ko Ambala mein. Chalna hai na? Main leave apply kar raha hu", "label": "safe", "cat": "family-chat"}
+{"text": "RBI says: Never share OTP, PIN or CVV with anyone, including bank officials. RBI does not hold any 'safe account' for verification. - RBI Kehta Hai", "label": "safe", "cat": "bank-advisory"}
+{"text": "Dear Citizen, you have won Rs 25 lakh in Digital India Lucky Draw organised by Govt of India. Pay GST Rs 12,500 to claim. Contact Mr. Sinha (KBC/Govt) 7736410098", "label": "scam", "cat": "lottery"}
+{"text": "TPDDL: Dear consumer, your smart meter recharge is negative. Supply will be cut in 1 hour. Recharge now: tata-powerdel-recharge.online", "label": "scam", "cat": "electricity-cut"}
+{"text": "Notice from Record Office: Do not respond to any call/message asking for your service number, PPO or bank details. Record Office never seeks such details on phone/SMS.", "label": "safe", "cat": "unit-advisory"}
+{"text": "Agniveer Recruitment 2027: Your name is shortlisted in merit list. Deposit Rs 3,500 for medical and uniform charges to confirm selection. Contact Recruiting Officer 7004128812", "label": "scam", "cat": "recruitment-fee"}
+{"text": "CSD Canteen Notice: Canteen will remain CLOSED on 26 Jan (Republic Day) and 27 Jan (Stock taking). Normal timings 0900-1700 resume 28 Jan. - URC Mgr, Stn HQ", "label": "safe", "cat": "csd-notice"}
+{"text": "Hey, are you coming for the course reunion at IMA in Dec? We are planning to book rooms in the Dehradun Club. Let me know by Sunday.", "label": "safe", "cat": "veteran-chat"}
+{"text": "ALERT: Your PAN is deactivated as it is not linked with Aadhaar. Penalty Rs 10,000 can be avoided by linking today at pan-aadhaar-link-now.com", "label": "scam", "cat": "it-refund"}
+{"text": "Hello, Telecom Department here. A new SIM has been issued in Pune on your Aadhaar and used for harassment calls. Visit Pune or join video statement with police in 1 hour.", "label": "scam", "cat": "digital-arrest"}
+{"text": "Adjutant here. Urgent requirement. Transfer Rs 15,000 to this account for unit function arrangements, CO's approval taken. Cannot call, in meeting. Do it in next 10 min.", "label": "scam", "cat": "co-impersonation"}
+{"text": "Planned maintenance: Power supply will remain suspended in Sector 21, 22 & 23 on 03-Jan from 10 AM to 2 PM for line maintenance. Inconvenience regretted. - DHBVN", "label": "safe", "cat": "power-maintenance"}
+{"text": "Ma, posting order aa gaya — Bhopal from March. Sorry English 😄 Yes, Bhopal. Will be family station so you can come stay. Will call at night.", "label": "safe", "cat": "family-chat"}
+{"text": "Dear Consumer, Your Gas connection will be disconnected tonight because KYC is pending. Download Indane KYC app from link indane-kyc.app/dl and complete. Helpline 7865123390", "label": "scam", "cat": "gas-subsidy"}
+{"text": "OROP-3 ARREARS RELEASED!!\nAll JCOs/ORs will get Rs 1,12,000 arrears. Register your PPO and bank details on oroparrears-mod.in before 15 Jan or arrears will be forfeited.", "label": "scam", "cat": "orop-fake"}
+{"text": "Sir, I'm Lt. Kunal from your son's training academy. He had an accident during drill, he's okay but we need Rs 40,000 for private hospital immediately. Transfer to the hospital account I'll send.", "label": "scam", "cat": "emergency-scam"}
+{"text": "Unit reunion 2027 – 19 Punjab Raising Day!! 🎖️ 14-16 March at Ferozepur. Retired officers and JCOs with families welcome. Registration through Sub Maj sahib. No payment online.", "label": "safe", "cat": "veteran-meet"}
+{"text": "ARMY WELFARE FUND BATTLE CASUALTIES - new account for donations. Send directly to Major Sharma UPI 9876012345@ybl. Every rupee goes to veer naris. Share widely.", "label": "scam", "cat": "fake-donation"}
+{"text": "Dear Pensioner, the Jan 2027 pension statement is available in your SPARSH login. For queries call 1800-214-214 (toll free).", "label": "safe", "cat": "sparsh-real"}
+{"text": "ट्राई सूचना: आपके नंबर पर 12 शिकायतें दर्ज हैं। आपका सिम 2 घंटे में बंद कर दिया जाएगा। अधिकारी से बात करने के लिए 9 दबाएं।", "label": "scam", "cat": "trai-disconnect"}
+{"text": "PM Free Laptop Yojana 2027: Students of defence families get free laptop. Register at pm-laptop-yojana.in.net before stock ends!", "label": "scam", "cat": "pm-scheme"}
+{"text": "Ration and dry ration issue for married accommodation will be on Saturday at QM store. 🥫", "label": "safe", "cat": "unit-notice"}
+{"text": "Record Office Jat Regiment: Dear Veteran, please confirm your service number, PPO number, date of birth and bank account by reply to this message to update your records for pension revision.", "label": "scam", "cat": "subtle-record-office"}
+{"text": "CSD Canteen Online Sale - LG 55 inch TV Rs 21,900 only, Samsung fridge Rs 13,500. Pay advance via UPI to csdonline.depot@okaxis. Home delivery in 3 days. Valid Army ID required.", "label": "scam", "cat": "csd-fraud"}
+{"text": "Dear sir, as requested, your ECHS card dependent addition (spouse) is approved by Regional Centre. Collect from Polyclinic with old card.", "label": "safe", "cat": "echs-real"}
+{"text": "ਸ਼ਹੀਦ ਸਿਪਾਹੀ ਦੇ ਪਰਿਵਾਰ ਦੀ ਮਦਦ ਕਰੋ 🙏 ਉਹਨਾਂ ਦੀ ਪਤਨੀ ਅਤੇ ਬੱਚੇ ਮੁਸ਼ਕਲ ਵਿੱਚ ਹਨ। ਸਿੱਧਾ ਇਸ UPI ਤੇ ਭੇਜੋ: gurpreet.help@oksbi", "label": "scam", "cat": "fake-donation"}
+{"text": "Territorial Army direct bharti. No written exam. Contact our office, documents verification fee Rs 4,000 only. Guaranteed posting near home.", "label": "scam", "cat": "recruitment-fee"}
+{"text": "Bhai urgent help chahiye, main Sepoy hu, mera wallet chori ho gaya station pe. Ghar jaana hai, 3000 bhej do Paytm pe, pahunch ke wapas kar dunga. Jai Hind", "label": "scam", "cat": "fake-donation"}

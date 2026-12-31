@@ -2,7 +2,7 @@
    The shell is precached so the app opens instantly; everything else is warmed in
    the background right after, so the whole app works offline within seconds of the
    first launch. No external service is involved at any point. */
-const CACHE = "shieldforce-v10";
+const CACHE = "shieldforce-v11";
 
 /* What the Home screen needs to open. Kept small so first launch is fast. */
 const SHELL = [
@@ -29,7 +29,7 @@ const SECONDARY = [
   "scheme-detail.html", "reports.html", "more.html", "contact.html", "privacy.html",
   "terms.html", "404.html",
   // screen logic
-  "js/intel.js", "js/analyzer.js", "js/learn.js", "js/sos.js", "js/map.js", "js/quiz.js",
+  "js/intel.js", "js/analyzer.js", "js/scan-ai.js", "js/scan-model.js", "js/learn.js", "js/sos.js", "js/map.js", "js/quiz.js",
   "js/anatomy.js", "js/detection.js", "js/schemes.js", "js/reports.js", "js/more.js",
   "js/contact.js",
   // screen content

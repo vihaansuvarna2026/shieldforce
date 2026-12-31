@@ -1,0 +1,2102 @@
+[
+{
+"p": 0.992,
+"y": 1,
+"hard": false,
+"cat": "bank_kyc",
+"text": "Dear Customer, your SBI YONO account will be suspended today due to pending KYC. Update PAN immediately: http://sbi-yono-kyc.in/upd to avoid blocking."
+},
+{
+"p": 0.951,
+"y": 1,
+"hard": false,
+"cat": "bank_kyc",
+"text": "HDFC Bank: Aapka debit card aaj raat 12 baje block ho jayega. KYC update karne ke liye turant click karein bit.ly/hdfc-kyc-upd"
+},
+{
+"p": 0.699,
+"y": 1,
+"hard": true,
+"cat": "bank_card",
+"text": "Good afternoon sir, this is Rakesh from the card services desk of Axis Bank. We noticed your credit card limit is eligible for enhancement to 3.5 lakh. Kindly share the card number and expiry once so I can process the request from my end."
+},
+{
+"p": 0.948,
+"y": 1,
+"hard": false,
+"cat": "bank_kyc",
+"text": "प्रिय ग्राहक, आपका PNB खाता KYC अपडेट न होने के कारण बंद कर दिया जाएगा। तुरंत लिंक पर क्लिक करें: pnb-kyc-verify.co/in"
+},
+{
+"p": 0.802,
+"y": 1,
+"hard": true,
+"cat": "bank_card",
+"text": "Sir your ICICI reward points 4,850 are expiring on 31st. Our executive will call you from 022-61857743 to help you redeem them as cash in account. Please keep your card handy."
+},
+{
+"p": 0.891,
+"y": 1,
+"hard": false,
+"cat": "bank_kyc",
+"text": "அன்பார்ந்த வாடிக்கையாளரே, உங்கள் Indian Bank கணக்கு இன்று முடக்கப்படும். உடனே KYC புதுப்பிக்கவும்: indbnk-kyc.online"
+},
+{
+"p": 0.652,
+"y": 1,
+"hard": true,
+"cat": "bank_kyc",
+"text": "Hello, I am calling from SBI regarding the Defence Salary Package upgrade for your account. Please reply with your full name, date of birth and the last 4 digits of your card so I can verify you are the account holder."
+},
+{
+"p": 0.859,
+"y": 1,
+"hard": false,
+"cat": "upi",
+"text": "Congratulations! You have received ₹5,000 cashback from PhonePe. Enter your UPI PIN to receive the amount in your account. Request ID PP8834."
+},
+{
+"p": 0.416,
+"y": 1,
+"hard": true,
+"cat": "upi",
+"text": "Bhaiya galti se aapke number pe 2000 ka payment chala gaya, maine Google Pay pe ek request bheji hai, please approve kar do, bachon ki fees ke paise the 🙏"
+},
+{
+"p": 0.728,
+"y": 1,
+"hard": false,
+"cat": "upi",
+"text": "Hi sir, I'm buying the sofa you listed. I have sent a request of ₹4,500 on your GPay, just accept it and the amount will come to you. Please check."
+},
+{
+"p": 0.922,
+"y": 1,
+"hard": false,
+"cat": "upi",
+"text": "আপনার Paytm ওয়ালেটে ₹10,000 পুরস্কার জমা হয়েছে। টাকা পেতে এখনই UPI PIN দিন: paytm-reward.in/claim"
+},
+{
+"p": 0.938,
+"y": 1,
+"hard": false,
+"cat": "upi",
+"text": "Sir I sent 15000 to your number by mistake instead of my brother. Screenshot attached. Kindly return to 9817263540@ybl, I'm a student and this was my hostel fee."
+},
+{
+"p": 0.993,
+"y": 1,
+"hard": false,
+"cat": "upi",
+"text": "Aapke UPI ID par ₹1 ka verification payment karein aur ₹999 cashback paayein. Offer sirf aaj ke liye. bhim-cashback.co.in"
+},
+{
+"p": 0.545,
+"y": 1,
+"hard": true,
+"cat": "upi",
+"text": "नमस्कार, मी OLX वरून तुमची बाईक घेतोय. मी तुम्हाला QR कोड पाठवला आहे, तो स्कॅन करून ₹1 टाका म्हणजे पूर्ण पैसे तुमच्या खात्यात येतील."
+},
+{
+"p": 0.969,
+"y": 1,
+"hard": false,
+"cat": "loan_app",
+"text": "Pre-approved instant loan ₹2,00,000 at 0% interest! No CIBIL check. Pay processing fee ₹1,499 and get money in 10 minutes. Download: rupeefast-loan.apk"
+},
+{
+"p": 0.568,
+"y": 1,
+"hard": false,
+"cat": "loan_app",
+"text": "Tumne loan time pe nahi chukaya. Aaj sham tak 8,400 nahi diye to tumhari photo morph karke tumhare saare contacts ko bhej denge. Last warning."
+},
+{
+"p": 0.878,
+"y": 1,
+"hard": false,
+"cat": "loan_app",
+"text": "Hello, your loan application with KreditMitra has been approved for ₹75,000. To release funds, a refundable insurance amount of ₹3,250 must be deposited first. Account details will be shared on WhatsApp."
+},
+{
+"p": 0.929,
+"y": 1,
+"hard": false,
+"cat": "loan_app",
+"text": "మీకు ₹3,00,000 ప్రీ-అప్రూవ్డ్ లోన్ మంజూరైంది. ప్రాసెసింగ్ ఫీజు ₹999 చెల్లించి వెంటనే పొందండి: easyloan-te.in"
+},
+{
+"p": 0.923,
+"y": 1,
+"hard": true,
+"cat": "loan_app",
+"text": "Dear sir, as an ex-serviceman you are eligible for our special defence personnel loan scheme with no documents. Kindly WhatsApp your Aadhaar front and back and a cancelled cheque to start the file."
+},
+{
+"p": 0.75,
+"y": 1,
+"hard": false,
+"cat": "loan_app",
+"text": "Sir aapke name pe ek loan reference diya gaya hai Ramesh Kumar ne. Unka EMI pending hai, aap guarantor ho. Aaj hi settle kar lijiye nahi to aapka naam bhi report hoga."
+},
+{
+"p": 0.719,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "This is Mumbai Cyber Crime Branch. A parcel with MDMA was booked under your Aadhaar. You are under digital arrest. Stay on video call and do not inform family. Case ID MH/NCB/2291."
+},
+{
+"p": 0.851,
+"y": 1,
+"hard": true,
+"cat": "digital_arrest",
+"text": "Namaste, I am Inspector Vikas Sharma, CBI Delhi. Your mobile number has come up in a money laundering investigation. Please remain available for a video statement at 4 pm and keep this confidential until your name is cleared."
+},
+{
+"p": 0.441,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "आपके आधार कार्ड से जुड़ा बैंक खाता मनी लॉन्ड्रिंग में पाया गया है। आपके खिलाफ गिरफ्तारी वारंट जारी है। तुरंत वीडियो कॉल पर आएं वरना पुलिस घर आएगी।"
+},
+{
+"p": 0.198,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "Sir, for the verification of your funds, the RBI requires you to transfer the balance to a secure supervision account temporarily. It will be returned within 24 hours after the inquiry. The account details have been shared by the officer."
+},
+{
+"p": 0.584,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "Aapke bete ko Delhi Police ne pakda hai, ek ladki ke saath galat case mein. SHO sahab se baat karwa raha hoon, aap kisi ko mat batana, matter yahin settle ho jayega."
+},
+{
+"p": 0.661,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "TRAI & Enforcement Directorate notice: Illegal transactions detected on your account. Press 9 to speak to the investigating officer or face arrest within 2 hours."
+},
+{
+"p": 0.355,
+"y": 1,
+"hard": true,
+"cat": "digital_arrest",
+"text": "السلام علیکم، میں کسٹمز آفس سے بات کر رہا ہوں۔ آپ کے نام پر ایک بین الاقوامی پارسل روکا گیا ہے جس میں پاسپورٹ اور نقدی ہے۔ براہِ کرم اس نمبر پر کال کریں تاکہ معاملہ صاف ہو سکے۔"
+},
+{
+"p": 0.967,
+"y": 1,
+"hard": false,
+"cat": "telecom",
+"text": "Your Airtel SIM will be deactivated in 2 hours as per DoT order. Your eKYC is incomplete. Call 7739201846 immediately to reverify."
+},
+{
+"p": 0.928,
+"y": 1,
+"hard": false,
+"cat": "telecom",
+"text": "Jio: Aapka number 24 ghante mein band ho jayega kyunki is number se illegal activity hui hai. Press 9 for customer care."
+},
+{
+"p": 0.906,
+"y": 1,
+"hard": true,
+"cat": "telecom",
+"text": "Hello sir, we are upgrading your SIM to 5G free of cost. You will receive a message from your operator, kindly forward that message to this number so the upgrade can be completed."
+},
+{
+"p": 0.779,
+"y": 1,
+"hard": false,
+"cat": "telecom",
+"text": "ನಿಮ್ಮ BSNL ಸಿಮ್ KYC ಅವಧಿ ಮುಗಿದಿದೆ. 24 ಗಂಟೆಗಳಲ್ಲಿ ಸಿಮ್ ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ. ಈಗಲೇ ಕರೆ ಮಾಡಿ 8812093476"
+},
+{
+"p": 0.87,
+"y": 1,
+"hard": true,
+"cat": "telecom",
+"text": "Dear customer, to keep your number active under the new DoT rules, please dial *401*9876012345# from your phone. This links your number with the verification centre."
+},
+{
+"p": 0.369,
+"y": 1,
+"hard": true,
+"cat": "telecom",
+"text": "નમસ્તે, Vi કંપનીમાંથી બોલું છું. તમારા નંબર પર eSIM અપગ્રેડ બાકી છે. કૃપા કરીને તમારું રજિસ્ટર્ડ ઈમેલ આઈડી અને આધાર નંબર જણાવો."
+},
+{
+"p": 0.947,
+"y": 1,
+"hard": false,
+"cat": "electricity",
+"text": "Dear consumer, your electricity power will be disconnected tonight at 9.30 PM because your previous month bill was not updated. Please contact our electricity officer 8250419637 immediately."
+},
+{
+"p": 0.769,
+"y": 1,
+"hard": false,
+"cat": "electricity",
+"text": "Priya upbhokta aapka bijli connection aaj raat 9:30 baje kaat diya jayega. Bill update nahi hua hai. Turant sampark karein 9065318274"
+},
+{
+"p": 0.807,
+"y": 1,
+"hard": false,
+"cat": "electricity",
+"text": "প্রিয় গ্রাহক, আপনার বিদ্যুৎ সংযোগ আজ রাতে বিচ্ছিন্ন করা হবে কারণ আগের মাসের বিল আপডেট হয়নি। অবিলম্বে যোগাযোগ করুন 7031928465"
+},
+{
+"p": 0.787,
+"y": 1,
+"hard": true,
+"cat": "electricity",
+"text": "Namaskar, this is from MSEDCL billing section. Your meter reading shows a mismatch with last payment. Kindly call back at 9172604851 at your convenience to reconcile it before next cycle."
+},
+{
+"p": 0.625,
+"y": 1,
+"hard": true,
+"cat": "electricity",
+"text": "നമസ്കാരം, KSEB ബില്ലിംഗ് വിഭാഗത്തിൽ നിന്നാണ്. താങ്കളുടെ കഴിഞ്ഞ ബിൽ പേയ്‌മെന്റ് സിസ്റ്റത്തിൽ കാണുന്നില്ല. ദയവായി ഈ നമ്പറിൽ തിരികെ വിളിക്കുക: 9447120583"
+},
+{
+"p": 0.698,
+"y": 1,
+"hard": false,
+"cat": "electricity",
+"text": "Sir your prepaid smart meter is showing negative balance due to a system migration. Our technician can adjust it if you install the TeamViewer QuickSupport app, he will guide you."
+},
+{
+"p": 0.951,
+"y": 1,
+"hard": false,
+"cat": "challan_fastag",
+"text": "Your vehicle DL3CAF4521 has an unpaid e-challan of ₹2,000. Pay now to avoid court action: https://echallan-parivahan.in.net/pay"
+},
+{
+"p": 0.954,
+"y": 1,
+"hard": false,
+"cat": "challan_fastag",
+"text": "FASTag KYC expired. Your FASTag will be blacklisted today. Update now: fastag-kyc-update.com/nhai"
+},
+{
+"p": 0.892,
+"y": 1,
+"hard": false,
+"cat": "challan_fastag",
+"text": "Aapki gaadi ka traffic challan pending hai. Rs 500 abhi bhare warna licence suspend hoga. Download Parivahan.apk se payment karein."
+},
+{
+"p": 0.386,
+"y": 1,
+"hard": true,
+"cat": "challan_fastag",
+"text": "Traffic Police Pune: Vehicle MH12RT8843 recorded for signal jump at Swargate on 14/12. Fine amount ₹1,000. Reply with owner name and the registered mobile to receive the payment reference."
+},
+{
+"p": 0.733,
+"y": 1,
+"hard": false,
+"cat": "challan_fastag",
+"text": "ਤੁਹਾਡੇ ਵਾਹਨ PB10HK2231 ਦਾ ਚਲਾਨ ਬਕਾਇਆ ਹੈ। ਅੱਜ ਹੀ ਭੁਗਤਾਨ ਕਰੋ ਨਹੀਂ ਤਾਂ ਕੇਸ ਅਦਾਲਤ ਵਿੱਚ ਜਾਵੇਗਾ: vahan-challan.co/pb"
+},
+{
+"p": 0.732,
+"y": 1,
+"hard": false,
+"cat": "challan_fastag",
+"text": "Hello, NHAI FASTag helpdesk here. Your tag balance shows a double deduction at Kherki Daula plaza. To refund ₹340, please share the screen with our agent through the AnyDesk app."
+},
+{
+"p": 0.975,
+"y": 1,
+"hard": false,
+"cat": "parcel",
+"text": "India Post: Your package is held at warehouse due to incomplete address. Update within 24 hours: indiapost-redelivery.top/in"
+},
+{
+"p": 0.966,
+"y": 1,
+"hard": false,
+"cat": "parcel",
+"text": "FedEx: Your parcel to Taiwan contains illegal items. Press 1 to speak to customer service officer, else case will be transferred to Mumbai police."
+},
+{
+"p": 0.766,
+"y": 1,
+"hard": true,
+"cat": "parcel",
+"text": "Hi, Delhivery delivery partner this side. I'm outside your gate with your parcel but it needs a code you'll get by SMS for confirmation. Please read it to me so I can mark delivered."
+},
+{
+"p": 0.983,
+"y": 1,
+"hard": false,
+"cat": "parcel",
+"text": "DTDC: Aapka parcel customs mein ruka hai. Rs 49 clearance fees bharo warna return ho jayega. dtdc-track.in/pay"
+},
+{
+"p": 0.878,
+"y": 1,
+"hard": false,
+"cat": "parcel",
+"text": "Hello ma'am, Blue Dart here. A COD package from Meesho is pending at our hub in your name for ₹1,249. If you did not order it, I can cancel it, just tell me the 6 digit number you receive now."
+},
+{
+"p": 0.764,
+"y": 1,
+"hard": true,
+"cat": "parcel",
+"text": "வணக்கம், நான் India Post அலுவலகத்திலிருந்து பேசுகிறேன். உங்கள் பெயரில் ஒரு பார்சல் திரும்ப அனுப்பப்பட உள்ளது. விவரங்களை உறுதிப்படுத்த தயவுசெய்து இந்த எண்ணை அழைக்கவும்: 9940213876"
+},
+{
+"p": 0.981,
+"y": 1,
+"hard": false,
+"cat": "tax_refund",
+"text": "Income Tax Department: You are eligible for a refund of ₹15,490. Submit your account details at incometax-refund-gov.in to receive it within 24 hrs."
+},
+{
+"p": 0.949,
+"y": 1,
+"hard": false,
+"cat": "tax_refund",
+"text": "आयकर विभाग: आपका ₹18,750 का रिफंड स्वीकृत हो गया है। राशि पाने के लिए अपना बैंक खाता विवरण अपडेट करें: itr-refund.in"
+},
+{
+"p": 0.823,
+"y": 1,
+"hard": true,
+"cat": "tax_refund",
+"text": "Dear taxpayer, your ITR for AY 2025-26 has been processed with a refund of ₹12,640. The refund failed due to an account mismatch. Please reply with your account number and IFSC to re-initiate."
+},
+{
+"p": 0.725,
+"y": 1,
+"hard": true,
+"cat": "tax_refund",
+"text": "Respected Sir, this is from the CPC Bengaluru helpdesk. There is a small discrepancy in your Form 16 TDS which is holding your refund. Our officer will call you, please be available with your net banking."
+},
+{
+"p": 0.992,
+"y": 1,
+"hard": false,
+"cat": "tax_refund",
+"text": "GST refund Rs 8,200 aapke PAN pe pending hai. Claim karne ke liye form bhariye: gst-refund-claim.in"
+},
+{
+"p": 0.616,
+"y": 1,
+"hard": true,
+"cat": "tax_refund",
+"text": "నమస్కారం, ఆదాయపు పన్ను శాఖ నుండి. మీ రీఫండ్ ₹9,800 పెండింగ్‌లో ఉంది. ధృవీకరణ కోసం మీ బ్యాంక్ ఖాతా నంబర్ మరియు IFSC కోడ్‌ను ఈ నంబర్‌కు పంపండి."
+},
+{
+"p": 0.947,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "PM Kisan: Your 19th installment ₹2,000 is on hold. Complete eKYC now at pmkisan-ekyc.online or it will be cancelled."
+},
+{
+"p": 0.94,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "PM Free Laptop Yojana 2026: Sabhi students ko free laptop mil raha hai. Registration ke liye abhi click karein: pm-laptop-yojana.in Last date aaj."
+},
+{
+"p": 0.662,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "Namaste, your name has been shortlisted under the Pradhan Mantri Mudra scheme for a ₹5 lakh grant. A one-time stamp duty of ₹2,100 is required before disbursement. Please confirm if you wish to proceed."
+},
+{
+"p": 0.822,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "ପ୍ରଧାନମନ୍ତ୍ରୀ ଯୋଜନାରେ ଆପଣଙ୍କୁ ₹5000 ମିଳିବ। ଏବେ ଏହି ଲିଙ୍କରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ: pmyojana-odisha.in"
+},
+{
+"p": 0.806,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "Sir, Ayushman Bharat card renewal for your family is due. Please send photo of Aadhaar of all members and ₹350 card charge to this number on PhonePe so we can process from the district office."
+},
+{
+"p": 0.984,
+"y": 1,
+"hard": false,
+"cat": "gov_scheme",
+"text": "Govt giving free 3 months recharge to all Indians under Digital India. Click to activate: free-recharge-modi.xyz Share with 10 groups."
+},
+{
+"p": 0.395,
+"y": 1,
+"hard": true,
+"cat": "gov_scheme",
+"text": "नमस्कार, लाडकी बहीण योजनेचा तुमचा हप्ता अडकला आहे. तो चालू करण्यासाठी तुमचा आधार क्रमांक आणि बँक खात्याचा तपशील या नंबरवर पाठवा."
+},
+{
+"p": 0.859,
+"y": 1,
+"hard": true,
+"cat": "gov_scheme",
+"text": "Dear customer, your Indane LPG subsidy of ₹1,872 for the last 6 months is pending due to Aadhaar seeding. Our executive will WhatsApp you a form, please fill and send with a photo of your passbook."
+},
+{
+"p": 0.945,
+"y": 1,
+"hard": false,
+"cat": "pension",
+"text": "SPARSH Alert: Your pension will be stopped from next month as your Life Certificate is not updated. Update now: sparsh-pension-update.in"
+},
+{
+"p": 0.577,
+"y": 1,
+"hard": true,
+"cat": "pension",
+"text": "Jai Hind sir. I am calling from the PCDA (Pensions) Prayagraj office. Your OROP-III arrears of ₹1,86,400 have been sanctioned. For credit, kindly confirm your PPO number, bank account and the registered mobile."
+},
+{
+"p": 0.907,
+"y": 1,
+"hard": false,
+"cat": "pension",
+"text": "OROP arrears aapke account mein aane wale hain. Release ke liye Rs 2,500 processing fee iss UPI pe bhejein: pcda.arrears@okaxis"
+},
+{
+"p": 0.671,
+"y": 1,
+"hard": true,
+"cat": "pension",
+"text": "Respected Veteran, as part of SPARSH digital verification, a DPDO representative will visit or call you this week. Please keep your PPO, Aadhaar and pension bank passbook ready and share the details when asked."
+},
+{
+"p": 0.902,
+"y": 1,
+"hard": true,
+"cat": "pension",
+"text": "जय हिंद साहब, मैं डिफेंस अकाउंट्स से बोल रहा हूँ। आपकी पेंशन में पिछले 3 साल का गलत भुगतान हुआ है, ₹42,000 की रिकवरी बनती है। मामला बंद करने के लिए कृपया इस नंबर पर वापस कॉल करें।"
+},
+{
+"p": 0.615,
+"y": 1,
+"hard": false,
+"cat": "pension",
+"text": "Dear Pensioner, your Jeevan Pramaan has failed. Pension suspended. Download the SPARSH Verify APK and complete face authentication within 24 hrs."
+},
+{
+"p": 0.616,
+"y": 1,
+"hard": false,
+"cat": "pension",
+"text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮੈਂ ਜ਼ਿਲ੍ਹਾ ਸੈਨਿਕ ਬੋਰਡ ਤੋਂ ਬੋਲ ਰਿਹਾ ਹਾਂ। ਤੁਹਾਡੀ ਵਿਧਵਾ ਪੈਨਸ਼ਨ ਵਿੱਚ ਵਾਧਾ ਮਨਜ਼ੂਰ ਹੋ ਗਿਆ ਹੈ। ਫ਼ਾਈਲ ਅੱਗੇ ਭੇਜਣ ਲਈ ₹1,500 ਫੀਸ ਇਸ ਨੰਬਰ 'ਤੇ ਭੇਜ ਦਿਓ।"
+},
+{
+"p": 0.788,
+"y": 1,
+"hard": true,
+"cat": "pension",
+"text": "Sir, CSD canteen smart card renewal for veterans is now handled through our cell. Please send a photo of your ESM ID card, PPO and the card number. Renewal will be couriered within a week."
+},
+{
+"p": 0.895,
+"y": 1,
+"hard": true,
+"cat": "army_impersonation",
+"text": "Hello, I am Capt. Arjun Singh posted at Army Cantt, Ambala. I saw your 2BHK on MagicBricks. I'm getting transferred, so will take it for 11 months. Our payments go through the Army account, I'll first send ₹1 to check your account then the advance."
+},
+{
+"p": 0.825,
+"y": 1,
+"hard": false,
+"cat": "army_impersonation",
+"text": "Main CISF mein hoon, transfer ho gaya hai isliye Activa 2021 model sirf 18,000 mein de raha hoon. Gaadi army parcel se aayegi, aapko bas 3,500 courier charge dena hai. ID card bhej raha hoon."
+},
+{
+"p": 0.698,
+"y": 1,
+"hard": true,
+"cat": "army_impersonation",
+"text": "Good morning madam. This is Havildar Prakash from 14 Rajput, we need to order tiffin for 40 jawans for next 15 days from your kitchen. Our accounts officer will call you to make advance payment. Please keep your GPay ready."
+},
+{
+"p": 0.92,
+"y": 1,
+"hard": false,
+"cat": "army_impersonation",
+"text": "Sir I am Subedar from Jaipur Military Station. We want to give your coaching centre an order for 25 students' training. Army rules say vendor must first do a reverse transaction of ₹5,000 to verify. Amount will be returned double."
+},
+{
+"p": 0.987,
+"y": 1,
+"hard": false,
+"cat": "army_impersonation",
+"text": "Army Officer selling Royal Enfield Classic 350 (2022) at ₹45,000 only due to urgent posting. Delivery through Army courier. Pay token ₹5,000 to book. Contact 8094671523"
+},
+{
+"p": 0.399,
+"y": 1,
+"hard": true,
+"cat": "army_impersonation",
+"text": "வணக்கம், நான் இந்திய ராணுவத்தில் வேலை செய்கிறேன். உங்கள் கடையிலிருந்து 30 பேருக்கு மருந்துகள் வாங்க வேண்டும். எங்கள் கணக்கு அதிகாரி உங்களுக்கு அழைப்பார், அவர் சொல்வதை பின்பற்றுங்கள்."
+},
+{
+"p": 0.433,
+"y": 1,
+"hard": true,
+"cat": "army_impersonation",
+"text": "Namaste doctor sahab, I am Major Rohit, posted at MH Delhi Cantt. Need to book a full health check-up for my team of 12 soldiers at your clinic. Army pays only by card, my accounts JCO will call to guide you on the merchant process."
+},
+{
+"p": 0.708,
+"y": 1,
+"hard": true,
+"cat": "army_impersonation",
+"text": "Bhai OLX pe jo iPhone 15 dala hai, main lunga. Main army mein hoon, abhi Leh mein posted hoon. Payment ke liye aapko apne GPay se ek code scan karna hoga, phir paise aa jayenge."
+},
+{
+"p": 0.728,
+"y": 1,
+"hard": false,
+"cat": "army_impersonation",
+"text": "Hello, we are from the Army Canteen dealer network. Veterans can now book a Hyundai Creta through CSD at 28% off. Booking amount ₹51,000 is adjustable. Reply with your ESM card no. to reserve a slot."
+},
+{
+"p": 0.943,
+"y": 1,
+"hard": false,
+"cat": "donation",
+"text": "Please donate for Agniveer martyr's family. Every rupee counts. Send to UPI: shaheedparivar@ybl. Forward to all groups. Jai Hind 🇮🇳"
+},
+{
+"p": 0.211,
+"y": 1,
+"hard": true,
+"cat": "donation",
+"text": "Respected sir, we are collecting funds for the family of Naik Suresh who lost his life in the Poonch encounter last week. Officially, the unit fund will take months. Any contribution to his wife's account will help. A/c 50100398271145 IFSC HDFC0001892"
+},
+{
+"p": 0.756,
+"y": 1,
+"hard": false,
+"cat": "donation",
+"text": "आदरणीय, हम 'शहीद सम्मान सेवा ट्रस्ट' से हैं। सैनिकों के अनाथ बच्चों की पढ़ाई के लिए आपकी मदद चाहिए। 80G रसीद मिलेगी। राशि इस UPI पर भेजें: shaheedtrust@paytm"
+},
+{
+"p": 0.977,
+"y": 1,
+"hard": false,
+"cat": "donation",
+"text": "Army Welfare Fund mein Rs 100 donate karo aur Rs 10,000 tak ka reward pao. Modi ji ne shuru kiya hai. Link: armywelfare-donate.in"
+},
+{
+"p": 0.624,
+"y": 1,
+"hard": true,
+"cat": "donation",
+"text": "Dear Veteran, the Kargil Vijay Diwas Committee is publishing a commemorative souvenir with names of all contributors. A minimum of ₹1,100 places your name in it. Kindly reply YES and we will share payment details."
+},
+{
+"p": 0.717,
+"y": 1,
+"hard": true,
+"cat": "donation",
+"text": "নমস্কার, আমরা বন্যাদুর্গত প্রাক্তন সেনা পরিবারের জন্য সাহায্য সংগ্রহ করছি। দয়া করে এই নম্বরে Google Pay করুন: 8017263948। আপনার নাম তালিকায় তোলা হবে।"
+},
+{
+"p": 0.974,
+"y": 1,
+"hard": false,
+"cat": "recruitment",
+"text": "Agniveer Bharti 2026: Direct selection without exam! Pay ₹4,500 registration to confirm seat. Limited slots. Contact Recruitment Officer 7409218365"
+},
+{
+"p": 0.371,
+"y": 1,
+"hard": false,
+"cat": "recruitment",
+"text": "Congratulations, your son's name has been listed in the provisional merit list for Territorial Army clerk post. To issue the joining letter, the medical and verification fee of ₹18,000 is to be deposited before 10 January."
+},
+{
+"p": 0.898,
+"y": 1,
+"hard": false,
+"cat": "recruitment",
+"text": "भारतीय सेना भर्ती: बिना परीक्षा सीधी भर्ती। ₹5000 जमा करके अपनी सीट पक्की करें। संपर्क करें: 9354027816"
+},
+{
+"p": 0.525,
+"y": 1,
+"hard": true,
+"cat": "recruitment",
+"text": "Uncle ji namaste, main ARO office mein hoon. Aapke bete ka physical clear ho gaya hai par medical mein thoda issue hai. Main 'adjust' karwa sakta hoon, aap ek baar milne aao, baat karte hain."
+},
+{
+"p": 0.961,
+"y": 1,
+"hard": false,
+"cat": "recruitment",
+"text": "Railway Group D vacancy. Selection guaranteed through quota. Pay ₹25,000 now, balance after joining. WhatsApp 8650193724"
+},
+{
+"p": 0.499,
+"y": 1,
+"hard": false,
+"cat": "recruitment",
+"text": "താങ്കളുടെ മകന് DRDOയിൽ ടെക്നീഷ്യൻ ജോലിക്ക് തിരഞ്ഞെടുക്കപ്പെട്ടു. ഓഫർ ലെറ്റർ ലഭിക്കാൻ ട്രെയിനിംഗ് കിറ്റിനായി ₹12,000 അടയ്ക്കണം."
+},
+{
+"p": 0.982,
+"y": 1,
+"hard": false,
+"cat": "job_task",
+"text": "Earn ₹3,000-₹8,000 daily from home! Just like YouTube videos and get paid. Join Telegram: t.me/earnwithlike2026"
+},
+{
+"p": 0.825,
+"y": 1,
+"hard": true,
+"cat": "job_task",
+"text": "Hi, I'm Priya from Naukri Talent. Your profile was shortlisted for a part-time remote role, 30-60 min per day, ₹2,000-5,000 daily. Are you interested? Reply 1 to know more."
+},
+{
+"p": 0.873,
+"y": 1,
+"hard": false,
+"cat": "job_task",
+"text": "Hello sir, aapne kal jo 3 tasks complete kiye uska Rs 450 commission aapke account mein aa gaya hoga. Aaj ka prepaid task Rs 5,000 ka hai jisme 30% return milega. Mentor ko message kar dijiye."
+},
+{
+"p": 0.961,
+"y": 1,
+"hard": false,
+"cat": "job_task",
+"text": "Amazon work from home job! Daily Rs 5000 kamaye. Sirf rating dena hai. Registration fee Rs 199. Abhi WhatsApp karein wa.me/918723904516"
+},
+{
+"p": 0.906,
+"y": 1,
+"hard": true,
+"cat": "job_task",
+"text": "Dear candidate, we came across your resume. Our hotel chain in Dubai is hiring security supervisors, preference to ex-servicemen. Salary AED 4,500 + accommodation. Please send passport copy and visa processing amount will be shared after interview."
+},
+{
+"p": 0.901,
+"y": 1,
+"hard": false,
+"cat": "job_task",
+"text": "ઘરે બેઠા રોજના ₹5000 કમાઓ! ફક્ત Google Maps પર રિવ્યુ આપો. હમણાં જ જોડાઓ: t.me/gujarat_earn"
+},
+{
+"p": 0.676,
+"y": 1,
+"hard": true,
+"cat": "job_task",
+"text": "Hey! Thanks for joining the group. As a welcome bonus, you can do 3 free tasks today and keep ₹150. Just follow the hotels I send and send me screenshots. 😊"
+},
+{
+"p": 0.935,
+"y": 1,
+"hard": false,
+"cat": "investment",
+"text": "Join our VIP stock group! Get 300% returns in 1 month with insider tips from SEBI registered analyst. Limited seats: t.me/stockking_vip"
+},
+{
+"p": 0.451,
+"y": 1,
+"hard": true,
+"cat": "investment",
+"text": "Good evening! I'm Ananya, assistant to Prof. Rajiv Mehta. Today's free stock analysis has been shared in the group. Many members booked 18% this week. Professor will open institutional account access to members on Monday."
+},
+{
+"p": 0.861,
+"y": 1,
+"hard": false,
+"cat": "investment",
+"text": "Sir aapka IPO allotment institutional quota mein ho gaya hai, 2,000 shares. Allotment confirm karne ke liye app mein Rs 1.2 lakh deposit kar dijiye aaj sham tak."
+},
+{
+"p": 0.951,
+"y": 1,
+"hard": false,
+"cat": "investment",
+"text": "सिर्फ ₹10,000 लगाओ और 30 दिन में ₹1,00,000 पाओ। गारंटीड रिटर्न। अभी जुड़ें: wa.me/917650981234"
+},
+{
+"p": 0.884,
+"y": 1,
+"hard": false,
+"cat": "investment",
+"text": "Dear member, your withdrawal of ₹4,62,000 is approved but held because of tax compliance. Please clear 10% income tax ₹46,200 to release the funds to your bank."
+},
+{
+"p": 0.181,
+"y": 1,
+"hard": true,
+"cat": "investment",
+"text": "Bhai, I've been making steady 4-5% weekly with this crypto arbitrage fund my senior from the unit introduced. They even show you the live dashboard. I can add you if you want, minimum is 25k."
+},
+{
+"p": 0.723,
+"y": 1,
+"hard": false,
+"cat": "investment",
+"text": "ಕ್ರಿಪ್ಟೋ ಹೂಡಿಕೆಯಲ್ಲಿ ದಿನಕ್ಕೆ 10% ಲಾಭ ಗ್ಯಾರಂಟಿ! ಈಗಲೇ ನಮ್ಮ ಗುಂಪಿಗೆ ಸೇರಿ: t.me/kannada_crypto_pro"
+},
+{
+"p": 0.748,
+"y": 1,
+"hard": true,
+"cat": "investment",
+"text": "Welcome to Morgan Stanley India Elite Club 📈. Please download the institutional app our assistant will send you privately. Normal apps like Zerodha do not get these bulk allotments."
+},
+{
+"p": 0.984,
+"y": 1,
+"hard": false,
+"cat": "lottery",
+"text": "Congratulations! Your number won ₹25,00,000 in KBC Lucky Draw 2026. Contact Rana Pratap Singh on WhatsApp 9038271645 to claim. Lottery No. KBC7712."
+},
+{
+"p": 0.936,
+"y": 1,
+"hard": false,
+"cat": "lottery",
+"text": "Badhai ho! Aapka mobile number Jio lucky draw mein select hua hai. Prize: Tata Nexon. Registration fee Rs 12,500 bhar ke claim karein."
+},
+{
+"p": 0.739,
+"y": 1,
+"hard": true,
+"cat": "lottery",
+"text": "Dear Customer, as part of Flipkart's anniversary celebration, you have been selected for a complimentary gift hamper. Kindly reply with your delivery address and a convenient time; a nominal shipping charge applies."
+},
+{
+"p": 0.92,
+"y": 1,
+"hard": false,
+"cat": "lottery",
+"text": "வாழ்த்துக்கள்! நீங்கள் ₹10 லட்சம் லாட்டரி வென்றுள்ளீர்கள். பரிசைப் பெற ₹5,000 வரி செலுத்தவும். தொடர்புக்கு: 9087612345"
+},
+{
+"p": 0.515,
+"y": 1,
+"hard": true,
+"cat": "lottery",
+"text": "Hello sir, this is from the Indian Oil customer appreciation team. Your name came up in the monthly fuel loyalty draw for a 32-inch LED TV. Our logistics team will contact you for delivery charges and address."
+},
+{
+"p": 0.609,
+"y": 1,
+"hard": false,
+"cat": "lottery",
+"text": "مبارک ہو! آپ نے 25 لاکھ روپے کا انعام جیتا ہے۔ انعام حاصل کرنے کے لیے فوری طور پر رجسٹریشن فیس جمع کریں۔ رابطہ: 9123456781"
+},
+{
+"p": 0.249,
+"y": 1,
+"hard": true,
+"cat": "romance",
+"text": "Hi, sorry, I think I saved the wrong number. Is this Rahul? I met him at the Lucknow wedding last week 😅"
+},
+{
+"p": 0.723,
+"y": 1,
+"hard": false,
+"cat": "romance",
+"text": "Good morning dear ☀️ I dreamt about you last night. My shipment from London is finally cleared and the gift box is with customs in Delhi. They are asking ₹38,000 duty, I will pay you back as soon as I land, my love."
+},
+{
+"p": 0.697,
+"y": 1,
+"hard": true,
+"cat": "romance",
+"text": "Aapki profile Jeevansathi pe dekhi, bahut achhi lagi. Main US Army mein doctor hoon, Syria mein posted hoon. Kya hum WhatsApp pe baat kar sakte hain? Main jaldi India aana chahta hoon."
+},
+{
+"p": 0.937,
+"y": 1,
+"hard": true,
+"cat": "romance",
+"text": "Hello sir, I am Neha, I work in a jewellery export firm in Hong Kong. We met in the investment group. I feel very comfortable talking to you, you are so different from other men. Can I share something about my uncle's gold platform?"
+},
+{
+"p": 0.522,
+"y": 1,
+"hard": true,
+"cat": "romance",
+"text": "नमस्ते, आपका नंबर मेरे मोबाइल में 'विनोद सर' नाम से सेव था। शायद गलत हो गया। वैसे आप कहाँ से हैं? बात करके अच्छा लगा 😊"
+},
+{
+"p": 0.808,
+"y": 1,
+"hard": false,
+"cat": "romance",
+"text": "My sweet, the bank in Dubai says they need a local Indian account to transfer my inheritance. You're the only person I trust. I just need you to receive it and send back a small fee for the clearance."
+},
+{
+"p": 0.699,
+"y": 1,
+"hard": false,
+"cat": "sextortion",
+"text": "We have recorded your video call. If you don't pay ₹50,000 within 2 hours, the video will be uploaded on YouTube and sent to all your Facebook friends and your unit."
+},
+{
+"p": 0.865,
+"y": 1,
+"hard": false,
+"cat": "sextortion",
+"text": "Tumhara video humare paas hai. 30 minute mein 25,000 bhejo nahi to tumhare ghar walon aur commanding officer ko bhej denge. Police complaint ki to aur bura hoga."
+},
+{
+"p": 0.851,
+"y": 1,
+"hard": false,
+"cat": "sextortion",
+"text": "I'm Inspector Rajiv from Delhi Cyber Cell. A girl has filed complaint that you were on an obscene video call with her and she has attempted suicide. To close the FIR quietly, you need to speak to her family. Call me back."
+},
+{
+"p": 0.632,
+"y": 1,
+"hard": false,
+"cat": "sextortion",
+"text": "आपका आपत्तिजनक वीडियो हमारे पास है। अगर ₹20,000 नहीं भेजे तो यूट्यूब पर डाल देंगे और आपके सब रिश्तेदारों को भेज देंगे।"
+},
+{
+"p": 0.772,
+"y": 1,
+"hard": true,
+"cat": "sextortion",
+"text": "Hey handsome 😘 I'm Riya from Pune, saw your profile on Facebook. I'm lonely tonight, can we do a video call on WhatsApp? Just 5 mins."
+},
+{
+"p": 0.854,
+"y": 1,
+"hard": true,
+"cat": "family_emergency",
+"text": "Hi Mom, this is my new number, my phone fell in water. Can you save this one? Also I need to pay a bill today and my bank app isn't working on the new phone, can you send 18,500 to this account, I'll return tonight."
+},
+{
+"p": 0.75,
+"y": 1,
+"hard": false,
+"cat": "family_emergency",
+"text": "Papa main hoon, naya number hai. Ek dost ka accident ho gaya hai hospital mein hain, 20 hazaar deposit karna hai. Mummy ko mat batana abhi, tension le lengi. Is number pe GPay kar do."
+},
+{
+"p": 0.531,
+"y": 1,
+"hard": true,
+"cat": "family_emergency",
+"text": "Uncle, this is Ankit, Sharma ji's son from your colony. Papa's card isn't working at the hospital in Gurgaon and they're asking for ₹30,000 for admission. He told me to message you. Can you send to this UPI? I'll get it back by evening."
+},
+{
+"p": 0.401,
+"y": 1,
+"hard": true,
+"cat": "family_emergency",
+"text": "মা, আমি নতুন নম্বর থেকে লিখছি। পুরনো ফোন হারিয়ে গেছে। একটা পেমেন্ট করতে হবে, ১৫,০০০ টাকা এই নম্বরে পাঠাতে পারবে? সন্ধ্যায় ফেরত দেব।"
+},
+{
+"p": 0.93,
+"y": 1,
+"hard": false,
+"cat": "family_emergency",
+"text": "URGENT: Your son has met with an accident near Pathankot. He is in critical condition at City Hospital. Send ₹45,000 immediately for surgery to this number. Dr. Mehra."
+},
+{
+"p": 0.457,
+"y": 1,
+"hard": true,
+"cat": "family_emergency",
+"text": "అమ్మా, ఇది నా కొత్త నెంబర్. పాత ఫోన్ పాడైపోయింది. ఈ నెంబర్ సేవ్ చేసుకో. ఒక చిన్న సహాయం కావాలి, తర్వాత కాల్ చేస్తా."
+},
+{
+"p": 0.933,
+"y": 1,
+"hard": false,
+"cat": "family_emergency",
+"text": "Sir, I am Lt Col Mehta's PA. Sir is in a meeting and can't call. He needs you to buy 5 Amazon gift cards of ₹10,000 each for a farewell function and send the codes here. Will reimburse today."
+},
+{
+"p": 0.634,
+"y": 1,
+"hard": false,
+"cat": "tech_support",
+"text": "Microsoft Security Alert: Your computer is infected with Trojan virus. Your bank data is at risk. Call Windows Support toll free 1800-419-3826 immediately. Do not shut down."
+},
+{
+"p": 0.812,
+"y": 1,
+"hard": false,
+"cat": "tech_support",
+"text": "Hello, I'm calling from the Paytm merchant support team. Your soundbox has a pending firmware update which is causing failed payments. Please install the RustDesk app so our engineer can update it remotely."
+},
+{
+"p": 0.838,
+"y": 1,
+"hard": true,
+"cat": "tech_support",
+"text": "Hi, this is Amit from Jio Fiber technical team. Your router needs a security patch after last night's outage. I'll send you a small app called 'Fiber Care' on WhatsApp, please install it and allow all permissions."
+},
+{
+"p": 0.716,
+"y": 1,
+"hard": false,
+"cat": "tech_support",
+"text": "चेतावनी! आपके फोन में वायरस पाया गया है। आपका बैंक डेटा खतरे में है। तुरंत यह ऐप डाउनलोड करें: phone-cleaner-pro.apk"
+},
+{
+"p": 0.715,
+"y": 1,
+"hard": true,
+"cat": "tech_support",
+"text": "Dear user, we noticed your Google account storage sync is failing. A Google technician has been assigned to you. Please reply with a good time for a quick screen-share session."
+},
+{
+"p": 0.945,
+"y": 1,
+"hard": true,
+"cat": "account_recovery",
+"text": "Hey bro, I accidentally sent my WhatsApp code to your number. Can you please send me the 6-digit number you just got? It's for my new phone."
+},
+{
+"p": 0.964,
+"y": 1,
+"hard": false,
+"cat": "account_recovery",
+"text": "Instagram: Your account will be deleted within 24 hours for copyright violation. Verify now: instagram-appeal-center.com/verify"
+},
+{
+"p": 0.903,
+"y": 1,
+"hard": true,
+"cat": "account_recovery",
+"text": "Sir aapke WhatsApp pe policy violation ki report aayi hai. Account verify karne ke liye ek SMS aayega, wo code bata dijiye, main WhatsApp support team se hoon."
+},
+{
+"p": 0.502,
+"y": 1,
+"hard": true,
+"cat": "account_recovery",
+"text": "अरे, चुकून माझा व्हॉट्सॲप कोड तुझ्या नंबरवर आला आहे. प्लीज आत्ता आलेला ६ अंकी नंबर पाठव ना."
+},
+{
+"p": 0.907,
+"y": 1,
+"hard": true,
+"cat": "account_recovery",
+"text": "Hi, this is Facebook support. Someone tried to log in to your account from Lagos. To secure it, please reply with the confirmation number we just sent to your phone."
+},
+{
+"p": 0.72,
+"y": 1,
+"hard": true,
+"cat": "rent_property",
+"text": "Hi, I'm interested in the 2BHK in Sector 50. I'm currently in Bangalore for work, so can't visit. I can pay 2 months advance today if you share your bank details and Aadhaar copy for the rent agreement."
+},
+{
+"p": 0.718,
+"y": 1,
+"hard": false,
+"cat": "rent_property",
+"text": "Flat for rent in Powai, 1BHK fully furnished, ₹14,000/month. Owner is abroad, keys will be couriered after you pay the security deposit of ₹28,000. Photos attached. Contact Mr. D'Souza."
+},
+{
+"p": 0.689,
+"y": 1,
+"hard": false,
+"cat": "rent_property",
+"text": "Owner direct: 2BHK Noida Sec 62 sirf 9000 rent. Visit se pehle token amount 5000 bhejna zaruri hai warna flat kisi aur ko de denge. Aaj hi decide karo."
+},
+{
+"p": 0.254,
+"y": 1,
+"hard": true,
+"cat": "rent_property",
+"text": "Namaste. We are a real estate consultancy in Dwarka. Your plot no. 214 in the DDA land pooling scheme has been identified for compensation enhancement. Kindly send the sale deed copy and bank details for processing."
+},
+{
+"p": 0.946,
+"y": 1,
+"hard": false,
+"cat": "rent_property",
+"text": "சென்னையில் வெறும் ₹5 லட்சத்தில் சொந்த வீடு! அரசு அங்கீகாரம். இன்றே ₹50,000 முன்பணம் செலுத்தி பதிவு செய்யுங்கள்: chennai-homes-offer.in"
+},
+{
+"p": 0.667,
+"y": 1,
+"hard": false,
+"cat": "insurance",
+"text": "Sir, your LIC policy no. 4839xxxx27 has matured and a bonus of ₹1,48,000 is unclaimed. As per IRDA new rules, the bonus will be transferred after a GST deposit of ₹7,400. I'm from the claims desk, kindly call me."
+},
+{
+"p": 0.927,
+"y": 1,
+"hard": false,
+"cat": "digital_arrest",
+"text": "Aapke naam se ek SIM card Mumbai mein illegal advertising ke liye use hua hai. 2 ghante mein number band hoga. Mumbai police se baat karne ke liye 9 dabayein."
+},
+{
+"p": 0.024,
+"y": 0,
+"hard": true,
+"cat": "bank_otp",
+"text": "752913 is your OTP for transaction of INR 2,450.00 at AMAZON PAY on HDFC Bank card XX4421. Valid for 10 mins. Do not share OTP with anyone. -HDFC Bank"
+},
+{
+"p": 0.045,
+"y": 0,
+"hard": true,
+"cat": "bank_card",
+"text": "Your SBI Debit Card ending 7782 has been blocked as per your request on 30-Dec-26. If not done by you, call 1800 1234. -SBI"
+},
+{
+"p": 0.047,
+"y": 0,
+"hard": true,
+"cat": "bank_txn",
+"text": "Dear Customer, A/c XX3390 will be debited with Rs.2,341.00 towards EMI of loan XX0091 on 05-01-27. Please maintain sufficient balance. -ICICI Bank"
+},
+{
+"p": 0.114,
+"y": 0,
+"hard": true,
+"cat": "bank_kyc",
+"text": "Your KYC is due for periodic update. Please visit your home branch or update through the YONO app/onlinesbi.sbi under 'e-services'. SBI never asks for KYC details over phone or links. -SBI"
+},
+{
+"p": 0.021,
+"y": 0,
+"hard": false,
+"cat": "bank_txn",
+"text": "INR 45,000.00 credited to A/c XX5521 on 31-Dec-26 by NEFT from PCDA PENSION. Avl Bal INR 1,12,430.55. -SBI"
+},
+{
+"p": 0.235,
+"y": 0,
+"hard": true,
+"cat": "bank_txn",
+"text": "आपके खाते XX8812 से ₹5,000 डेबिट किए गए हैं (UPI Ref 4368120934)। यदि यह लेनदेन आपने नहीं किया है, तो तुरंत 1800-180-2222 पर कॉल करें। -PNB"
+},
+{
+"p": 0.155,
+"y": 0,
+"hard": false,
+"cat": "bank_card",
+"text": "Dear Customer, your credit card statement for Dec-26 is generated. Total due: Rs 8,214.60, Min due: Rs 410.00, Due date: 18-Jan-27. -Axis Bank"
+},
+{
+"p": 0.171,
+"y": 0,
+"hard": true,
+"cat": "bank_txn",
+"text": "Alert: Debits on your account XX4410 are temporarily frozen due to a lien marked on a cyber crime complaint (NCRP ref 31512260045821). Please visit your branch with ID proof. -Bank of Baroda"
+},
+{
+"p": 0.443,
+"y": 0,
+"hard": true,
+"cat": "bank_kyc",
+"text": "உங்கள் கணக்கில் KYC புதுப்பிப்பு நிலுவையில் உள்ளது. அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வருகை தரவும். வங்கி ஒருபோதும் OTP அல்லது PIN கேட்காது. -Indian Bank"
+},
+{
+"p": 0.612,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Bhai account number bhej de apna, kal wale dinner ke 1,200 transfer kar deta hoon."
+},
+{
+"p": 0.133,
+"y": 0,
+"hard": false,
+"cat": "upi",
+"text": "You have received Rs.500.00 from RAHUL KUMAR (rahulk@okhdfcbank) on 31-12-26. UPI Ref No 436712091233. -Kotak Bank"
+},
+{
+"p": 0.088,
+"y": 0,
+"hard": true,
+"cat": "upi",
+"text": "Rs.1,499.00 debited from A/c XX2201 for UPI Autopay mandate to NETFLIX. If not you, revoke mandate in your UPI app. -HDFC Bank"
+},
+{
+"p": 0.064,
+"y": 0,
+"hard": false,
+"cat": "upi",
+"text": "Didi maine 2000 bhej diye GPay pe, check karke batana aaya ki nahi"
+},
+{
+"p": 0.436,
+"y": 0,
+"hard": true,
+"cat": "upi",
+"text": "A collect request of Rs 350.00 from SWIGGY has been raised to your UPI ID. Approve only if you initiated this payment. Never enter UPI PIN to receive money. -BHIM"
+},
+{
+"p": 0.253,
+"y": 0,
+"hard": false,
+"cat": "upi",
+"text": "आई, मी तुला ३००० फोनपे केले आहेत. भाजी आणि दूधवाल्याचे पैसे दे."
+},
+{
+"p": 0.16,
+"y": 0,
+"hard": false,
+"cat": "upi",
+"text": "Hey, splitting the cab from airport — your share is ₹340. Sent you a request on GPay, no rush."
+},
+{
+"p": 0.065,
+"y": 0,
+"hard": true,
+"cat": "loan",
+"text": "Dear Customer, your EMI of Rs 6,820 for Personal Loan XX7731 is overdue by 5 days. Kindly pay through the Bajaj Finserv app or website to avoid late charges and impact on credit score. Ignore if already paid."
+},
+{
+"p": 0.109,
+"y": 0,
+"hard": false,
+"cat": "loan",
+"text": "Your home loan interest certificate for FY 2025-26 is now available in the YONO app under Loans. -SBI"
+},
+{
+"p": 0.186,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Yaar 5000 udhaar de sakta hai kya next week tak? Salary late aa rahi hai is baar. Pakka 10 tareekh ko lauta dunga."
+},
+{
+"p": 0.644,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "RBI cautions the public against unauthorised digital lending apps. Check if a lender is registered on rbi.org.in before borrowing. Report harassment at sachet.rbi.org.in. -RBI Kehta Hai"
+},
+{
+"p": 0.254,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "There is NO such thing as 'digital arrest' in Indian law. No police, CBI, ED or customs officer will ever interrogate you on a video call or ask for money. Report such calls to 1930 or cybercrime.gov.in. -I4C, MHA"
+},
+{
+"p": 0.296,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "सावधान! कोई भी पुलिस अधिकारी वीडियो कॉल पर गिरफ्तारी नहीं करता। ऐसे कॉल आने पर तुरंत 1930 पर शिकायत करें। - साइबर दोस्त, गृह मंत्रालय"
+},
+{
+"p": 0.389,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Station HQ advisory: Personnel and families are warned about calls from persons claiming to be Customs/CBI officers about parcels with drugs. These are fraud. Do not transfer money. Inform the Station Cell immediately."
+},
+{
+"p": 0.202,
+"y": 0,
+"hard": false,
+"cat": "police",
+"text": "Your complaint has been registered on the National Cyber Crime Reporting Portal. Acknowledgement No. 31512260045821. Track status at cybercrime.gov.in."
+},
+{
+"p": 0.524,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Dekho papa, ye jo video call pe 'police officer' bolte hain na ki aap digital arrest ho, ye sab fraud hai. Koi aisa call aaye to turant kaat dena aur mujhe phone karna."
+},
+{
+"p": 0.222,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "সতর্কবার্তা: পুলিশ বা সিবিআই কখনও ভিডিও কলে গ্রেপ্তার করে না বা টাকা চায় না। এমন কল এলে 1930 নম্বরে জানান। - কলকাতা পুলিশ"
+},
+{
+"p": 0.314,
+"y": 0,
+"hard": false,
+"cat": "police",
+"text": "Your lost mobile complaint No. 2026/DL/LM/883421 has been registered. Download the report from delhipolice.gov.in using your registered mobile. -Delhi Police"
+},
+{
+"p": 0.597,
+"y": 0,
+"hard": true,
+"cat": "telecom",
+"text": "Dear Customer, as requested, your SIM swap for 98XXXXXX21 is being processed. SMS services will be disabled for 24 hours for security. If you did not request this, call 198 immediately. -Airtel"
+},
+{
+"p": 0.06,
+"y": 0,
+"hard": false,
+"cat": "telecom",
+"text": "Your Jio prepaid plan of Rs 349 expires on 03-Jan-27. Recharge via MyJio app to continue enjoying unlimited 5G."
+},
+{
+"p": 0.258,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Sanchar Saathi: Check how many mobile connections are registered in your name and report the ones you didn't take at sancharsaathi.gov.in. Report suspected fraud calls via 'Chakshu'. -DoT"
+},
+{
+"p": 0.47,
+"y": 0,
+"hard": false,
+"cat": "telecom",
+"text": "ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ Airtel ಬಿಲ್ ₹599 ಜನವರಿ 10 ರೊಳಗೆ ಪಾವತಿಸಬೇಕಾಗಿದೆ. Airtel Thanks ಆ್ಯಪ್ ಮೂಲಕ ಪಾವತಿಸಿ."
+},
+{
+"p": 0.315,
+"y": 0,
+"hard": true,
+"cat": "telecom",
+"text": "Your Vi number will be deactivated on 15-Jan-27 as per your port-out request. UPC 'VI8812' generated. If not requested by you, call 199. -Vi"
+},
+{
+"p": 0.077,
+"y": 0,
+"hard": false,
+"cat": "electricity",
+"text": "Dear Consumer, your BSES bill of Rs 1,842 for CA No 1503XXXX20 is due on 08-Jan-27. Pay via BSES app or bsesdelhi.com. Ignore if paid."
+},
+{
+"p": 0.046,
+"y": 0,
+"hard": false,
+"cat": "electricity",
+"text": "TPDDL: Scheduled power shutdown in Pitampura Block KP on 02-Jan-27 from 10:00 AM to 2:00 PM for maintenance work. Inconvenience regretted."
+},
+{
+"p": 0.801,
+"y": 0,
+"hard": true,
+"cat": "electricity",
+"text": "प्रिय उपभोक्ता, बिल भुगतान न होने के कारण आपका कनेक्शन 10-01-2027 को काटा जा सकता है। कृपया UPPCL ऐप या uppcl.org पर भुगतान करें। बिजली विभाग कभी निजी नंबर से कॉल नहीं करता।"
+},
+{
+"p": 0.058,
+"y": 0,
+"hard": false,
+"cat": "electricity",
+"text": "Bhaiya light ka bill aa gaya hai 2,340 ka, main bhar dungi Paytm se, tum gas wale ko de dena."
+},
+{
+"p": 0.522,
+"y": 0,
+"hard": false,
+"cat": "electricity",
+"text": "પ્રિય ગ્રાહક, તમારું DGVCL વીજ બિલ ₹1,120 તૈયાર છે. છેલ્લી તારીખ 12-01-2027. ઓનલાઈન ચુકવણી માટે DGVCL એપનો ઉપયોગ કરો."
+},
+{
+"p": 0.54,
+"y": 0,
+"hard": true,
+"cat": "challan_fastag",
+"text": "A challan No. DL1234567890 has been issued against vehicle DL8CAB1234 for overspeeding. Amount Rs 2,000. Pay at echallan.parivahan.gov.in. Ignore any other link. -Delhi Traffic Police"
+},
+{
+"p": 0.064,
+"y": 0,
+"hard": false,
+"cat": "challan_fastag",
+"text": "Rs 85.00 deducted from your FASTag (ICICI) for vehicle HR26DK8831 at Kherki Daula Toll Plaza on 31-12-26 09:14. Avl Bal Rs 1,312."
+},
+{
+"p": 0.222,
+"y": 0,
+"hard": true,
+"cat": "challan_fastag",
+"text": "Your FASTag for vehicle MH04GT5521 has been blacklisted due to low balance. Recharge via your issuer bank's app to reactivate. -IDFC FIRST Bank"
+},
+{
+"p": 0.313,
+"y": 0,
+"hard": false,
+"cat": "challan_fastag",
+"text": "ਵੀਰ ਜੀ, ਕੱਲ੍ਹ ਗੱਡੀ ਦੀ ਸਰਵਿਸ ਕਰਵਾਉਣੀ ਹੈ, ਫਾਸਟੈਗ ਵੀ ਰੀਚਾਰਜ ਕਰਵਾ ਦਿਓ।"
+},
+{
+"p": 0.02,
+"y": 0,
+"hard": false,
+"cat": "parcel",
+"text": "Your Amazon order #402-7781123-2201 has been shipped and will arrive by Friday 2 Jan. Track in the Amazon app."
+},
+{
+"p": 0.015,
+"y": 0,
+"hard": true,
+"cat": "parcel",
+"text": "Delhivery: Your package from Myntra is out for delivery. Share OTP 4821 with the delivery agent ONLY at the time of receiving the parcel."
+},
+{
+"p": 0.213,
+"y": 0,
+"hard": true,
+"cat": "parcel",
+"text": "Sir aapka parcel le ke aaya hoon, gate pe khada hoon. Guard ne andar nahi aane diya, neeche aa jaiye please."
+},
+{
+"p": 0.225,
+"y": 0,
+"hard": true,
+"cat": "parcel",
+"text": "നിങ്ങളുടെ Flipkart ഓർഡർ ഇന്ന് ഡെലിവർ ചെയ്യും. ഡെലിവറി സമയത്ത് മാത്രം OTP പങ്കിടുക."
+},
+{
+"p": 0.152,
+"y": 0,
+"hard": false,
+"cat": "parcel",
+"text": "India Post: Speed Post article EK123456789IN could not be delivered as the addressee was not available. It is held at Ambala Cantt HO for 7 days. Collect with ID proof. Track at indiapost.gov.in"
+},
+{
+"p": 0.245,
+"y": 0,
+"hard": true,
+"cat": "tax",
+"text": "Refund of Rs 12,640 for AY 2026-27 has been determined and sent to your pre-validated bank account XX4410. Check status at incometax.gov.in -ITD"
+},
+{
+"p": 0.037,
+"y": 0,
+"hard": false,
+"cat": "tax",
+"text": "Your ITR for AY 2026-27 has been successfully verified. Ack No 5512XXXXXX261226. -Income Tax Department"
+},
+{
+"p": 0.72,
+"y": 0,
+"hard": true,
+"cat": "tax",
+"text": "Mismatch in your reported income for AY 2025-26 identified under AIS. Log in to incometax.gov.in > Pending Actions > Compliance Portal to respond. Do not respond to emails/SMS asking for bank details. -ITD"
+},
+{
+"p": 0.254,
+"y": 0,
+"hard": false,
+"cat": "tax",
+"text": "Bhai CA ne bola hai Form 16 bhej do 31 se pehle, warna ITR late fee lagegi. Tera aaya kya office se?"
+},
+{
+"p": 0.702,
+"y": 0,
+"hard": false,
+"cat": "tax",
+"text": "మీ ఆదాయపు పన్ను రిటర్న్ విజయవంతంగా దాఖలు చేయబడింది. ధృవీకరణ కోసం incometax.gov.in లో లాగిన్ అవ్వండి."
+},
+{
+"p": 0.402,
+"y": 0,
+"hard": true,
+"cat": "gov_scheme",
+"text": "PM-KISAN: ₹2,000 has been credited to your Aadhaar-linked account under the 21st installment. Check status at pmkisan.gov.in. -Dept of Agriculture"
+},
+{
+"p": 0.82,
+"y": 0,
+"hard": false,
+"cat": "gov_scheme",
+"text": "आयुष्मान भारत: आपका आयुष्मान कार्ड बन गया है। इसे beneficiary.nha.gov.in से डाउनलोड करें या नजदीकी CSC केंद्र पर जाएं।"
+},
+{
+"p": 0.38,
+"y": 0,
+"hard": true,
+"cat": "gov_scheme",
+"text": "Dear Beneficiary, your eKYC for PM-KISAN is pending. Complete it only through pmkisan.gov.in, the PM-KISAN app, or at your nearest CSC. No fee is charged. -GoI"
+},
+{
+"p": 0.456,
+"y": 0,
+"hard": false,
+"cat": "gov_scheme",
+"text": "माझी लाडकी बहीण योजना: डिसेंबर महिन्याचा ₹1,500 हप्ता तुमच्या आधार संलग्न बँक खात्यात जमा झाला आहे."
+},
+{
+"p": 0.219,
+"y": 0,
+"hard": true,
+"cat": "gov_scheme",
+"text": "Your Aadhaar was used for authentication on 30-Dec-26 at 11:42 for eKYC by SBI. If not done by you, lock biometrics at myaadhaar.uidai.gov.in. -UIDAI"
+},
+{
+"p": 0.301,
+"y": 0,
+"hard": false,
+"cat": "gov_scheme",
+"text": "ଆପଣଙ୍କ ରାସନ କାର୍ଡରେ ଜାନୁଆରୀ ମାସର ଚାଉଳ ବଣ୍ଟନ 5 ତାରିଖରୁ ଆରମ୍ଭ ହେବ। ନିକଟସ୍ଥ ଦୋକାନରୁ ସଂଗ୍ରହ କରନ୍ତୁ।"
+},
+{
+"p": 0.22,
+"y": 0,
+"hard": true,
+"cat": "pension",
+"text": "SPARSH: Your Annual Identification (Life Certificate) is due by 31-Jan-27. Complete it via the Jeevan Pramaan face app, sparsh.defencepension.gov.in, or your nearest Service Centre. No fee is charged. -PCDA(P) Prayagraj"
+},
+{
+"p": 0.146,
+"y": 0,
+"hard": false,
+"cat": "pension",
+"text": "SPARSH: Pension for the month of Dec-26 of Rs 38,412 credited to account XX5521. Download the pension slip at sparsh.defencepension.gov.in. -DAD"
+},
+{
+"p": 0.116,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "PCDA(P) Advisory: DAD officials never call pensioners asking for bank details, OTP or any payment to release arrears or update records. Report such calls to the SPARSH helpline 1800-180-5325."
+},
+{
+"p": 0.314,
+"y": 0,
+"hard": true,
+"cat": "pension",
+"text": "स्पर्श: आपकी पेंशन में OROP संशोधन लागू हो गया है। संशोधित ePPO स्पर्श पोर्टल पर उपलब्ध है। बकाया राशि अगले महीने के भुगतान के साथ जमा होगी।"
+},
+{
+"p": 0.19,
+"y": 0,
+"hard": false,
+"cat": "pension",
+"text": "Papa aapka life certificate ka time aa gaya hai, Sunday ko CSC pe chalenge, PPO aur Aadhaar nikal ke rakhna."
+},
+{
+"p": 0.153,
+"y": 0,
+"hard": true,
+"cat": "pension",
+"text": "Your pension has been suspended for Jan-27 due to non-completion of Annual Identification. Complete identification via Jeevan Pramaan or at your nearest SPARSH Service Centre for restoration. -SPARSH"
+},
+{
+"p": 0.384,
+"y": 0,
+"hard": false,
+"cat": "pension",
+"text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਜ਼ਿਲ੍ਹਾ ਸੈਨਿਕ ਭਲਾਈ ਦਫ਼ਤਰ ਵਿੱਚ 8 ਜਨਵਰੀ ਨੂੰ ਸਾਬਕਾ ਸੈਨਿਕਾਂ ਲਈ ਪੈਨਸ਼ਨ ਅਦਾਲਤ ਲੱਗੇਗੀ। ਆਪਣਾ PPO ਅਤੇ ਪਛਾਣ ਪੱਤਰ ਨਾਲ ਲਿਆਓ।"
+},
+{
+"p": 0.017,
+"y": 0,
+"hard": false,
+"cat": "pension",
+"text": "ECHS: Your card renewal application ref ECHS/AMB/2026/11872 has been approved. Collect the card from Station HQ ECHS Cell, Ambala on any working day."
+},
+{
+"p": 0.165,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "Bhai main kal Pathankot se nikal raha hoon, 2 din chhutti hai. Ghar pe bol dena maa ko."
+},
+{
+"p": 0.319,
+"y": 0,
+"hard": false,
+"cat": "olx",
+"text": "Hi, is the Activa still available? I can come and see it Saturday morning in Sector 14. Will pay cash if it's in good condition."
+},
+{
+"p": 0.444,
+"y": 0,
+"hard": true,
+"cat": "rent_property",
+"text": "Hi, I'm posted at Ambala Cantt, joined last month. Saw your 1BHK listing. Can I come see it Sunday around 11? I'll bring my ID card and posting order for the agreement."
+},
+{
+"p": 0.027,
+"y": 0,
+"hard": false,
+"cat": "army",
+"text": "Reminder: Unit family welfare meet (AWWA) on Saturday 3 Jan at 1600h at the Officers' Mess lawn. Kindly confirm attendance with Mrs. Rao."
+},
+{
+"p": 0.298,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "அப்பா, நான் ராணுவ முகாமில் இருந்து பேசுகிறேன். இங்கே சிக்னல் சரியில்லை. ஞாயிற்றுக்கிழமை அழைக்கிறேன். அம்மாவிடம் சொல்லுங்கள்."
+},
+{
+"p": 0.396,
+"y": 0,
+"hard": true,
+"cat": "army",
+"text": "CSD Canteen Ambala: Smart card holders please note the canteen will remain closed on 1 Jan for stock taking. AFD items to be booked via afd.csdindia.gov.in only."
+},
+{
+"p": 0.295,
+"y": 0,
+"hard": true,
+"cat": "donation",
+"text": "Contributions to the Armed Forces Flag Day Fund can be made online at ksb.gov.in. Donations are 100% tax exempt u/s 80G. Beware of individuals collecting money in the name of soldiers' families. -Kendriya Sainik Board"
+},
+{
+"p": 0.401,
+"y": 0,
+"hard": false,
+"cat": "donation",
+"text": "Thank you for your donation of ₹2,000 to Bharat Ke Veer. Your 80G receipt has been emailed. -bharatkeveer.gov.in"
+},
+{
+"p": 0.251,
+"y": 0,
+"hard": false,
+"cat": "donation",
+"text": "Mandir committee ki taraf se: Lohri ke liye chanda 501 per ghar rakha hai. Sharma ji ke paas jama karwa dein."
+},
+{
+"p": 0.329,
+"y": 0,
+"hard": false,
+"cat": "donation",
+"text": "পাড়ার পুজো কমিটির হিসেব: এ বছরের চাঁদা ৫০০ টাকা। রবিবার সকালে অমিতদা বাড়ি বাড়ি আসবে।"
+},
+{
+"p": 0.539,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Agniveer recruitment is free, fair and transparent. Indian Army never charges any fee for selection. Beware of touts promising jobs for money. Apply only at joinindianarmy.nic.in. -ADGPI"
+},
+{
+"p": 0.256,
+"y": 0,
+"hard": false,
+"cat": "recruitment",
+"text": "Your admit card for the Common Entrance Exam (Agniveer) is available. Download it from joinindianarmy.nic.in using your login. Exam date: 18-Feb-27."
+},
+{
+"p": 0.246,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "बेटा, फिजिकल की तैयारी कैसी चल रही है? रोज सुबह दौड़ लगाना, भर्ती रैली मार्च में है।"
+},
+{
+"p": 0.157,
+"y": 0,
+"hard": true,
+"cat": "recruitment",
+"text": "Dear candidate, an application fee of ₹250 is payable online for the Agniveer CEE 2027 at the time of registration on joinindianarmy.nic.in. Last date for registration is 10-Feb-27."
+},
+{
+"p": 0.081,
+"y": 0,
+"hard": false,
+"cat": "job",
+"text": "Hi Vikram, thanks for applying to the Operations Manager role at TCS. Your interview is scheduled on 6 Jan, 11 AM at TCS Gurugram. Please carry your ID and resume. – HR Team"
+},
+{
+"p": 0.456,
+"y": 0,
+"hard": false,
+"cat": "job",
+"text": "DGR: Placement opportunity for ex-servicemen as Security Officers in PSUs. Register only through dgrindia.gov.in. No registration fee is charged by DGR at any stage."
+},
+{
+"p": 0.387,
+"y": 0,
+"hard": false,
+"cat": "job",
+"text": "Bhai mere office mein ek opening hai accounts mein, tera CV bhej de, main HR ko forward kar dunga."
+},
+{
+"p": 0.319,
+"y": 0,
+"hard": false,
+"cat": "job",
+"text": "તમારી નોકરીની અરજી મળી ગઈ છે. ઇન્ટરવ્યૂ માટે 7 જાન્યુઆરીએ સવારે 10 વાગ્યે અમારી ઓફિસે આવો. - Patel Industries, Vapi"
+},
+{
+"p": 0.193,
+"y": 0,
+"hard": true,
+"cat": "job",
+"text": "Your Naukri profile was viewed by 12 recruiters this week. Recruiters will never ask you to pay for interviews or offer letters. Report fake jobs at naukri.com/fraud-alert."
+},
+{
+"p": 0.076,
+"y": 0,
+"hard": false,
+"cat": "investment",
+"text": "Your SIP of Rs 5,000 in Parag Parikh Flexi Cap Fund has been processed for NAV dated 31-Dec-26. Units allotted: 61.284. -CAMS"
+},
+{
+"p": 0.925,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "SEBI cautions investors against WhatsApp/Telegram groups offering stock tips and fake trading apps promising guaranteed returns. Verify intermediaries at sebi.gov.in. -SEBI"
+},
+{
+"p": 0.329,
+"y": 0,
+"hard": false,
+"cat": "investment",
+"text": "Yaar maine bhi Zerodha pe account khola, abhi bas index fund mein SIP daal raha hoon. Tu kis mein invest karta hai?"
+},
+{
+"p": 0.105,
+"y": 0,
+"hard": false,
+"cat": "investment",
+"text": "NSE: Your trades on 31-Dec-26: Buy 10 TATAMOTORS @ 742.50. Check your contract note sent to registered email. -NSE"
+},
+{
+"p": 0.45,
+"y": 0,
+"hard": false,
+"cat": "investment",
+"text": "ನಿಮ್ಮ ಫಿಕ್ಸೆಡ್ ಡೆಪಾಸಿಟ್ ₹1,00,000 ಜನವರಿ 5 ರಂದು ಮೆಚ್ಯೂರ್ ಆಗುತ್ತದೆ. ನವೀಕರಣಕ್ಕಾಗಿ ಶಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ. -Canara Bank"
+},
+{
+"p": 0.201,
+"y": 0,
+"hard": true,
+"cat": "investment",
+"text": "Your demat account will be frozen for debits if nomination is not updated. Update nominee via your broker app or the CDSL website. -CDSL"
+},
+{
+"p": 0.346,
+"y": 0,
+"hard": true,
+"cat": "reward",
+"text": "Congratulations! You have won a ₹200 voucher in the Swiggy year-end spin. It's been added to your Swiggy Money – no action needed."
+},
+{
+"p": 0.083,
+"y": 0,
+"hard": false,
+"cat": "reward",
+"text": "Your Lohri Mela lucky draw coupon no. 0471 is registered. Draw at Gurdwara ground on 13 Jan, 7 PM."
+},
+{
+"p": 0.275,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "مبارک ہو بیٹا! تمہارے امتحان کے نتائج بہت اچھے آئے ہیں۔ شام کو مٹھائی لے کر آنا۔"
+},
+{
+"p": 0.129,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Hey! Was so nice catching up at Priya's wedding. Let's meet for coffee when you're back in Pune next month ☕"
+},
+{
+"p": 0.139,
+"y": 0,
+"hard": true,
+"cat": "personal",
+"text": "Hi, sorry for the late text, this is Meera from the Sunday cycling group, Arjun gave me your number. Are you joining the ride to Lavasa this weekend?"
+},
+{
+"p": 0.266,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Jaan, khana kha liya? Duty kab khatam hogi aaj? Call karna free hoke ❤️"
+},
+{
+"p": 0.195,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "హాయ్, రేపు సాయంత్రం సినిమాకి వెళ్దామా? టికెట్లు నేను బుక్ చేస్తాను."
+},
+{
+"p": 0.494,
+"y": 0,
+"hard": false,
+"cat": "school",
+"text": "नमस्ते, मैं सुनीता, आपकी बेटी की क्लास टीचर। आपका नंबर स्कूल रजिस्टर से लिया है। PTM शनिवार 10 बजे है, कृपया आइए।"
+},
+{
+"p": 0.476,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Received a threatening call about a 'video' of you? Don't panic and don't pay. Block the number, save screenshots and report at cybercrime.gov.in or call 1930. -CyberDost"
+},
+{
+"p": 0.495,
+"y": 0,
+"hard": true,
+"cat": "advisory",
+"text": "Sir maine wo video call wala case cyber cell mein report kar diya hai. Unhone bola paise bilkul mat dena, number block kar do. Aap bhi saavdhaan rehna."
+},
+{
+"p": 0.293,
+"y": 0,
+"hard": true,
+"cat": "family",
+"text": "Mom, urgent — I missed the 6pm bus from college, will take the 7:30 one. Don't worry, I'm with Neha. Will call once I board."
+},
+{
+"p": 0.148,
+"y": 0,
+"hard": true,
+"cat": "family",
+"text": "Bhaiya papa ko hospital le ke aaye hain, BP badh gaya tha. Doctor ne bola tension ki baat nahi, observation pe rakha hai. Aap call karo free hoke."
+},
+{
+"p": 0.311,
+"y": 0,
+"hard": true,
+"cat": "family",
+"text": "Beta, your Nani fell in the bathroom, we are at Command Hospital emergency. She's okay, just a fracture. Can you send 10,000 to my account for the medicines? Papa's card is with him in Delhi."
+},
+{
+"p": 0.127,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "आई, मी पोहोचलो. ट्रेन वेळेवर होती. उद्या फोन करतो."
+},
+{
+"p": 0.156,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "দাদা, মা-র ওষুধ শেষ হয়ে গেছে। ফেরার পথে নিয়ে এসো।"
+},
+{
+"p": 0.185,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "അമ്മേ, ഞാൻ ഡ്യൂട്ടി കഴിഞ്ഞു വന്നു. നാളെ വിളിക്കാം. ഭക്ഷണം കഴിച്ചോ?"
+},
+{
+"p": 0.32,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "Papa I'm using Rohan's phone, mine died. Reached the hostel safely. Will call from my number tomorrow morning."
+},
+{
+"p": 0.558,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "Your Google Account was signed in on a new Windows device. If this was you, you don't need to do anything. If not, we'll help you secure your account. Check activity at myaccount.google.com"
+},
+{
+"p": 0.58,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "Apple: Your Apple ID was used to sign in to iCloud on an iPhone 15 near Chandigarh. If you did not sign in, change your password at appleid.apple.com."
+},
+{
+"p": 0.108,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Bhai laptop slow chal raha hai, Sunday ko aake dekh lega kya? Chai pe bula raha hoon 😄"
+},
+{
+"p": 0.041,
+"y": 0,
+"hard": true,
+"cat": "telecom",
+"text": "Jio Fiber: Your service request SR8841207 for 'No internet' has been resolved. Our technician never asks for payments or app installations. Rate us in the MyJio app."
+},
+{
+"p": 0.784,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "Your WhatsApp code: 381-449. Don't share this code with others. You can also tap on this link to verify your phone: v.whatsapp.com/381449"
+},
+{
+"p": 0.23,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "448210 is your Instagram code. Don't share it. If you didn't request it, someone may be trying to log in."
+},
+{
+"p": 0.378,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "आपका Facebook पासवर्ड रीसेट कोड 552918 है। यदि आपने यह अनुरोध नहीं किया है, तो इसे अनदेखा करें और किसी के साथ साझा न करें।"
+},
+{
+"p": 0.166,
+"y": 0,
+"hard": true,
+"cat": "account_security",
+"text": "Your Gmail password was changed successfully on 31 Dec 2026 at 10:12 PM IST. If you didn't do this, recover your account at g.co/recover."
+},
+{
+"p": 0.169,
+"y": 0,
+"hard": false,
+"cat": "rent_property",
+"text": "Hi, this is Mr. Kapoor, the owner. Rent for January is ₹18,000 as usual. Please transfer by the 5th to the same account. Happy New Year!"
+},
+{
+"p": 0.113,
+"y": 0,
+"hard": false,
+"cat": "rent_property",
+"text": "Hi, as discussed, the rent agreement draft is ready. Please email your Aadhaar and PAN copies so the broker can get it registered at the sub-registrar office on Monday."
+},
+{
+"p": 0.197,
+"y": 0,
+"hard": false,
+"cat": "rent_property",
+"text": "Bhaiya flat dekh liya, accha hai. Kal subah 10 baje aake token de dunga aur agreement sign kar denge."
+},
+{
+"p": 0.446,
+"y": 0,
+"hard": false,
+"cat": "rent_property",
+"text": "வீட்டு வாடகை ₹12,000 இந்த மாதம் 5ஆம் தேதிக்குள் அனுப்பவும். நன்றி. - வீட்டு உரிமையாளர்"
+},
+{
+"p": 0.673,
+"y": 0,
+"hard": false,
+"cat": "rent_property",
+"text": "MahaRERA: Project 'Green Valley Phase II' registration P52100045521 is valid until Dec 2028. Verify project details on maharera.maharashtra.gov.in."
+},
+{
+"p": 0.308,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Happy New Year Sharma uncle and aunty! Wishing you good health and happiness in 2027 🎉"
+},
+{
+"p": 0.118,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Kal ki party mein kya pehenna hai? Theme yellow hai na?"
+},
+{
+"p": 0.063,
+"y": 0,
+"hard": false,
+"cat": "service",
+"text": "Your Swiggy order from Haldiram's is on its way! Arriving in 25 mins."
+},
+{
+"p": 0.188,
+"y": 0,
+"hard": false,
+"cat": "army",
+"text": "भाई, कल सुबह 6 बजे पीटी है, टाइम पर आ जाना। सीओ साहब खुद आएंगे।"
+},
+{
+"p": 0.125,
+"y": 0,
+"hard": false,
+"cat": "service",
+"text": "IRCTC: PNR 2412345678, Train 12011 Kalka Shatabdi, 02-Jan, Coach C3 Seat 41 CNF. Have a safe journey."
+},
+{
+"p": 0.175,
+"y": 0,
+"hard": false,
+"cat": "school",
+"text": "ನಾಳೆ ಶಾಲೆಗೆ ರಜೆ ಇದೆ. ಮಕ್ಕಳನ್ನು ಸೋಮವಾರ ಕಳುಹಿಸಿ. - ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು"
+},
+{
+"p": 0.094,
+"y": 0,
+"hard": false,
+"cat": "service",
+"text": "Dr. Gupta's Clinic: Your appointment is confirmed for 3 Jan at 5:30 PM. Please arrive 10 minutes early."
+},
+{
+"p": 0.064,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "Mummy, dhoodh wale ka hisaab kar diya maine, 1,860 hua is mahine ka."
+},
+{
+"p": 0.137,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "આવતીકાલે સવારે 7 વાગ્યે મંદિરમાં સત્સંગ છે. જરૂર આવજો."
+},
+{
+"p": 0.269,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "بھائی جان، کل شام کو دعوت ہے، گھر والوں کو ساتھ لے کر آنا۔"
+},
+{
+"p": 0.017,
+"y": 0,
+"hard": false,
+"cat": "service",
+"text": "Your LPG cylinder booking (Indane) ref 2210334 is confirmed. Delivery expected within 2 days. Pay only the amount on the cash memo."
+},
+{
+"p": 0.182,
+"y": 0,
+"hard": false,
+"cat": "work",
+"text": "రేపు ఉదయం 9 గంటలకు ఆఫీస్ మీటింగ్ ఉంది. ప్రెజెంటేషన్ సిద్ధం చేసుకోండి."
+},
+{
+"p": 0.015,
+"y": 0,
+"hard": false,
+"cat": "service",
+"text": "Reminder: Society maintenance of ₹2,500 for Jan–Mar is due by 10 Jan. Pay via the MyGate app or cheque to the office. –Secretary, Shanti Apartments"
+},
+{
+"p": 0.354,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "ਮੰਮੀ ਜੀ, ਮੈਂ ਯੂਨਿਟ ਪਹੁੰਚ ਗਿਆ ਹਾਂ। ਸਭ ਠੀਕ ਹੈ। ਚਿੰਤਾ ਨਾ ਕਰਿਓ।"
+},
+{
+"p": 0.142,
+"y": 0,
+"hard": true,
+"cat": "insurance",
+"text": "LIC: Premium of Rs 12,480 for policy 48XXXX271 is due on 15-Jan-27. Pay via LIC Pay Direct app or licindia.in. LIC never asks for payment to personal accounts or UPI IDs."
+},
+{
+"p": 0.136,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "ଭାଇ, କାଲି ସକାଳେ ବଜାରକୁ ଯିବା। ପରିବା ଆଣିବାକୁ ହେବ।"
+},
+{
+"p": 0.049,
+"y": 0,
+"hard": false,
+"cat": "army",
+"text": "Hi team, the Republic Day parade rehearsal schedule is attached. First full dress rehearsal on 20 Jan at 0700h."
+},
+{
+"p": 0.866,
+"y": 0,
+"hard": false,
+"cat": "tax",
+"text": "Your Aadhaar-PAN linking is complete. Note: PAN not linked with Aadhaar becomes inoperative. Check status at incometax.gov.in. -ITD"
+},
+{
+"p": 0.241,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Bhai cricket match kal 4 baje, ground number 2 pe. Bat le aana apna."
+},
+{
+"p": 0.165,
+"y": 0,
+"hard": false,
+"cat": "school",
+"text": "നാളെ രാവിലെ 8 മണിക്ക് ബസ് പുറപ്പെടും. സമയത്ത് എത്തുക. - സ്കൂൾ ടൂർ കോർഡിനേറ്റർ"
+},
+{
+"p": 0.182,
+"y": 0,
+"hard": true,
+"cat": "reward",
+"text": "Amazon Pay: Your gift card worth ₹500 from Ritika has been added to your balance. Gift card codes are never requested by Amazon over calls or chats."
+},
+{
+"p": 0.396,
+"y": 0,
+"hard": false,
+"cat": "school",
+"text": "प्रिय अभिभावक, कल विद्यालय में वार्षिक खेल दिवस है। बच्चों को सफेद ड्रेस में भेजें।"
+},
+{
+"p": 0.101,
+"y": 0,
+"hard": true,
+"cat": "bank_otp",
+"text": "HDFC Bank: You have requested to add a beneficiary SURESH KUMAR (A/c XX8812). OTP is 662901. Never share OTP. If not requested by you, call 1800-202-6161."
+},
+{
+"p": 0.031,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "Congrats on the promotion, Major sahab! Party kab de rahe ho? 😄"
+},
+{
+"p": 0.343,
+"y": 0,
+"hard": false,
+"cat": "family",
+"text": "Bhai jaldi call kar, emergency hai — gaadi ki chaabi andar reh gayi aur bachche gaadi mein so rahe hain, tera spare wala hai na?"
+},
+{
+"p": 0.146,
+"y": 0,
+"hard": false,
+"cat": "personal",
+"text": "நாளை காலை 6 மணிக்கு ஓட்டப் பயிற்சி. நேரத்திற்கு வரவும். - பயிற்சியாளர்"
+},
+{
+"p": 0.299,
+"y": 0,
+"hard": false,
+"cat": "upi",
+"text": "Paytm: You've received a payment request of ₹1,200 from 'Ravi Electricals' for invoice #2231. Pay only if you recognise this request."
+},
+{
+"p": 0.323,
+"y": 0,
+"hard": false,
+"cat": "gov_scheme",
+"text": "আপনার আধার কার্ডের আপডেট সফল হয়েছে। নতুন কার্ড ১৫ দিনের মধ্যে ডাকযোগে পৌঁছবে। -UIDAI"
+},
+{
+"p": 0.194,
+"y": 0,
+"hard": false,
+"cat": "pension",
+"text": "Ex-Servicemen Rally at Sikh Regimental Centre, Ramgarh on 18 Jan. Grievances related to pension and ECHS will be addressed. Carry PPO and ESM ID."
+},
+{
+"p": 0.167,
+"y": 0,
+"hard": true,
+"cat": "bank_card",
+"text": "Dear Customer, your card ending 4421 has been permanently blocked and a replacement card has been dispatched by Speed Post (EK887120334IN) as per your request. -Canara Bank"
+}
+]
