@@ -43,7 +43,27 @@ await page.click("#splash-agree-btn");
 await page.waitForSelector("#splash", { state: "detached", timeout: 10000 });
 check(true, "terms accepted, home unlocked");
 await wait(600);
+if (await page.$("#tour .tour-skip")) { await page.click("#tour .tour-skip"); await wait(600); }
 await shot("2-home");
+
+// Home must scroll with a real finger swipe, so every Explore tile can be reached
+const scrollState = () => page.evaluate(() => {
+  const se = document.scrollingElement;
+  const cs = (el) => { const s = getComputedStyle(el); return `${s.overflowX}/${s.overflowY} h=${el.clientHeight} sh=${el.scrollHeight} top=${el.scrollTop}`; };
+  return { y: scrollY, se: se && se.tagName, html: cs(document.documentElement), body: cs(document.body),
+    bodyClass: document.body.className, inert: [...document.querySelectorAll("[inert]")].map((e) => e.tagName),
+    overlays: ["splash", "tour"].filter((id) => document.getElementById(id)), vh: innerHeight, ua: navigator.userAgent };
+});
+console.log("before swipe:", JSON.stringify(await scrollState()));
+const size = (await device.shell("wm size")).toString().match(/(\d+)x(\d+)/);
+const [w, h] = size ? [+size[1], +size[2]] : [1080, 2400];
+await device.shell(`input swipe ${w >> 1} ${Math.round(h * 0.75)} ${w >> 1} ${Math.round(h * 0.3)} 400`);
+await wait(1200);
+const after = await scrollState();
+console.log("after swipe:", JSON.stringify(after));
+check(after.y > 100 || /top=[1-9]/.test(after.body), "Home scrolls with a finger swipe");
+await shot("2b-home-scrolled");
+await page.evaluate(() => scrollTo(0, 0));
 
 // the app bar must clear the status bar
 const bar = await page.evaluate(() => {
