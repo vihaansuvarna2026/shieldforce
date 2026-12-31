@@ -196,6 +196,8 @@ body::before {
    SCREEN LAYOUT
    ============================================================ */
 main {
+  /* long words and web addresses wrap instead of pushing cards off narrow screens */
+  overflow-wrap: anywhere;
   min-height: 100vh;
   padding-top: calc(var(--appbar-h) + var(--safe-t));
   padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 28px);
