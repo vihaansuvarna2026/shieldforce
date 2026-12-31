@@ -28,7 +28,11 @@ const driver = await remote({
     "appium:wdaLaunchTimeout": 600000,
     "appium:wdaConnectionTimeout": 600000,
     "appium:webviewConnectTimeout": 60000,
-    "appium:includeSafariInWebviews": false,
+    "appium:includeSafariInWebviews": true,
+    // newer iOS hosts web content outside the app's own bundle id: list every web view,
+    // then pick the one showing the app's own capacitor:// pages
+    "appium:additionalWebviewBundleIds": ["*"],
+    "appium:fullContextList": true,
   },
 });
 const shot = (name) => driver.saveScreenshot(`${OUT}/${name}.png`).catch(() => {});
@@ -36,8 +40,12 @@ const shot = (name) => driver.saveScreenshot(`${OUT}/${name}.png`).catch(() => {
 // the app's web content lives in a WKWebView; JS checks run there, finger gestures natively
 async function web() {
   for (let k = 0; k < 40; k++) {
-    const ctx = (await driver.getContexts()).map((c) => (typeof c === "string" ? c : c.id)).find((c) => c.startsWith("WEBVIEW"));
+    const list = await driver.getContexts().catch(() => []);
+    const ours = list.filter((c) => typeof c === "object" && String(c.id).startsWith("WEBVIEW") && /^(capacitor|ionic):|\/\/localhost/.test(c.url || ""));
+    const any = list.map((c) => (typeof c === "string" ? c : c.id)).filter((c) => c.startsWith("WEBVIEW"));
+    const ctx = ours.length ? ours[ours.length - 1].id : (list.some((c) => typeof c === "object") ? null : any[any.length - 1]);
     if (ctx) { await driver.switchContext(ctx); return; }
+    if (k === 10) console.log("contexts so far:", JSON.stringify(list));
     await wait(1500);
   }
   console.log("contexts:", JSON.stringify(await driver.getContexts().catch((e) => e.message)));

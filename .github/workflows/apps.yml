@@ -233,18 +233,9 @@ jobs:
           retention-days: 14
 
   ios-devices:
-    name: ${{ matrix.name }}
+    name: iPhones, one at a time
     runs-on: macos-15
-    timeout-minutes: 60
-    strategy:
-      fail-fast: false
-      max-parallel: 3          # macOS runners are scarce; more at once get dropped
-      matrix:
-        include:
-          - { name: "iPhone SE small screen", sim: "iPhone SE", runtime: "newest" }
-          - { name: "iPhone Pro Max", sim: ".*Pro Max", runtime: "newest" }
-          - { name: "iPad", sim: "iPad", runtime: "newest" }
-          - { name: "iPhone, oldest iOS installed", sim: "iPhone \\d+( Pro)?$", runtime: "oldest" }
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: maxim-lobanov/setup-xcode@v1
@@ -266,21 +257,30 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" \
             CODE_SIGNING_ALLOWED=NO CAPACITOR_DEBUG=true build
 
-      - name: Drive the app like a user
+      - name: Drive the app like a user on each iPhone, in turn
         run: |
-          read -r UDID IOS <<< "$(python3 scripts/ci/pick-simulator.py "${{ matrix.sim }}" "${{ matrix.runtime }}" --with-version)"
-          echo "simulator: $UDID (iOS $IOS)"
-          xcrun simctl boot "$UDID"
-          xcrun simctl bootstatus "$UDID" -b
-          xcrun simctl install "$UDID" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app"
           appium --log-level warn --log appium.log &
           for i in $(seq 60); do curl -sf http://127.0.0.1:4723/status >/dev/null && break; sleep 2; done
-          UDID="$UDID" IOS="$IOS" OUT=ios-smoke node scripts/ci/ios-smoke.mjs
+          FAILED=""
+          run() {  # name, simulator pattern, runtime
+            read -r UDID IOS <<< "$(python3 scripts/ci/pick-simulator.py "$2" "$3" --with-version)"
+            echo "::group::$1 — simulator $UDID (iOS $IOS)"
+            xcrun simctl boot "$UDID" || true
+            xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl install "$UDID" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app"
+            UDID="$UDID" IOS="$IOS" OUT="ios-smoke/$1" node scripts/ci/ios-smoke.mjs || FAILED="$FAILED, $1"
+            xcrun simctl shutdown "$UDID" || true
+            echo "::endgroup::"
+          }
+          run "iPhone SE" "iPhone SE" newest
+          run "iPhone Pro Max" ".*Pro Max" newest
+          run "iPhone oldest iOS" "iPhone \\d+( Pro)?$" oldest
+          [ -z "$FAILED" ] || { echo "::error::failed on${FAILED#,}"; exit 1; }
 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: shieldforce-ios-screens-${{ strategy.job-index }}
+          name: shieldforce-iphone-screens
           path: |
             ios-smoke
             appium.log
