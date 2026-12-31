@@ -21,8 +21,19 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 await device.shell(`pm clear ${PKG}`);                       // a genuine first launch
 await device.shell(`am start -W -n ${PKG}/.MainActivity`);
 
-const webview = await device.webView({ pkg: PKG }, { timeout: 60000 });
-const page = await webview.page();
+// after a cold start the first WebView handle can belong to the page being torn down; retry
+async function attach() {
+  for (let k = 0; k < 8; k++) {
+    try {
+      await wait(1500);
+      const pg = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page();
+      await pg.evaluate(() => 1);
+      return pg;
+    } catch (e) { console.log("re-attaching to the WebView:", e.message.split("\n")[0]); }
+  }
+  throw new Error("could not attach to the app's WebView");
+}
+const page = await attach();
 const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
 page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
@@ -101,7 +112,7 @@ check(!top.toString().includes(PKG), "Back on Home leaves the app like any other
 // a second launch skips the gate
 await device.shell(`am force-stop ${PKG}`);
 await device.shell(`am start -W -n ${PKG}/.MainActivity`);
-const page2 = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page();
+const page2 = await attach();
 page2.on("pageerror", (e) => errors.push(e.message));
 page2.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
 await page2.waitForLoadState("load"); await wait(1200);
@@ -132,18 +143,6 @@ console.log("network:", ping);
 check(ping === "OFFLINE", "phone is offline for the next checks");
 await device.shell(`am force-stop ${PKG}`);
 await device.shell(`am start -W -n ${PKG}/.MainActivity`);
-// after a cold start the first WebView handle can belong to the page being torn down; retry
-async function attach() {
-  for (let k = 0; k < 8; k++) {
-    try {
-      await wait(1500);
-      const pg = await (await device.webView({ pkg: PKG }, { timeout: 60000 })).page();
-      await pg.evaluate(() => 1);
-      return pg;
-    } catch (e) { console.log("re-attaching to the WebView:", e.message.split("\n")[0]); }
-  }
-  throw new Error("could not attach to the app's WebView");
-}
 const page3 = await attach();
 page3.on("pageerror", (e) => errors.push(e.message));
 page3.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
