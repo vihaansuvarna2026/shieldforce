@@ -3,7 +3,9 @@
    ============================================================ */
 .ai-shell { display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items: start; }
 .ai-input textarea {
-  width: 100%; min-height: 230px; resize: vertical; padding: 18px; border-radius: var(--r-md);
+  /* grows with its text (and its placeholder) so on narrow phones a swipe across the empty
+     box scrolls the page instead of the box */
+  width: 100%; min-height: 230px; field-sizing: content; resize: vertical; padding: 18px; border-radius: var(--r-md);
   background: rgba(4,8,16,.7); border: 1px solid var(--line-strong); color: var(--txt);
   font-family: var(--mono); font-size: .88rem; line-height: 1.6; outline: none;
   transition: border-color .25s, box-shadow .25s;
