@@ -89,10 +89,12 @@
   if (stem === "training" && new URLSearchParams(location.search).get("module")) parent = "training.html";
 
   /* ---------------- storage helpers (private mode can throw) ---------------- */
-  function storageGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
-  function storageSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage disabled */ } }
-  function sessionGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
-  function sessionSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+  // shared with i18n.js, which falls back to window.name when storage is switched off
+  const ST = window.SF_STORE;
+  function storageGet(k) { if (ST) return ST.get(k); try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function storageSet(k, v) { if (ST) return ST.set(k, v); try { localStorage.setItem(k, v); } catch (e) { /* storage disabled */ } }
+  function sessionGet(k) { if (ST) return ST.sget(k); try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function sessionSet(k, v) { if (ST) return ST.sset(k, v); try { sessionStorage.setItem(k, v); } catch (e) { /* ignore */ } }
 
   /* ---------------- chrome injection ---------------- */
   function inject() {

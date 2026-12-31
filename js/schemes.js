@@ -20,7 +20,8 @@
 
   /* detail */
   const id = new URLSearchParams(location.search).get("id");
-  const s = SF.schemeById(id) || SF.schemes[0];
+  const s = SF.schemeById(id);
+  if (!s) { location.replace("schemes.html"); return; }
   document.title = `${s.abbr} — ${s.name} — Shield Force`;
 
   document.getElementById("s-hero").innerHTML = `

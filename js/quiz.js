@@ -5,7 +5,7 @@
   const STORE = "sf-training-v1";
   // storage can be disabled or full (privacy modes, managed devices); the quiz must still run
   let best = {};
-  try { best = JSON.parse(localStorage.getItem(STORE) || "{}") || {}; } catch (e) { best = {}; }
+  try { best = JSON.parse((window.SF_STORE ? SF_STORE.get(STORE) : localStorage.getItem(STORE)) || "{}") || {}; } catch (e) { best = {}; }
 
   const selectSec = document.getElementById("module-select");
   const quizSec = document.getElementById("quiz-section");
@@ -19,21 +19,22 @@
   function renderGrid() {
     grid.innerHTML = SF.modules.map(m => {
       const b = best[m.id];
-      const pct = b ? Math.round(b / m.questions.length * 100) : 0;
+      const has = b != null;   // a best score of 0 still means the module was taken
+      const pct = has ? Math.round(b / m.questions.length * 100) : 0;
       return `
       <div class="card card3d module-card rv">
         <div class="top">
           <span class="ico">${m.icon}</span>
-          <span class="tag ${b ? (pct === 100 ? "tag-teal" : "tag-gold") : "tag-blue"}">
-            ${b ? (pct === 100 ? "★ Mastered" : "In progress") : "Not started"}
+          <span class="tag ${has ? (pct === 100 ? "tag-teal" : "tag-gold") : "tag-blue"}">
+            ${has ? (pct === 100 ? "★ Mastered" : "In progress") : "Not started"}
           </span>
         </div>
         <h3>${m.title}</h3>
         <p>${m.desc}</p>
         <div class="mod-progress"><i style="width:${pct}%"></i></div>
-        <div class="mod-score">${b ? `Best score: <b>${b}/${m.questions.length}</b>` : `${m.questions.length} questions • ~3 min`}</div>
+        <div class="mod-score">${has ? `Best score: <b>${b}/${m.questions.length}</b>` : `${m.questions.length} questions • ~3 min`}</div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
-          <button class="btn btn-gold btn-sm" data-start="${m.id}">${b ? "Retrain ⟶" : "Start module ⟶"}</button>
+          <button class="btn btn-gold btn-sm" data-start="${m.id}">${has ? "Retrain ⟶" : "Start module ⟶"}</button>
           <a class="btn btn-ghost btn-sm" href="scam-detail.html?id=${m.intel}">📖 Read the intel</a>
         </div>
       </div>`;
@@ -43,7 +44,7 @@
 
   grid.addEventListener("click", (e) => {
     const b = e.target.closest("[data-start]");
-    if (b) start(b.dataset.start);
+    if (b) { if (!(history.state && history.state.sfQuiz)) history.pushState({ sfQuiz: 1 }, ""); start(b.dataset.start); }
   });
 
   function start(id) {
@@ -108,7 +109,7 @@
     const pct = Math.round(score / n * 100);
     if (!best[mod.id] || score > best[mod.id]) {
       best[mod.id] = score;
-      try { localStorage.setItem(STORE, JSON.stringify(best)); } catch (e) { /* not persisted */ }
+      try { window.SF_STORE ? SF_STORE.set(STORE, JSON.stringify(best)) : localStorage.setItem(STORE, JSON.stringify(best)); } catch (e) { /* not persisted */ }
     }
     const medal = pct === 100 ? "🏅" : pct >= 80 ? "🥈" : pct >= 60 ? "🎖️" : "🛡️";
     const line = pct === 100 ? "Perfect drill. This scam will never touch you."
@@ -132,12 +133,16 @@
     document.getElementById("quiz-back").addEventListener("click", exit);
   }
 
-  function exit() {
+  function close() {
     quizSec.style.display = "none";
     selectSec.style.display = "";
     renderGrid();
     scrollTo({ top: 0, behavior: "smooth" });
   }
+  // A quiz opened from the module list gets its own history entry, so the phone's Back
+  // button (and the swipe-back gesture) returns to the list instead of leaving Training.
+  function exit() { if (history.state && history.state.sfQuiz) history.back(); else close(); }
+  addEventListener("popstate", () => { if (quizSec.style.display !== "none") close(); });
   document.getElementById("quiz-exit").addEventListener("click", exit);
 
   renderGrid();

@@ -20,7 +20,9 @@
 
   /* ---- detail page ---- */
   const id = new URLSearchParams(location.search).get("id");
-  const scam = SF.scamById(id) || SF.scams[0];
+  const scam = SF.scamById(id);
+  // a stale or mistyped link goes to the list rather than showing the wrong scam
+  if (!scam) { location.replace("scam-intel.html"); return; }
   document.title = `${scam.name} — Shield Force`;
 
   document.getElementById("d-hero").innerHTML = `

@@ -40,10 +40,20 @@
   const READY = ["en","hi","bn","mr","te","ta","gu","ur","kn","or","ml","pa","as","ne"];
 
   const KEY = "sf_lang";
+  // Storage can be switched off (blocked cookies, some managed phones). Then choices are kept in
+  // window.name, which survives moving between the app's screens in the same window, so the
+  // terms and the chosen language don't reset on every screen.
+  const mem = (() => { try { const o = JSON.parse(window.name || "{}"); return o && o.__sf ? o : { __sf: 1 }; } catch (e) { return { __sf: 1 }; } })();
+  const keep = () => { try { window.name = JSON.stringify(mem); } catch (e) { /* ignore */ } };
+  const pick = (area) => { try { const s = window[area]; const t = "__sf_t"; s.setItem(t, "1"); s.removeItem(t); return s; } catch (e) { return null; } };
+  const LOCAL = pick("localStorage"), SESSION = pick("sessionStorage");
   const store = {
-    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage off */ } }
+    get(k) { if (LOCAL) { try { return LOCAL.getItem(k); } catch (e) { /* fall through */ } } return k in mem ? mem[k] : null; },
+    set(k, v) { if (LOCAL) { try { LOCAL.setItem(k, v); return; } catch (e) { /* fall through */ } } mem[k] = String(v); keep(); },
+    sget(k) { if (SESSION) { try { return SESSION.getItem(k); } catch (e) { /* fall through */ } } return ("s:" + k) in mem ? mem["s:" + k] : null; },
+    sset(k, v) { if (SESSION) { try { SESSION.setItem(k, v); return; } catch (e) { /* fall through */ } } mem["s:" + k] = String(v); keep(); }
   };
+  window.SF_STORE = store;
   const COLLECT = store.get("sf_i18n_collect") === "1";   // tools: record every English text unit
   const AUDIT = store.get("sf_i18n_audit") === "1";       // tools: record text with no translation
   // the translation tools see every language, finished or not
